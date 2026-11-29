@@ -1330,3 +1330,15 @@ cliques, posição média 8,5; GA4: 20 visualizações, 14 usuários. Site
 feriados, horário e mapa no `TouristAttraction`, `lastmod` no sitemap.
 Publicado e conferido; IndexNow HTTP 200; indexação solicitada no Google.
 Pendente: comparar CTR em ~3 semanas; fotos próprias pós-reforma ainda faltam.
+
+## 2026-11-29 · Codex — explicação da variação do caixa do gerente
+
+Conferidos `gerente.html` e as migrations de fechamento, exclusão de espécie
+e ajuste da bonificação. O card compara o fechamento previsto do mês com o
+fechamento anterior, descontando a espécie ainda não depositada de ambos;
+divide a diferença pelo módulo do saldo anterior e arredonda a uma casa.
+A base da bonificação neutraliza categorias marcadas, com Distribuição de
+Lucros marcada na migration, enquanto o percentual do card mantém esses
+movimentos. Análise do código, sem consulta aos saldos atuais do banco ou
+reprodução dos 13,6% da imagem. Nenhuma mudança de regra, interface ou banco.
+Orientações da raiz conferidas com as cópias versionadas: idênticas.
