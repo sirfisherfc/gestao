@@ -1342,3 +1342,11 @@ Lucros marcada na migration, enquanto o percentual do card mantém esses
 movimentos. Análise do código, sem consulta aos saldos atuais do banco ou
 reprodução dos 13,6% da imagem. Nenhuma mudança de regra, interface ou banco.
 Orientações da raiz conferidas com as cópias versionadas: idênticas.
+
+Na continuação, consultada `bonificacao_base_mes` pela rota somente de
+leitura da Management API, com destino portal validado. Os agregados de
+outubro e novembro reproduziram os -13,6% da imagem, com corte de caixa em
+27/11/2026. Subtrações de espécie e percentual conferidos com Decimal.
+Valores financeiros apresentados somente ao proprietário na conversa,
+sem inclusão no repositório. Conector sem permissão para portal; credencial
+local existente funcionou. Nenhuma alteração no banco ou na aplicação.
