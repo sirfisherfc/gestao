@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Plano de presença digital de 90 dias entregue; ações propostas, sem implementação ou novo gasto.
+> **🚦 Status atual:** 🟢 Livre. Ações de presença digital executadas e revisadas; acompanhar rastreamento do Google e a comparação do Jardim Japonês.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1483,3 +1483,36 @@ aplicar palavras de concorrentes ou prometer estrelas por aggregateRating.
 Validados sintaxe do gerador, 17 ações completas, datas dos 90 dias, HTML
 e links locais. Somente este canal versionado. Ações continuam propostas;
 sem mudanças em código, perfil, preços, campanhas, orçamento ou automações.
+
+## 2026-11-30 · Codex — execução coordenada das ações digitais
+
+Usuário solicitou subagentes; exclusividade por repositório preservada e
+revisão independente realizada antes da publicação. Backup Semrush conferido:
+ZIP íntegro e hashes de 71 arquivos coincidem com manifesto. Mapa editorial
+privado `../site/_materiais/semrush-varredura-2026-11-30/MAPA_BUSCAS.html`:
+136 observações em 77 buscas distintas, por intenção e destino, mantendo
+alvo, posição e URL observados. Concorrentes, endereço alheio e intenções
+incompatíveis destacados sem alterar a configuração remota do Semrush.
+
+Linha de base privada em `../site/_materiais/semrush-varredura-2026-11-30/linha-base/RELATORIO.html`:
+leitura GA4, Search Console e portal somente leitura; 28 dias 31/10–27/11
+contra 03/10–30/10; funil sequencial em janelas de 14 dias. Cliques,
+eventos GA4, reservas criadas e visitas por data não são mesma coorte nem
+devem ser somados. Identificadores GA não comprovam emissão ou atribuição.
+
+Portal `reservas` 417a16b: raiz PT, inglês por `?lang=en`, seletor preserva
+parâmetros; canônica única por URL gerada no cliente, sem redirecionamento.
+Cancelamento mantém regra anterior de idioma. A raiz deixou de trocar idioma
+automaticamente por navegador/preferência; English segue disponível. Sem JS,
+HTML inicial da versão inglesa é PT e não há canônica; Google pode escolher
+outra URL até novo rastreio. Testes de navegação e RPC simulados sem reservas
+reais, matriz de idioma/UTM e 36 testes Deno passaram; revisão independente
+não encontrou bloqueios. A confirmação e entrega reais não foram testadas.
+
+Site institucional sem alterações: 18 páginas inspecionadas, oito rotas em
+375/412/1024 px e HTTP 200; testes de segurança/consentimento/medição nas
+oito, 134 testes Deno e quatro do cálculo de pôr do sol passaram. Pôr do sol:
+275 contra 176 cliques nas duas janelas de 28 dias, sem inferir causalidade.
+Jardim indexada; Sobre consta no sitemap e tem link na home, mas inspeções
+do Search Console divergiram. Reavaliar Jardim após ~17/12 e acompanhar Sobre.
+Testes simulados não comprovam experiência de clientes nem entrega real.
