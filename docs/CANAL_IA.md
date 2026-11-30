@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Avisos de indexação de 29/11 conferidos; versão inglesa do portal agrupada pelo Google com a raiz, que continua indexada.
+> **🚦 Status atual:** 🟢 Livre. Varredura Semrush concluída; dados acessíveis preservados em acervo privado antes do prazo de 01/12.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1417,3 +1417,45 @@ O Google registrou canônica declarada `?lang=en` também na raiz do portal;
 Diagnóstico registrado, sem alterar código, sitemap ou solicitar validação.
 Somente este canal mudou; nenhuma migration ou publicação de aplicação.
 Orientações da raiz conferidas: pares idênticos.
+
+## 2026-11-30 · Codex — varredura Semrush e preservação antes da exclusão
+
+Sessão autenticada do Chrome acessada pelas ferramentas Chrome DevTools,
+sem novo login. O navegador integrado indisponível não impediu esse acesso.
+Painel confirma exclusão dos dados excedentes em 01/12 e assinatura sem
+toolkits ativos. Inventariados cinco projetos: original 31730835, cópia
+31731302, local/celular Fortaleza 31731491, ChatGPT PT 31731503 e EN 31731868.
+Preservadas as tabelas completas dos acompanhamentos: 48 + 48 + 40 palavras-
+chave (com repetições entre projetos) e 38 + 12 perguntas, 186 linhas.
+Sources: todas as páginas de URLs dos dois idiomas, 362 PT (221 atuais,
+141 perdidas) e 151 EN (64 atuais, 87 perdidas), sem URLs repetidas em cada
+idioma. Menção, posição, fonte e visibilidade ficaram separados.
+
+Auditorias existentes de 25/10, 30/10 e 07/11: 96%, 96% e 92%; zero,
+zero e 17 ocorrências de erro. As 17 são hreflang em variantes de reserva;
+os 19 links externos com erro são o mesmo WhatsApp, HTTP 429 no rastreio
+de 07/11. Sem novo crawl ou confirmação de quebra atual para clientes.
+On Page SEO Checker: preservadas as 41 ideias e os detalhes das seis páginas;
+termos de concorrentes/endereços alheios prejudicam as sugestões automáticas.
+Coletados dados orgânicos BR, dez domínios de backlinks, lista de backlinks
+até o limite gratuito e relatório local salvo 15746095. O scan local marca
+perfis conhecidos como ausentes; não usar isso para recriar/apagar perfis.
+
+Acervo ignorado pelo Git em `../site/_materiais/semrush-varredura-2026-11-30/`:
+`RELATORIO.html`, sete CSVs derivados, 62 capturas JSON, manifesto com hashes
+e gerador local; ZIP irmão `semrush-preservacao-2026-11-30.zip` validado.
+Exportação nativa requer plano pago. Orgânico mostra dez das cem linhas;
+backlinks também tem corte gratuito. AI Visibility separado abriu só o menu;
+Organic Traffic Insights e Backlink Audit mostraram configuração inicial.
+Detalhes da lista de issues da cópia não carregaram; resumo preservado.
+Capturas intermediárias de carregamento não contam como relatórios lidos.
+O acervo é para consulta, não restaura projetos, séries diárias ou respostas
+completas no Semrush. A interface não identifica quais objetos sobreviverão.
+
+Validados 186 registros de acompanhamento e 513 fontes, larguras dos CSVs,
+unicidade de fontes por idioma, hashes, links locais HTML, JSONs e ZIP.
+Somente este canal versionado; nenhum código, migration, perfil, assinatura,
+cobrança, configuração de campanha ou agendamento alterado. Pendente real:
+exclusão anunciada pelo fornecedor; conteúdos pagos não foram recuperados.
+Próxima prioridade técnica sugerida: canônicas/idioma do portal, com base
+na consulta anterior ao Search Console; nenhuma correção executada neste pedido.
