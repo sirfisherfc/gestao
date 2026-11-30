@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Parcial do teste A/B Meta QR consultada em 30/11; campanha termina em 03/12, 9h de Fortaleza.
+> **🚦 Status atual:** 🟢 Livre. Reel de 30/11 impulsionado individualmente, programado 30/11–07/12 às 11h de Fortaleza; Meta aguardando análise na entrega.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1370,3 +1370,27 @@ Sem código, migration, escrita no banco, mudança de campanha ou agendamento.
 Pendente: comparação dos sete dias após 03/12 às 9h, com margem para
 processamento. Leituras e cálculos conferidos; orientações da raiz idênticas
 às cópias versionadas.
+
+## 2026-11-30 · Codex — impulsionamento individual do Reel de hoje
+
+Escolha expressa do proprietário: individual, teto R$200, sete dias.
+Campanha `120255167040960120` criada pausada e depois ativada, com
+R$170 de mídia e R$30 de reserva; semelhante QR 1%, 20 km, 21–65 anos,
+somente Instagram, expansão desligada. Reel `18129338305912751`, legenda
+original, CTA para /conheca/, otimização LPV e UTM própria.
+Janela 30/11–07/12 às 11h de Fortaleza; conta exibe 12h.
+
+Relidos conta, elegibilidade, origem do público, quatro entidades,
+hierarquia, segmentação, verba, datas, CTA e UTMs. Destino confirmado
+por API (`call_to_action.value.link`) e interface; página abriu no navegador.
+Três níveis ACTIVE; anúncio PENDING_REVIEW na leitura final,
+aprovação/entrega pendentes.
+Status das campanhas anteriores preservados e rascunho preexistente
+intocado. Sem novo teste A/B, alteração de site, banco ou atendimento.
+Nova exposição ao semelhante durante o fim do A/B deve constar da análise.
+
+Alterados somente este canal e `docs/TESTE_PUBLICOS_QR_2026-11-26.md`;
+recibos/executor privados em `tmp/impulsionar-reel-2026-11-30/`. Prévia,
+cinco rejeições offline de plano divergente e leituras reais aprovadas.
+Nenhuma migration ou rotina recorrente. Pendente: processamento da Meta
+e conferência de desempenho após iniciar; sem nova autorização de gasto.

@@ -112,3 +112,48 @@ exposições; o teste mede estas duas estratégias, não incremento de lucro.
 Referências oficiais:
 [divisão aleatória e variável única](https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/split-testing),
 [objetivos e landing page views](https://developers.facebook.com/docs/marketing-api/reference/adcampaigngroup/).
+
+## Campanha individual adicional de 30/11
+
+O proprietário escolheu impulsionar individualmente o novo Reel publicado
+em 30/11 às 9h42 de Fortaleza, sem novo teste A/B. Post original:
+https://www.instagram.com/reel/DgXbdQmRmLs/ (mídia `18129338305912751`).
+
+- Campanha `120255167040960120`, conjunto `120255167041160120`,
+  criativo `2265939224317672` e anúncio `120255167041900120`.
+- Nome: `SF | Reel Orla 30nov2026 | Semelhante QR`.
+- Teto autorizado R$200: R$170 de mídia em orçamento total e R$30
+  reservados para cobranças adicionais. Nenhuma verba A/B adicional usada.
+- Programação: **30/11 às 11h até 07/12 às 11h, Fortaleza**;
+  a conta Meta exibe 12h em America/Noronha.
+- Semelhante QR 1%, excluindo a base QR; raio de 20 km, 21–65 anos,
+  Instagram feed, Stories e Reels. Advantage+ Audience e expansões de
+  semelhante/público personalizado desligados, relidos em zero.
+- Tráfego com otimização LANDING_PAGE_VIEWS e CTA Saiba mais para
+  https://www.sirfisher.com.br/conheca/ . Vídeo e legenda originais.
+- UTM `reel_orla_semelhante_20261130`, `instagram / paid_social`,
+  conteúdo `ig_18129338305912751`, ID dinâmico da nova campanha.
+
+As quatro entidades foram criadas pausadas, relidas e conferidas antes
+da ativação. O destino foi confirmado tanto no campo URL do site do
+Gerenciador quanto por GET `creative.call_to_action.value.link`; este
+último devolve o link mesmo quando `object_url`/`object_story_spec`
+não aparecem no criativo baseado em Reel existente. Identidade, conta,
+elegibilidade do post, origem do semelhante, verba, hierarquia, janela,
+segmentação e UTMs foram verificadas. A página publicada abriu normalmente
+no navegador; pedidos diretos do Python receberam HTTP 403.
+
+Os três níveis foram relidos ACTIVE; o anúncio passou
+de IN_PROCESS para PENDING_REVIEW na leitura final.
+Ativação/programação não comprovam aprovação ou entrega. Campanhas
+anteriores e seu status foram preservados; o rascunho preexistente no
+Gerenciador não foi publicado. Essa campanha acrescenta exposição ao mesmo
+público enquanto a rodada A/B termina; registrar esse contexto na análise,
+sem interpretar o teste como incremento isolado de vendas.
+
+Plano, executor pontual e recibos privados em
+`tmp/impulsionar-reel-2026-11-30/`, ignorados pelo Git. O executor grava IDs
+e operação pendente a cada criação e bloqueia repetição incerta.
+Prévia e cinco tentativas de alterar indevidamente verba, teto, destino,
+mídia e idade foram verificadas sem rede; nenhum agendamento recorrente,
+migration, evento de teste ou mudança no atendimento foi feito.
