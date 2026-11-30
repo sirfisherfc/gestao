@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Teste A/B Meta aberto × semelhante QR criado, conferido e programado; teto R$300 e início 26/11 às 9h de Fortaleza.
+> **🚦 Status atual:** 🟢 Livre. Parcial do teste A/B Meta QR consultada em 30/11; campanha termina em 03/12, 9h de Fortaleza.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1350,3 +1350,23 @@ outubro e novembro reproduziram os -13,6% da imagem, com corte de caixa em
 Valores financeiros apresentados somente ao proprietário na conversa,
 sem inclusão no repositório. Conector sem permissão para portal; credencial
 local existente funcionou. Nenhuma alteração no banco ou na aplicação.
+
+## 2026-11-30 · Codex — resultado parcial do teste A/B Instagram QR
+
+Identidade @sirfisherfc, conta de mídia e campanhas conferidas por GET.
+Ambos os grupos seguem ACTIVE, com verba e término programados preservados.
+Relatório de 26–30/11, sem paginação pendente: semelhante QR tem menor
+custo por landing page view; comparação ainda parcial, sem vencedor final.
+GA4 oficial consultado pelo MCP: sessões, engajamento e cliques por campanha
+e host; sem eventos de confirmação/comparecimento para as duas UTMs.
+Portal validado com credencial local existente e rota somente de leitura:
+nenhuma reserva vinculada às duas UTMs desde o início do teste. Isso não
+mede clientes sem reserva nem comprova ausência de vendas. Fuso Meta Noronha
+e GA4 Fortaleza, dia corrente incompleto e processamento ressalvados.
+
+Somente este registro foi alterado; agregados privados em
+`tmp/teste-publicos-qr-2026-11-25/*2026-11-30.json`, ignorados pelo Git.
+Sem código, migration, escrita no banco, mudança de campanha ou agendamento.
+Pendente: comparação dos sete dias após 03/12 às 9h, com margem para
+processamento. Leituras e cálculos conferidos; orientações da raiz idênticas
+às cópias versionadas.
