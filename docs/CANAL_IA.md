@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Reel de 30/11 impulsionado individualmente, programado 30/11–07/12 às 11h de Fortaleza; Meta aguardando análise na entrega.
+> **🚦 Status atual:** 🟢 Livre. Avisos de indexação de 29/11 conferidos; versão inglesa do portal agrupada pelo Google com a raiz, que continua indexada.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1394,3 +1394,26 @@ recibos/executor privados em `tmp/impulsionar-reel-2026-11-30/`. Prévia,
 cinco rejeições offline de plano divergente e leituras reais aprovadas.
 Nenhuma migration ou rotina recorrente. Pendente: processamento da Meta
 e conferência de desempenho após iniciar; sem nova autorização de gasto.
+
+## 2026-11-30 · Codex — dois avisos de indexação do Google
+
+Lidos os e-mails de 29/11 às 20h07 e 20h10 de Fortaleza: um sobre URLs
+do sitemap e outro sobre o site, ambos com o motivo de canônica diferente.
+Consulta real pela URL Inspection API, com a conta de serviço existente:
+`https://reservas.sirfisher.com.br/?lang=en` apresenta exatamente esse
+motivo; declara a si mesma, mas o Google escolheu a raiz do portal.
+Rastreio de 28/11 às 15h06 UTC; URL consta do sitemap do portal.
+Os dois avisos são compatíveis com esse mesmo caso; os e-mails não trazem
+lista de URLs e o relatório agregado não foi aberto (navegador integrado
+indisponível), portanto não se afirma que não existam outros exemplos.
+
+É o mesmo portal, mas outra URL em relação ao aviso anterior:
+`?sf_cta=topo` continua como alternativa com canônica adequada. A raiz do
+portal está indexada; `?lang=pt` também. No sitemap do site institucional,
+14 das 15 URLs estão indexadas; `/sobre/` está detectada, ainda não indexada,
+por outro motivo. `/reservas/` e `/jardim-japones/` seguem indexadas.
+O Google registrou canônica declarada `?lang=en` também na raiz do portal;
+`assets/js/i18n.js` muda a canônica conforme idioma escolhido/salvo/navegador.
+Diagnóstico registrado, sem alterar código, sitemap ou solicitar validação.
+Somente este canal mudou; nenhuma migration ou publicação de aplicação.
+Orientações da raiz conferidas: pares idênticos.
