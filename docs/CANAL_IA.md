@@ -1516,3 +1516,19 @@ oito, 134 testes Deno e quatro do cálculo de pôr do sol passaram. Pôr do sol:
 Jardim indexada; Sobre consta no sitemap e tem link na home, mas inspeções
 do Search Console divergiram. Reavaliar Jardim após ~17/12 e acompanhar Sobre.
 Testes simulados não comprovam experiência de clientes nem entrega real.
+
+## 2026-12-01 · Claude Code — pôr do sol no Jotform e ciclo da cota
+
+Direct real de 30/11 respondeu "não tenho essa informação confirmada" a
+"dá pra ver o pôr do sol?". Causa: a seção PÔR DO SOL de uma fonte só tinha
+ressalvas ("mesa com vista e clima não são confirmados pelo agente") e o
+item 8 da outra mandava "mesa com vista" ao WhatsApp. No Jotform: as duas
+fontes reescritas com o sim primeiro e a tabela mensal, uma ação Always talk
+about com link obrigatório e três perguntas e respostas (fila de pendentes
+vazia). Prévia: três variações certas e dois controles (reserva, horário)
+sem interferência. A cliente não recebeu correção; depende do proprietário.
+
+Cota: 34/100 em 01/12. O ciclo da conta vai do dia 2 ao dia 2 e renova em
+02/12, à 0h do horário de Nova York (2h em Fortaleza), conforme My Account →
+Usage; não segue o mês do calendário. Detalhes em
+`docs/instagram-atendimento/JOTFORM.md`. Somente documentação versionada.

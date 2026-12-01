@@ -70,6 +70,15 @@ Não prometa prazo, ligação ou providência que a equipe ainda não assumiu.
 **Localização:** Av. Beira Mar, 3421, Meireles, Fortaleza, em frente ao Jardim
 Japonês, do lado do mar. Rota: https://www.sirfisher.com.br/como-chegar/
 
+**Pôr do sol:** dá para ver, e a resposta começa por esse sim. As mesas ficam
+voltadas para a orla do Meireles e o sol se põe à esquerda de quem olha o mar,
+na direção da Praia de Iracema. Em Fortaleza, ocorre entre 17h25 e 17h56,
+conforme o mês. Tabela mensal e horário do dia:
+https://www.sirfisher.com.br/por-do-sol/ . Sugestão de chegada: entre 16h e 16h30.
+Complementos, depois do sim: a equipe define a mesa na chegada, a reserva não
+escolhe mesa, e o clima pode esconder o sol. Não responder "não confirmado"
+(erro real corrigido em 01/12/2026; ver [JOTFORM.md](JOTFORM.md)).
+
 **Horário regular:** domingo a quinta, 9h às 22h15; sexta e sábado, 9h às 23h.
 Para “hoje” ou “amanhã”, confira a data no fuso de Fortaleza e as exceções.
 Se a ferramenta não fornecer a data atual, peça a data da visita.

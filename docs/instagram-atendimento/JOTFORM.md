@@ -1,5 +1,41 @@
 # Atendimento ativo no Jotform
 
+Correção de **01/12/2026**: num Direct real de 30/11, às 21h35, "Aí também
+dá pra ver o pôr do sol?" recebeu "Não tenho essa informação confirmada". O
+pôr do sol é o 8º assunto do histórico (74 conversas, ver
+[book](../BOOK_QA_ATENDIMENTO.md)) e tem página própria no site. Causa: a
+única seção sobre o assunto, na fonte "Regras de Encaminhamento" de 13.641
+caracteres, só trazia ressalvas e terminava com "Mesa com vista e clima não
+são confirmados pelo agente". A outra fonte de mesmo nome mandava "mesa com
+vista para o mar" ao WhatsApp. Nada dizia que dá para ver. Alterações:
+
+- Fonte de 13.641 caracteres, agora 14.547: a seção PÔR DO SOL começa com
+  "Sim, dá para ver o pôr do sol do Sir Fisher", traz o lado do mar, a tabela
+  dos 12 meses, a chegada entre 16h e 16h30 e o link da página. Mesa definida
+  na chegada e visibilidade por clima ficaram como complemento, depois do sim.
+- Fonte de 25.785 caracteres, agora 26.032: o item 8 passou a "Dá para ver o
+  pôr do sol? Posso escolher uma mesa com vista para o mar?", com "Dá sim!",
+  horário, link e mesa definida na chegada, sem WhatsApp.
+- Ação nova **Always talk about** para pôr do sol, sunset, fim de tarde, vista
+  para o mar ou mesa com vista: resposta curta que começa com "Dá sim!" (ou pelo
+  horário), com tabela mensal, chegada entre 16h e 16h30 e link obrigatório de
+  https://www.sirfisher.com.br/por-do-sol/ . Não vale para Réveillon,
+  reclamação ou alteração de reserva.
+- Perguntas e respostas: a pergunta da cliente (antes pendente, a fila ficou
+  vazia), "Que horas é o pôr do sol?" e "Tem mesa com vista para o pôr do sol?".
+
+Prévia do Instagram, cada cenário em sessão nova. A primeira versão da ação
+começava por "que dá sim para ver…" e o modelo copiou esse início, sem o
+link; a ação foi reescrita no formato da ação de promoções ("resposta curta…
+sem repetir estas instruções"). Depois disso: a pergunta exata da cliente,
+"que horas o sol se põe hoje? dá pra ver daí?" (17h33 em 01/12, igual ao
+site) e "mesa com vista pro mar? queria ir ver o sunset" receberam "Dá sim!"
+e o link. Controles sem interferência: "Precisa fazer reserva pra ir no fim
+de tarde?" manteve o texto fixo de reserva; horário de domingo saiu 9h às
+22h15. A cliente não recebeu correção automática; enviar resposta manual
+depende de pedido do proprietário. Lição repetida do vinho: ressalva sem a
+afirmação principal faz o modelo responder "não confirmado".
+
 Correção de **22/11/2026**: dois erros reais em Directs de 19 e 20/11.
 "Precisa fazer reserva?" recebeu "Sim" e o portal. "Ainda tem essa promoção
 em dobro?" e "Se tem a promoção do almoço em dobro as terças feiras"
@@ -282,10 +318,16 @@ uma região ou um modelo específico.
 ## Custo e manutenção
 
 Plano **Starter gratuito**, sem cartão ou contratação. A conta mostrou
-**26 de 100 conversas mensais usadas em 22/11/2026**, depois dos testes de
-promoções e reserva (20 em 18/11, no complemento de filtros; 19 após o
-primeiro teste de Story; o registro de 02/11 era 2/100). Filtro sem resposta não comprova isenção
-de consumo e 100 conversas não são 100 mensagens. A cota é da conta do
+**34 de 100 conversas mensais usadas em 01/12/2026**, depois dos testes do
+pôr do sol (26 em 22/11, após promoções e reserva; 20 em 18/11; o registro
+de 02/11 era 2/100). Filtro sem resposta não comprova isenção
+de consumo e 100 conversas não são 100 mensagens.
+O ciclo não segue o mês do calendário: em **My Account → Usage**
+(https://www.jotform.com/myaccount/usage), o Jotform informa a renovação
+em **2 de dezembro de 2026, 0h no horário de Nova York (2h em Fortaleza)**.
+O ciclo vai do dia 2 ao dia 2, coincidindo com a ativação em 02/11. Por isso
+o contador ainda não tinha zerado em 01/12. Conferir a data nessa página
+antes de concluir que a cota renovou. A cota é da conta do
 proprietário e pode ser compartilhada com outros agentes que ele criar.
 Ao atingir a cota, o fornecedor para de responder até a renovação ou troca
 de plano. Não contratar nem prometer cobertura mensal integral sem medir
