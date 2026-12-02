@@ -1530,6 +1530,13 @@ contexto. Prévia Instagram: esclarecimento, página direta após “Réveillon�
 WhatsApp correto em duas consultas. Não houve teste no Direct real. Detalhes
 em `docs/instagram-atendimento/JOTFORM.md`.
 
+Busca complementar no mesmo dia: as nove fontes de texto foram abertas e
+examinadas integralmente, sem ocorrência de 4272, inclusive com separadores.
+As 12 perguntas e respostas, as ações e a persona examinadas também não
+mostraram esse final. Erro de geração ou transcrição é possível, sem prova da
+origem da resposta relatada; outras origens e versões históricas não foram
+excluídas.
+
 ## 2026-12-01 · Claude Code — pôr do sol no Jotform e ciclo da cota
 
 Direct real de 30/11 respondeu "não tenho essa informação confirmada" a

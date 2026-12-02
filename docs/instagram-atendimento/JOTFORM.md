@@ -12,6 +12,13 @@ recebeu a página direta; perguntas pelo WhatsApp do evento receberam o link
 correto. As ações foram relidas no painel. Não houve novo teste no Direct real;
 a prévia não garante todas as respostas futuras nem identifica a origem do erro.
 
+**Busca complementar em 02/12/2026:** as nove fontes de texto cadastradas
+foram abertas e examinadas pelo conteúdo integral; nenhuma contém a sequência
+4272, inclusive com espaços, pontos ou hífens entre os dígitos. As 12 perguntas
+e respostas, as ações e a persona também não mostraram esse final. Isso torna
+possível um erro de geração ou transcrição, mas não prova a causa da resposta
+relatada nem exclui outras origens ou alterações históricas da base.
+
 Correção de **01/12/2026**: num Direct real de 30/11, às 21h35, "Aí também
 dá pra ver o pôr do sol?" recebeu "Não tenho essa informação confirmada". O
 pôr do sol é o 8º assunto do histórico (74 conversas, ver
