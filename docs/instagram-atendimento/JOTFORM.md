@@ -1,13 +1,16 @@
 # Atendimento ativo no Jotform
 
-**Pendente em 02/12/2026:** relato do proprietário mostra resposta do bot
-com WhatsApp final 4272 numa consulta de Réveillon. O proprietário confirmou
-(85) 98854-4274; a página pública do evento também usa esse número. Conferir
-e corrigir no painel as fontes, perguntas e ações que possam conter o número
-incorreto; orientar o link direto https://www.sirfisher.com.br/reveillon/ e
-pedir contexto para “Valor?” isolado. Testar na prévia e reler a configuração.
-O painel não foi acessado nesta sessão; alterações locais na documentação
-não alteram o agente e não comprovam a correção em produção.
+**Revisão de 02/12/2026:** o proprietário relatou resposta do bot com WhatsApp
+final 4272 e confirmou (85) 98854-4274. A página pública do evento usa 4274.
+Na persona, ação de contato e FAQ de encaminhamento examinadas, o contato já
+era o correto; a origem exata do 4272 não foi identificada. A ação de contato
+passou a exibir número e link juntos. Criada ação para perguntar se “Valor?”
+sem contexto se refere a Réveillon, cardápio ou outro evento. A ação existente
+de Réveillon já aponta para https://www.sirfisher.com.br/reveillon/ .
+Na prévia Instagram, “Valor?” pediu esclarecimento; em seguida “Réveillon”
+recebeu a página direta; perguntas pelo WhatsApp do evento receberam o link
+correto. As ações foram relidas no painel. Não houve novo teste no Direct real;
+a prévia não garante todas as respostas futuras nem identifica a origem do erro.
 
 Correção de **01/12/2026**: num Direct real de 30/11, às 21h35, "Aí também
 dá pra ver o pôr do sol?" recebeu "Não tenho essa informação confirmada". O
