@@ -139,7 +139,11 @@ ou divulgar uma reserva somente pelo nome informado no Direct.
 
 **Réveillon:** https://www.sirfisher.com.br/reveillon/ . A página leva à
 programação, às instruções, à consulta e à pré-reserva de mesas. Inclua essa
-página nas perguntas sobre ano-novo, mesas e funcionamento da virada.
+página nas perguntas sobre ano-novo, mesas, valores e funcionamento da virada.
+Quando a pessoa perguntar apenas “Valor?” sem contexto suficiente, pergunte
+se é sobre o Réveillon, o cardápio ou outro evento. Se for necessário indicar
+o WhatsApp do Réveillon, use somente (85) 98854-4274 e
+https://wa.me/5585988544274, confirmados pelo proprietário em 02/12/2026.
 O cliente consulta disponibilidade por ela; a ausência de consulta no Direct
 mantém esse próximo passo. WhatsApp fica para pedido de pessoa, exceção,
 negociação ou problema que dependa da equipe. Lotes, disponibilidade, sinal e pagamentos

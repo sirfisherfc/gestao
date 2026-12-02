@@ -1,5 +1,14 @@
 # Atendimento ativo no Jotform
 
+**Pendente em 02/12/2026:** relato do proprietário mostra resposta do bot
+com WhatsApp final 4272 numa consulta de Réveillon. O proprietário confirmou
+(85) 98854-4274; a página pública do evento também usa esse número. Conferir
+e corrigir no painel as fontes, perguntas e ações que possam conter o número
+incorreto; orientar o link direto https://www.sirfisher.com.br/reveillon/ e
+pedir contexto para “Valor?” isolado. Testar na prévia e reler a configuração.
+O painel não foi acessado nesta sessão; alterações locais na documentação
+não alteram o agente e não comprovam a correção em produção.
+
 Correção de **01/12/2026**: num Direct real de 30/11, às 21h35, "Aí também
 dá pra ver o pôr do sol?" recebeu "Não tenho essa informação confirmada". O
 pôr do sol é o 8º assunto do histórico (74 conversas, ver

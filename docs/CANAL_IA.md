@@ -1517,6 +1517,16 @@ Jardim indexada; Sobre consta no sitemap e tem link na home, mas inspeções
 do Search Console divergiram. Reavaliar Jardim após ~17/12 e acompanhar Sobre.
 Testes simulados não comprovam experiência de clientes nem entrega real.
 
+## 2026-12-02 · Codex — divergência do WhatsApp no Jotform pendente
+
+O proprietário mostrou resposta do bot com final 4272 e confirmou o número
+(85) 98854-4274 para Réveillon. Página pública do evento retornou HTTP 200 e
+seu botão usa 4274. A documentação local foi reforçada com esse número,
+o link direto e a pergunta de esclarecimento para “Valor?” sem contexto.
+O navegador integrado estava indisponível; não houve acesso ou alteração no
+Jotform. Conferir e corrigir suas fontes e ações e testar na prévia antes de
+considerar o problema resolvido. Ver `docs/instagram-atendimento/JOTFORM.md`.
+
 ## 2026-12-01 · Claude Code — pôr do sol no Jotform e ciclo da cota
 
 Direct real de 30/11 respondeu "não tenho essa informação confirmada" a
