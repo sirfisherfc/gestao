@@ -19,6 +19,25 @@ e respostas, as ações e a persona também não mostraram esse final. Isso torn
 possível um erro de geração ou transcrição, mas não prova a causa da resposta
 relatada nem exclui outras origens ou alterações históricas da base.
 
+**Atendimento e testes de 02/12/2026:** busca de 4272 em Conversations
+retornou nove registros: a conversa de Réveillon com o número incorreto e
+oito registros de outro perfil cujo identificador contém a sequência. Arquivo
+e lixeira estavam vazios. A busca do fornecedor não comprova todas as grafias
+ou histórico removido. Na conversa afetada, foi enviada às 17h33 uma correção
+com desculpas, 4274, link de WhatsApp e página direta do evento, visível no
+histórico Jotform; leitura pela cliente não foi confirmada. O atendimento foi
+assumido manualmente e segue em Live Chats: End Chat foi evitado porque o
+painel avisa que impede resposta até iniciar nova conversa. A IA não responde
+nessa conversa enquanto estiver assumida; acompanhar eventual resposta.
+
+Na prévia, pergunta explícita sobre preço de mesa trouxe a página correta,
+mas mencionou WhatsApp sem o link; pedido seguinte de telefone trouxe 4274
+e link. A ação de informação desconhecida foi ajustada para excluir consultas
+iniciais de Réveillon e perguntas sem contexto. Reteste de preço ainda ofereceu
+WhatsApp sem fornecer o link, embora tenha enviado a página correta. A ação
+salva não garante aderência perfeita; acompanhar respostas reais. A prévia não
+testa o conteúdo visual do Story recebido pela cliente.
+
 Correção de **01/12/2026**: num Direct real de 30/11, às 21h35, "Aí também
 dá pra ver o pôr do sol?" recebeu "Não tenho essa informação confirmada". O
 pôr do sol é o 8º assunto do histórico (74 conversas, ver

@@ -1537,6 +1537,16 @@ mostraram esse final. Erro de geração ou transcrição é possível, sem prova
 origem da resposta relatada; outras origens e versões históricas não foram
 excluídas.
 
+Atendimento posterior: busca por 4272 em Conversations trouxe nove registros,
+um com a resposta errada e oito de outro perfil cujo identificador contém a
+sequência; arquivo e lixeira vazios. A cliente recebeu correção às 17h33 no
+histórico Jotform, sem confirmação de leitura. Atendimento permanece assumido
+manualmente em Live Chats; fechar impediria respostas até novo chat, conforme
+aviso do painel. Prévia: preço levou à página correta, mas ofereceu WhatsApp
+sem link; pedido explícito de telefone trouxe 4274 e link. Ajustada a ação
+de informação desconhecida para excluir Réveillon e valor sem contexto; no
+reteste ainda ofereceu WhatsApp sem o link. Detalhes em JOTFORM.md.
+
 ## 2026-12-01 · Claude Code — pôr do sol no Jotform e ciclo da cota
 
 Direct real de 30/11 respondeu "não tenho essa informação confirmada" a
