@@ -1747,3 +1747,13 @@ Campanha Pesquisa local e Maps relida na conta: publicada e pendente de
 início em 04/12, orçamento total R$280 e fim em 17/12. Anúncio ainda em
 análise, com status não qualificada na consulta; aprovação e entrega no Maps
 não confirmadas. Nenhuma alteração de campanha ou orçamento.
+
+## 2026-12-03 · Codex — conferência do dia 30/11 no resumo
+
+Consulta somente de leitura no portal confirmou que o gráfico diário de
+30/11/2026 está sem realizado, embora existam registros Stone na data. Não
+há sangria cadastrada para 30/11; a última registrada é de 29/11. O corte
+existente exige Stone e sangria para incluir o dia completo no gráfico e no
+realizado da meta. Ausência de sangria não comprova valor zero. Nenhum dado
+financeiro foi alterado; é necessário conferir e registrar o valor real da
+sangria pelo fluxo habitual para atualizar o corte.
