@@ -1577,3 +1577,11 @@ acréscimos do caixa. O painel passou a atribuir pedidos ao vendedor logado
 em 27/10, por volta das 22h24. O horário da carga nos aparelhos segue pendente.
 Planilha e dados em `tmp/teknisa/`, fora do Git. Consulta de leitura já
 conferida. Nenhuma alteração no Teknisa, migration ou publicação de interface.
+
+**Consulta por turno:** cruzadas 1.995 vendas da produtividade com as notas
+aceitas em produção. Caixa e sequência identificaram cada venda. Série,
+número, chave fiscal normalizada e valor líquido bateram com a nota.
+Das vendas com acréscimo, 777 ficaram entre 07h e 16h30 e 871 de 16h30
+ao fim do dia, com 16h30 já no segundo turno. Os subtotais por vendedor e
+o total geral fecharam em centavos com a planilha anterior. A planilha por
+turno fica em `tmp/teknisa/`. O guia de integração documenta a leitura.

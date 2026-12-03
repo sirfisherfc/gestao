@@ -153,6 +153,27 @@ O cálculo com dados já normalizados de outra fonte também está disponível
 em `vendas.garcons.resumir`. Os testes usam valores fictícios; a validação
 real mostrou apenas cobertura e formato.
 
+### Acréscimos pelo horário da venda
+
+A consulta de 26/10 a 25/11/2026 cruzou a Produtividade por Vendedor com
+**Transmissão de NFC-e (Consumidor Final)**. A leitura do filtro usa
+`POST /backend_man/index.php/vnd20000_transmissaonfce`, em Produção, com
+unidade, intervalo `DTVENDA` e situação Aceita (`SITUACAO = A`). Faça a
+consulta em intervalos curtos e confira a cobertura do período de caixa.
+
+Cruze por unidade, loja, caixa e sequência da venda (`NRSEQVENDA`).
+Confirme que há uma única nota aceita por venda concluída, que a série e o
+número coincidem, que os dígitos da chave fiscal são iguais e que a soma
+líquida dos itens bate com o total fiscal. Use a hora local de `DTVENDA`
+para classificar todos os acréscimos (`ACR`) daquela venda. Deixe para
+conferência as vendas com vínculo ambíguo ou sem horário comprovado.
+
+O relatório de produtividade segue a data de movimento do caixa. O filtro
+continua excluindo vendas sem vendedor associado. Mantenha os campos
+fiscais e do consumidor na memória da sessão e exporte apenas os campos
+necessários ao relatório privado. Cada consulta feita nesta conferência
+retornou menos de 1.000 registros, o limite solicitado ao sistema.
+
 ## Arquivos da entrega da ferramenta
 
 - `scripts/teknisa/teknisa.mjs`: entrada e catálogo de comandos.
