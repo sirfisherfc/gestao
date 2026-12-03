@@ -120,7 +120,7 @@ CATEGORIAS = [
     {
         "id": "petiscos",
         "nome": "Petiscos e porções",
-        "resumo": "Porções para compartilhar.",
+        "resumo": None,
         "grupo": "comer",
         "subgrupos": [
             {"id": "mar", "nome": "Do mar"},
@@ -148,14 +148,14 @@ CATEGORIAS = [
     {
         "id": "sobremesas",
         "nome": "Sobremesas e café",
-        "resumo": "Sobremesas e café.",
+        "resumo": None,
         "grupo": "comer",
         "subgrupos": [],
     },
     {
         "id": "cervejas",
         "nome": "Cervejas e chope",
-        "resumo": "Long neck, garrafa 600 e chope.",
+        "resumo": 'Chope, long necks e garrafas de 600 mL.',
         "grupo": "beber",
         "subgrupos": [],
     },
@@ -183,7 +183,7 @@ CATEGORIAS = [
     {
         "id": "extras",
         "nome": "Extras e serviços",
-        "resumo": "Adicionais, itens de apoio e cobranças da casa.",
+        "resumo": None,
         "grupo": "extras",
         "subgrupos": [
             {"id": "comestiveis", "nome": "Adicionais do prato"},
@@ -337,9 +337,9 @@ p("sir-fisher-fish-n-chips", "fish-and-chips",
   "Sir Fisher — Fish & Chips",
   4500,
   nome_original="Sir Fisher - Fish N’ Chips",
-  descritor="pescada amarela em crosta de panko, com batatas",
-  descricao="Pescada amarela empanada no panko, com batatas palito.",
-  detalhe="Pescada amarela empanada no panko, servida com batatas palito.",
+  descritor=None,
+  descricao='Pescada amarela empanada no panko com batatas palito.',
+  detalhe=None,
   porcao_=PORCAO_FISH,
   alimentar_=alimentar(["PEIXE", "GLÚTEN", "OVO"]),
   foto={"base": "prato", "larguras": [800, 1200],
@@ -361,10 +361,9 @@ p("london-fish-n-chips", "fish-and-chips",
   "London — Fish & Chips",
   4500,
   nome_original="London - Fish N’ Chips",
-  descritor="peixe em massa fermentada na cerveja, com batatas",
-  descricao="Peixe envolto em leve massa fermentada na cerveja e frito até "
-            "dourar. Acompanha batatas crocantes.",
-  detalhe="Peixe em massa fermentada na cerveja, servido com batatas fritas.",
+  descritor=None,
+  descricao='Peixe frito em massa fermentada na cerveja, com batatas fritas.',
+  detalhe=None,
   porcao_=PORCAO_FISH,
   alimentar_=alimentar(["PEIXE", "GLÚTEN", "OVO"]),
   foto={"base": "london-fish-and-chips-sir-fisher", "larguras": [440, 660],
@@ -403,8 +402,7 @@ p("patinha-de-caranguejo", "petiscos",
 
 p("bolinha-de-peixe-cremosa", "petiscos",
   "Bolinha de Peixe Cremosa", 4400, sub="mar",
-  descricao="Seis bolinhas de pescada amarela com recheio cremoso de cream "
-            "cheese.",
+  descricao='Bolinhas de pescada amarela recheadas com cream cheese.',
   porcao_=porcao(texto="6 unidades / 300 g",
                  total={"valor": 300, "unidade": "g"},
                  unidades={"quantidade": 6, "rotulo": "bolinhas"},
@@ -422,9 +420,9 @@ p("bolinha-de-peixe-cremosa", "petiscos",
 
 p("newcastle", "petiscos",
   "NewCastle", 6000, sub="mar",
-  descritor="camarões empanados com batatas",
-  descricao="Camarões empanados no panko, com batatas.",
-  detalhe="Camarões empanados no panko, servidos com batatas.",
+  descritor=None,
+  descricao='Camarões empanados no panko com batatas fritas.',
+  detalhe='Camarões empanados no panko.',
   inclui=["Porção de batatas"],
   porcao_=porcao(texto="250 g",
                  principal={"valor": 250, "unidade": "g",
@@ -446,8 +444,7 @@ p("newcastle", "petiscos",
 p("crocante-carne-de-sol", "petiscos",
   "Crocante de Carne de Sol com Abóbora", 3800, sub="terra",
   nome_original="Crocante de Carne de Sol com...",
-  descricao="Seis bolinhos crocantes em leve massa de abóbora, com recheio "
-            "cremoso de carne de sol.",
+  descricao='Bolinhos de massa de abóbora recheados com carne de sol.',
   porcao_=porcao(texto="6 unidades / 360 g",
                  total={"valor": 360, "unidade": "g"},
                  unidades={"quantidade": 6, "rotulo": "bolinhos"},
@@ -465,8 +462,7 @@ p("crocante-carne-de-sol", "petiscos",
 p("crocante-calabresa", "petiscos",
   "Crocante de Calabresa e Alho Poró", 3800, sub="terra",
   nome_original="Crocante de Calabresa e Alho...",
-  descricao="Seis bolinhos crocantes recheados com calabresa frita e "
-            "alho-poró.",
+  descricao='Bolinhos recheados com calabresa frita e alho-poró.',
   porcao_=porcao(texto="6 unidades / 360 g",
                  total={"valor": 360, "unidade": "g"},
                  unidades={"quantidade": 6, "rotulo": "bolinhos"},
@@ -576,7 +572,7 @@ p("camarao-alho-e-oleo", "petiscos",
 
 p("dadinho-de-tapioca", "petiscos",
   "Dadinho de Tapioca", 2900, sub="terra",
-  descricao="Doze dadinhos de tapioca com molho especial.",
+  descricao='Dadinhos de tapioca com molho especial.',
   inclui=["Molho especial"],
   porcao_=porcao(texto="12 unidades",
                  unidades={"quantidade": 12, "rotulo": "dadinhos"},
@@ -609,7 +605,7 @@ p("calabresa-acebolada-com-fritas", "petiscos",
 
 p("macaxeira-ou-batata-frita", "petiscos",
   "Macaxeira Frita ou Batata Frita", 2700, sub="fritas",
-  descricao="Macaxeira ou batata frita, douradinhas. Escolha uma das duas.",
+  descricao=None,
   opcoes=[{"texto": "Macaxeira frita", "estado": "declarado"},
           {"texto": "Batata frita", "estado": "declarado"}],
   porcao_=porcao(texto="250 g",
@@ -659,7 +655,7 @@ p("fisher-burger", "sanduiches",
                  fontes=["TXT", "HTML", "PDF"]),
   alimentar_=alimentar(["GLÚTEN", "PEIXE", "OVO", "LACTOSE"]),
   foto={"base": "fisher-burger-sir-fisher", "larguras": [440, 660],
-        "alt": "Hambúrguer Fisher Burger com blend da casa em pão brioche artesanal", "estado": "conferido"},
+        "alt": "Fisher Burger de pescada empanada no pão brioche", "estado": "conferido"},
   termos=["hamburguer", "sanduiche", "peixe", "pescada amarela", "brioche",
           "empanado"],
   etiquetas=["do-mar"],
@@ -765,7 +761,7 @@ FONTE_BROWNIE = ("Receita padrão, autorizada pelo proprietário em 12/11/2026; 
 ALERGENOS_BROWNIE = ["GLÚTEN", "LEITE", "LACTOSE", "OVO", "SOJA"]
 
 p("brownie-de-chocolate", "sobremesas", "Brownie de Chocolate", 1000,
-  descricao="Brownie de chocolate.",
+  descricao="Brownie macio.",
   alimentar_=alimentar(ALERGENOS_BROWNIE, estado="nao_revisado", fonte=FONTE_BROWNIE),
   foto={"base": "brownie-de-chocolate-sir-fisher", "larguras": [440, 660],
         "alt": "Fatia de brownie artesanal de chocolate", "estado": "conferido"},
@@ -950,8 +946,8 @@ p("gin-tonica", "coqueteis", "Gin Tônica", 2100,
   fontes=["TXT", "HTML", "PDF"])
 
 p("melancita", "coqueteis", "Melancita", 2700,
-  descritor="gin, energético de melancia e limão siciliano",
-  detalhe="Gin harmonizado com Red Bull melancia e finalizado com fatias de limão siciliano.",
+  descritor='gin com Red Bull de melancia e limão siciliano',
+  detalhe='Gin com Red Bull de melancia e fatias de limão siciliano.',
   porcao_=P300(),
   alimentar_=alimentar(estado="sem_simbolos", pagina=2),
   termos=["melancia", "gin", "red bull", "energetico", "limao siciliano",
@@ -1198,7 +1194,7 @@ p("rolha", "extras", "Rolha", 3000, sub="cobrancas",
   descritor="taxa para consumir bebida trazida pelo cliente",
   alimentar_=alimentar(estado="nao_revisado"),
   foto={"base": "rolha-sir-fisher", "larguras": [440, 660],
-        "alt": "Taxa de rolha para consumo de vinho trazido pelo cliente", "estado": "conferido"},
+        "alt": "Taxa de rolha", "estado": "conferido"},
   termos=["rolha", "taxa", "servico"],
   etiquetas=["servico"],
   pendencias=["regra"],
@@ -1397,13 +1393,45 @@ def verificar():
     return erros, contagem
 
 
+# Prioridades dentro de cada grupo. Os demais itens preservam sua ordem original.
+# Edimburger tem venda histórica superior à do Fisher Burger; a sequência de
+# bebidas sem álcool segue a prioridade comercial já registrada no impresso.
+ORDEM_DE_VITRINE = (
+    "newcastle", "camarao-alho-e-oleo", "bolinha-de-peixe-cremosa",
+    "isca-de-peixe", "patinha-de-caranguejo", "caldo-de-peixe",
+    "pasteizinhos", "crocante-carne-de-sol", "crocante-calabresa",
+    "dadinho-de-tapioca", "calabresa-acebolada-com-fritas", "file-mignon-trinchado",
+    "edimburger", "fisher-burger",
+    "file-de-peixe-grelhado", "picanha-importada", "file-mignon-dividir",
+    "carne-de-sol-acebolada", "picanha-suina", "peito-de-frango-com-ervas",
+    "brownie-com-sorvete", "brownie-de-chocolate",
+    "melancita", "sherlock-holmes-gin", "tropicall",
+    "suco-copo", "soda-italiana", "refrigerante-lata", "energetico-red-bull",
+    "agua-de-coco-copo", "agua-sem-gas", "agua-com-gas", "agua-tonica", "sumo-de-limao",
+    "teachers", "black-white", "red-label", "black-label", "rum",
+    "vodka-nacional", "vodka-sky", "vodka-absolut", "gin-nacional", "gin-gordons",
+    "cachaca-nacional", "cachaca-ypioca-150", "conhaque", "campari", "aperol", "martini",
+)
+
+
 def montar():
     erros, contagem = verificar()
     if erros:
         raise SystemExit("Catálogo inconsistente:\n  - " + "\n  - ".join(erros))
 
+    grupos = {(cat["id"], sub["id"] if sub else None): (ic, ig)
+              for ic, cat in enumerate(CATEGORIAS)
+              for ig, sub in enumerate(cat["subgrupos"] or [None])}
+    prioridades = {id_: i for i, id_ in enumerate(ORDEM_DE_VITRINE)}
+    if len(prioridades) != len(ORDEM_DE_VITRINE) or prioridades.keys() - {p["id"] for p in PRODUTOS}:
+        raise SystemExit("A ordem do cardápio contém itens repetidos ou desconhecidos.")
+
+    def ordem(produto):
+        grupo = grupos[(produto["categoria"], produto["subgrupo"])]
+        return (*grupo, prioridades.get(produto["id"], len(prioridades)))
+
     produtos = []
-    for i, x in enumerate(PRODUTOS):
+    for i, x in enumerate(sorted(PRODUTOS, key=ordem)):
         y = dict(x)
         y["ordem"] = i
         y["preco"] = faixa_preco(x)

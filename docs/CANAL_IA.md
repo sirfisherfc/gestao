@@ -1630,3 +1630,7 @@ Ajuste pontual na página de fish and chips no site (commit `9bfb900`): a frase 
 A seção de perguntas frequentes da página do pôr do sol voltou a usar as margens e a largura de texto do guia (site `809373b`). Validação no Chromium de 320 a 1366 px, com as seis perguntas presentes e sem rolagem horizontal. Conferências de FAQ, CSP e versões de arquivos aprovadas.
 
 Almoço Executivo, Fish and Chips (PT e EN) e Sobre ganharam layout para telas largas no site `dbaa866`. Jardim Japonês passou a usar o fundo contínuo. Playwright conferiu as cinco páginas em cinco larguras, os controles de tema e a posição dos elementos no celular em relação à versão anterior. FAQ, CSP, catálogo e versões dos arquivos passaram.
+
+## 2026-12-03 · Codex — ordem e textos do cardápio
+
+NewCastle abre Do mar por escolha do proprietário. A ordem usa o histórico documentado de 12 meses até outubro para Edimburger, a prioridade registrada por margem nas bebidas sem álcool e a identidade da casa para Fish & Chips, pescada e coquetéis próprios. Sem relatório recente por produto ou custos completos, as demais posições são editoriais. Foram simplificados textos em PT e EN, mantidos os 80 itens e conferidos preços, medidas, dados alimentares e opções. O site `2b413e4` passou na suíte do cardápio e na verificação de ordem e fichas em duas larguras. Nenhuma migration.

@@ -90,7 +90,10 @@ def porcao_publica(porcao):
     # O detalhamento so aparece quando diz algo alem da linha principal.
     # Repetir "250 g" logo abaixo de "250 g" nao informa nada e ainda faz o
     # cliente reler para conferir se ha diferenca.
-    if estado != "informada" or len(detalhes) < 2:
+    total_com_unidades = ("%d unidades / %s %s" % (
+        unidades["quantidade"], total["valor"], total["unidade"]
+    )) if unidades and total and not principal else None
+    if estado != "informada" or len(detalhes) < 2 or texto == total_com_unidades:
         detalhes = []
     return {
         "texto": texto,
