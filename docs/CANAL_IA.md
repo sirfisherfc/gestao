@@ -1761,3 +1761,13 @@ sangria pelo fluxo habitual para atualizar o corte.
 ## 2026-12-03 · Codex — auditoria de layout do site
 
 A auditoria encontrou cinco páginas com a coluna de 460 px no desktop (Guia da Beira-Mar, Como Chegar, Reservas, Réveillon e Privacidade) e Conheça com cartão flutuante. As seis passaram a usar fundo contínuo, com o padrão editorial já adotado. Playwright conferiu as 16 páginas públicas, o cardápio em inglês e os dois redirecionamentos em cinco larguras de 320 a 1920 px, além dos links e do tema nas páginas ajustadas. Conteúdo e destinos foram preservados. Site `6452306`.
+
+## 2026-12-03 · Codex — simulação do resultado de novembro sem Réveillon
+
+Consulta somente de leitura comparou a DRE de novembro aos pagamentos ativos
+registrados no portal do Réveillon no mesmo mês. Todos os pagamentos têm
+candidatos no financeiro pelo valor e data aproximada; parte tem mais de um
+candidato, portanto não se confirmou conciliação individual completa. A
+simulação desconta uma vez o total dos pagamentos da receita e do resultado,
+sem recalcular despesas ou supor que sejam custos do evento. É estimativa,
+não reclassificação contábil; nenhum dado financeiro foi alterado.
