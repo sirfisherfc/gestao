@@ -1626,3 +1626,5 @@ A migration `20261203150354_reveillon_lugares_bloqueados.sql` foi aplicada ao po
 Textos públicos do site e do cardápio revisados segundo os nove tiques informados pelo proprietário. Catálogo versionado e cópias do site atualizados; informações comerciais e avisos preservados. A view pública do cardápio não retornou publicação ativa na conferência, portanto o site usa a cópia embutida. Nenhuma migration. Validações de FAQ, catálogo, CSP, assets e testes do cardápio Google executadas; publicação pelo GitHub Pages após push.
 
 Ajuste pontual na página de fish and chips no site (commit `9bfb900`): a frase sobre servir o peixe após a fritura passou a explicar a finalidade, para não perder a textura do empanado. As verificações de FAQ e CSP passaram.
+
+A seção de perguntas frequentes da página do pôr do sol voltou a usar as margens e a largura de texto do guia (site `809373b`). Validação no Chromium de 320 a 1366 px, com as seis perguntas presentes e sem rolagem horizontal. Conferências de FAQ, CSP e versões de arquivos aprovadas.
