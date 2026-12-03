@@ -1679,3 +1679,21 @@ destino e UTMs preservados. Orçamento total é distribuído pela Meta, sem
 separação garantida entre semanas; margem não é limite da plataforma.
 Recibo privado em tmp; nenhuma automação criada. Guarda pontual removida
 após escrita; 17 testes do contrato e verificações da guarda passaram.
+
+## 2026-12-03 · Codex — proposta Google Ads local
+
+Proprietário pediu campanha para Google Maps, site e rotas e definiu R$300
+no total. Proposta inicial: Pesquisa local com recurso de localização do
+Perfil da Empresa, palavras de intenção por restaurante na Beira-Mar e
+Meireles, destino site e medição de cliques no site, cardápio, mapa e rotas.
+Maps depende de elegibilidade e leilão. Exemplo conservador: 14 dias com
+média de R$10/dia; Google pode cobrar até o dobro em um dia, portanto até
+R$280 em 14 dias completos sob esse limite diário, com R$20 de folga para
+custos adicionais; conferir datas, impostos e limites antes da ativação.
+
+GA4 confirmou vínculo à conta Google Ads 149-377-8788; renovação do Perfil
+confirmada. Nesta sessão, navegador integrado indisponível e nenhuma ferramenta
+Google Ads de edição conectada; vínculo GA4 e Perfil não comprovam acesso à
+conta de mídia. Proposta permanece não criada e não ativada; sugerida conexão
+Windsor.ai. Conferir recursos de localização, conta, cobrança, datas, ações de
+conversão e acesso antes de implantar. Nenhuma campanha ou gasto criado.
