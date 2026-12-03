@@ -1598,3 +1598,11 @@ divide em partes iguais o total da sobreposição. Horários pendentes e vendas
 fora das jornadas ficam identificados. A soma de cada cenário fecha com o
 Teknisa. Planilha em `tmp/teknisa/`, fora do Git. Consulta de leitura, sem
 alteração das escalas ou dos dados de venda.
+
+**Escala da imagem:** a imagem enviada pelo proprietário coincide com os
+14 dias semanais dos dois gerentes na escala atual. A planilha refeita
+aplica essa semana a todo o período pedido, com intervalo de 1h e rateio
+igual dos acréscimos em horários comuns. Das 1.648 vendas da base, 315
+ocorreram em sobreposição e 151 fora das duas jornadas. Os valores
+fecham com o Teknisa, com um centavo de ajuste destacado. A planilha
+privada da escala da imagem substitui a apuração com duas fontes.
