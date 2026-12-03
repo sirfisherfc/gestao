@@ -1740,3 +1740,10 @@ retornou itens nos filtros atuais; confirmar disponibilidade/aprovação do
 local e entrega no Maps após processamento. Campanha anterior preservada.
 Sem novos agendamentos ou alteração de outras campanhas. Antes de publicar,
 orçamento e datas relidos; após publicação conferidos novamente na conta.
+
+## 2026-12-03 · Codex — nova conferência de aprovação Google Ads
+
+Campanha Pesquisa local e Maps relida na conta: publicada e pendente de
+início em 04/12, orçamento total R$280 e fim em 17/12. Anúncio ainda em
+análise, com status não qualificada na consulta; aprovação e entrega no Maps
+não confirmadas. Nenhuma alteração de campanha ou orçamento.
