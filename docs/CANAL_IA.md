@@ -1780,3 +1780,10 @@ resultado líquido da DRE como gatilho. Simulações na conversa descontam
 valores hipotéticos dessa base e mantêm o restante constante. A conciliação
 individual dos pagamentos do Réveillon continua pendente. Nenhuma alteração
 financeira, pagamento ou mudança da regra foi realizada.
+
+## 2026-12-03 · Codex — decisão sobre bonificação de novembro
+
+O proprietário definiu a premiação de novembro considerando a exclusão de
+metade dos pagamentos de Réveillon na simulação apresentada. A decisão se
+refere à premiação da gerência; não altera recebimentos, DRE nem realiza
+pagamento. A conferência individual dos lançamentos de Réveillon segue pendente.
