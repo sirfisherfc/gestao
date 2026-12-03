@@ -1757,3 +1757,7 @@ existente exige Stone e sangria para incluir o dia completo no gráfico e no
 realizado da meta. Ausência de sangria não comprova valor zero. Nenhum dado
 financeiro foi alterado; é necessário conferir e registrar o valor real da
 sangria pelo fluxo habitual para atualizar o corte.
+
+## 2026-12-03 · Codex — auditoria de layout do site
+
+A auditoria encontrou cinco páginas com a coluna de 460 px no desktop (Guia da Beira-Mar, Como Chegar, Reservas, Réveillon e Privacidade) e Conheça com cartão flutuante. As seis passaram a usar fundo contínuo, com o padrão editorial já adotado. Playwright conferiu as 16 páginas públicas, o cardápio em inglês e os dois redirecionamentos em cinco larguras de 320 a 1920 px, além dos links e do tema nas páginas ajustadas. Conteúdo e destinos foram preservados. Site `6452306`.
