@@ -157,3 +157,20 @@ e operação pendente a cada criação e bloqueia repetição incerta.
 Prévia e cinco tentativas de alterar indevidamente verba, teto, destino,
 mídia e idade foram verificadas sem rede; nenhum agendamento recorrente,
 migration, evento de teste ou mudança no atendimento foi feito.
+
+## Prorrogação autorizada em 03/12
+
+O proprietário aprovou mais sete dias e até R$200 adicionais: R$170 para
+mídia e R$30 de margem. Conjunto existente atualizado e relido na Meta:
+**término 14/12/2026 às 11h de Fortaleza** (12h em Noronha) e orçamento
+vitalício total **R$340 de mídia**, incluindo os R$170 originais. A margem
+externa soma R$60 nas duas rodadas e não é um teto configurado na Meta.
+O orçamento vitalício é distribuído pela plataforma ao longo do período;
+não garante R$170 gastos exatamente antes ou depois de 07/12.
+
+Campanha, conjunto e anúncio permanecem ACTIVE; identidade, objetivo,
+segmentação e criativo relidos, sem mudanças. Verificados destino e UTMs.
+Alteração limitada a orçamento e término, recibo privado em
+`tmp/impulsionar-reel-2026-11-30/extensao-2026-12-03.json`. Campos antes e
+depois validados; a guarda temporária de escrita foi removida após o uso.
+Ajustes podem afetar aprendizado e resultados futuros não são garantidos.

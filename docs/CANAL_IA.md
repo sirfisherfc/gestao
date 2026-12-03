@@ -1669,3 +1669,13 @@ Proposta ao proprietário: avaliar mais sete dias, 07–14/12, com R$170 de
 mídia adicionais e R$30 de margem, sujeita a decisão e conferência de custo,
 interesse e orçamento antes da alteração. Nenhuma prorrogação, alteração de
 campanha ou gasto adicional realizado nesta análise.
+
+## 2026-12-03 · Codex — extensão do Reel Orla
+
+Aprovada extensão por sete dias com R$170 adicionais de mídia e R$30 de
+margem. Conjunto existente atualizado e relido: orçamento vitalício R$340,
+fim 14/12 às 11h Fortaleza; três níveis ACTIVE. Segmentação, criativo,
+destino e UTMs preservados. Orçamento total é distribuído pela Meta, sem
+separação garantida entre semanas; margem não é limite da plataforma.
+Recibo privado em tmp; nenhuma automação criada. Guarda pontual removida
+após escrita; 17 testes do contrato e verificações da guarda passaram.
