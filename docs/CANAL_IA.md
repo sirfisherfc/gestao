@@ -1628,3 +1628,5 @@ Textos públicos do site e do cardápio revisados segundo os nove tiques informa
 Ajuste pontual na página de fish and chips no site (commit `9bfb900`): a frase sobre servir o peixe após a fritura passou a explicar a finalidade, para não perder a textura do empanado. As verificações de FAQ e CSP passaram.
 
 A seção de perguntas frequentes da página do pôr do sol voltou a usar as margens e a largura de texto do guia (site `809373b`). Validação no Chromium de 320 a 1366 px, com as seis perguntas presentes e sem rolagem horizontal. Conferências de FAQ, CSP e versões de arquivos aprovadas.
+
+Almoço Executivo, Fish and Chips (PT e EN) e Sobre ganharam layout para telas largas no site `dbaa866`. Jardim Japonês passou a usar o fundo contínuo. Playwright conferiu as cinco páginas em cinco larguras, os controles de tema e a posição dos elementos no celular em relação à versão anterior. FAQ, CSP, catálogo e versões dos arquivos passaram.
