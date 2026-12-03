@@ -1585,3 +1585,16 @@ Das vendas com acréscimo, 777 ficaram entre 07h e 16h30 e 871 de 16h30
 ao fim do dia, com 16h30 já no segundo turno. Os subtotais por vendedor e
 o total geral fecharam em centavos com a planilha anterior. A planilha por
 turno fica em `tmp/teknisa/`. O guia de integração documenta a leitura.
+
+**Rateio pela escala da gerência:** as 1.648 vendas com acréscimo foram
+cruzadas pela hora da NFC-e com a escala semanal do painel e a cópia
+anterior ao ajuste de 24/11, em consulta somente leitura do `portal`.
+As versões anteriores de dois dias de semana faltam, deixando oito datas
+pendentes. A planilha histórica da Praça, editada em 03/11, fornece uma
+estimativa semanal alternativa, com horários diferentes dos do painel.
+
+Cada apuração atribui o acréscimo aos horários escalados, exclui a pausa e
+divide em partes iguais o total da sobreposição. Horários pendentes e vendas
+fora das jornadas ficam identificados. A soma de cada cenário fecha com o
+Teknisa. Planilha em `tmp/teknisa/`, fora do Git. Consulta de leitura, sem
+alteração das escalas ou dos dados de venda.
