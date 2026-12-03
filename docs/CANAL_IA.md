@@ -1616,3 +1616,7 @@ e permite consultar o perfil ADM. O cadastro de Operador segue fora do
 menu. Falta conferir o campo Organização na ficha corrigida para aplicar
 a troca nos demais cadastros. Nenhuma gravação no Teknisa. Conferência em
 `docs/TEKNISA_ACESSOS_OPERACAO.md`.
+
+## 2026-12-03 · Codex — lugares de mesas bloqueadas no Réveillon
+
+A migration `20261203150354_reveillon_lugares_bloqueados.sql` foi aplicada ao portal. Bloquear uma mesa passa a pedir a quantidade de lugares, com capacidade padrão para bloqueios anteriores e opção de ajuste. O limite, o resumo e a reativação consideram esses lugares; bistrôs seguem fora do limite. Testes transacionais e reativação passaram com rollback. Conferência atual: 81 de 96, incluindo 12 bloqueados. Interface e testes ficam no repositório reservas.
