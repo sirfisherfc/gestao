@@ -1697,3 +1697,24 @@ Google Ads de edição conectada; vínculo GA4 e Perfil não comprovam acesso à
 conta de mídia. Proposta permanece não criada e não ativada; sugerida conexão
 Windsor.ai. Conferir recursos de localização, conta, cobrança, datas, ações de
 conversão e acesso antes de implantar. Nenhuma campanha ou gasto criado.
+
+## 2026-12-03 · Codex — Google Ads em rascunho, autenticação pendente
+
+Acesso direto pelo Chrome confirmado na conta 149-377-8788. Criado rascunho
+10225185536 (campanha em preparação 281499563824738), sem publicação ou
+ativação. Objetivo tráfego, Pesquisa, lances por cliques, Fortaleza por
+presença, sem parceiros de pesquisa e Display, AI Max desligado, início
+04/12 e término 17/12. Sete palavras de intenção local e anúncio responsivo
+preenchidos; destino /conheca/, recurso de chamada existente selecionado.
+Prévia mostra rotas/site, mas vínculo e elegibilidade do recurso de local
+precisam ser confirmados na conta. Uma campanha antiga de Performance Max
+aparece configurada como ativa, R$40/dia; aviso geral diz que não há anúncios
+em veiculação. Status de entrega dessa campanha deve ser confirmado sem
+alterar sua configuração.
+
+Ao configurar orçamento, Google Ads solicitou confirmação de identidade no
+celular. Confirmação ainda pendente; valor sugerido R$25,20/dia não deve ser
+aplicado. Após autenticação, conferir o estado salvo e selecionar orçamento
+TOTAL de mídia de até R$280 para período, com margem R$20, validar cobrança,
+recurso de local e revisão antes de publicar a campanha já autorizada pelo
+proprietário (R$300 totais). Não criar outro rascunho. Nenhum anúncio lançado.
