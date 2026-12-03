@@ -1787,3 +1787,12 @@ O proprietário definiu a premiação de novembro considerando a exclusão de
 metade dos pagamentos de Réveillon na simulação apresentada. A decisão se
 refere à premiação da gerência; não altera recebimentos, DRE nem realiza
 pagamento. A conferência individual dos lançamentos de Réveillon segue pendente.
+
+## 2026-12-03 · Codex — bonificação definida no painel do gerente
+
+A pedido do proprietário, novembro de 2026 passa a exibir a premiação definida
+na view do painel, sem texto novo na tela. O valor fica em tabela privada;
+meses sem decisão seguem a fórmula anterior. Migration
+`20261203195452` aplicada e registrada no portal. Teste com rollback e leitura
+após aplicação confirmaram o mês definido e a fórmula nos demais meses.
+Nenhum pagamento, lançamento financeiro, DRE ou caixa foi alterado.

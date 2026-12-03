@@ -495,6 +495,12 @@ no repositório.
   - `em_projecao`
 
 ### app_gerente_saldo_variacao
+
+- Desde `20261203195452`, a bonificação pode usar um valor mensal definido
+  pelo proprietário, guardado em `private.gerente_bonus_mensal_definido`.
+  Meses sem valor definido continuam com o cálculo habitual; a variação do
+  caixa e os demais indicadores não mudam. A tabela privada não é exposta
+  diretamente à Data API e os valores não são versionados na migration.
 - Tipo: view protegida de leitura
 - Uso: `gerente.html`
 - Propósito: compara o saldo final do mês com o fechamento do mês anterior.
