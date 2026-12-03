@@ -624,3 +624,25 @@ da operadora segue sem ajuste, aguardando o suporte. A tela não mostra
 sessão já ativa no Chrome. O menu segue com Vendas, Estoque e Parametrização;
 as buscas "Operador" e "Perfil" voltam vazias. A restauração ainda não chegou a
 este login, e o acesso da operadora continua sem ajuste.
+
+### Organização dos operadores (03/12/2026)
+
+No encerramento do chamado de 01/12, o suporte informou que a operadora já
+tinha as permissões necessárias. A organização do cadastro de Operador
+apontava para um contrato cancelado. O suporte corrigiu o campo e confirmou
+que ela voltou a acessar os relatórios contratados.
+
+O proprietário pediu a transferência de todos os operadores da Imprensa
+para a Praia, pois a unidade antiga encerrou a operação. Em Trocar Unidade,
+a sessão do proprietário oferece apenas a Praia `0002`. No módulo ACL, a
+consulta do perfil ADM mostrou 15 vínculos ativos com `NRORG = 5482`,
+incluindo o da operadora atendida. Esse é o campo do vínculo de perfil.
+Em 27/10, os recibos de cadastro dos operadores associavam `5482` à Imprensa
+e `6024` a Sir Fisher. O valor de Organização (`NRORGOPER`) na ficha
+corrigida ainda precisa ser conferido antes de aplicar a troca aos demais.
+
+O menu e a busca da sessão continuam sem a tela Controle de Acesso →
+Operador. A consulta do seletor de operadores do perfil retornou vazia.
+Para concluir, abrir o cadastro com acesso de edição, conferir a ficha
+corrigida e reler os vínculos após a transferência. Nenhum cadastro ou
+perfil foi gravado nesta conferência.

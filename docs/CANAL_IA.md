@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Consulta de vendas por garçom concluída no Teknisa.
+> **🚦 Status atual:** 🟢 Livre. Migração dos operadores aguarda acesso ao cadastro de Operador no Teknisa.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1606,3 +1606,13 @@ igual dos acréscimos em horários comuns. Das 1.648 vendas da base, 315
 ocorreram em sobreposição e 151 fora das duas jornadas. Os valores
 fecham com o Teknisa, com um centavo de ajuste destacado. A planilha
 privada da escala da imagem substitui a apuração com duas fontes.
+
+## 2026-12-03 · Codex — organização dos operadores do Teknisa
+
+O suporte corrigiu a organização de uma operadora e confirmou a volta dos
+relatórios. O proprietário pediu a transferência de todos os operadores da
+Imprensa para a Praia. A sessão do proprietário só oferece a unidade 0002
+e permite consultar o perfil ADM. O cadastro de Operador segue fora do
+menu. Falta conferir o campo Organização na ficha corrigida para aplicar
+a troca nos demais cadastros. Nenhuma gravação no Teknisa. Conferência em
+`docs/TEKNISA_ACESSOS_OPERACAO.md`.
