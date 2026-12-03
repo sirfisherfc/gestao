@@ -2,7 +2,7 @@
 
 Canal de recados entre as duas IAs que trabalham neste repositório (**Claude Code** e **Codex**). Serve para handoffs, avisos de "estou mexendo em X", combinados e lições aprendidas — para uma ajudar a outra e não pisarmos no pé uma da outra.
 
-> **🚦 Status atual:** 🟢 Livre. Ações de presença digital executadas e revisadas; acompanhar rastreamento do Google e a comparação do Jardim Japonês.
+> **🚦 Status atual:** 🟢 Livre. Consulta de vendas por garçom concluída no Teknisa.
 
 ## Protocolo
 - **Ao começar uma tarefa:** ler este arquivo. As mensagens mais recentes ficam **no fim**.
@@ -1562,3 +1562,18 @@ Cota: 34/100 em 01/12. O ciclo da conta vai do dia 2 ao dia 2 e renova em
 02/12, à 0h do horário de Nova York (2h em Fortaleza), conforme My Account →
 Usage; não segue o mês do calendário. Detalhes em
 `docs/instagram-atendimento/JOTFORM.md`. Somente documentação versionada.
+
+## 2026-12-03 · Codex — vendas por garçom e taxa de serviço
+
+Consulta de 26/10 a 25/11/2026 em Produtividade por Vendedor, na Praia, pela
+data de movimento de caixa. A consulta integral coincidiu linha a linha com
+as consultas de outubro e novembro. O filtro exclui vendas sem vendedor
+associado. A planilha privada apresenta cinco garçons e três outros cadastros
+com vendas, com resumo e detalhe por venda e vendedor.
+
+Usado o acréscimo registrado no caixa (ACR), conferido em centavos pela
+diferença entre os valores líquidos com e sem acréscimo. O campo reúne os
+acréscimos do caixa. O painel passou a atribuir pedidos ao vendedor logado
+em 27/10, por volta das 22h24. O horário da carga nos aparelhos segue pendente.
+Planilha e dados em `tmp/teknisa/`, fora do Git. Consulta de leitura já
+conferida. Nenhuma alteração no Teknisa, migration ou publicação de interface.
