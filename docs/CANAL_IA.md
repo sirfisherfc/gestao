@@ -1771,3 +1771,12 @@ candidato, portanto não se confirmou conciliação individual completa. A
 simulação desconta uma vez o total dos pagamentos da receita e do resultado,
 sem recalcular despesas ou supor que sejam custos do evento. É estimativa,
 não reclassificação contábil; nenhum dado financeiro foi alterado.
+
+## 2026-12-03 · Codex — cenários de bonificação sem receitas do Réveillon
+
+Consulta somente de leitura confirmou que a previsão do gerente usa 2% da
+variação ajustada do caixa, com piso zero e teto configurado; não usa o
+resultado líquido da DRE como gatilho. Simulações na conversa descontam
+valores hipotéticos dessa base e mantêm o restante constante. A conciliação
+individual dos pagamentos do Réveillon continua pendente. Nenhuma alteração
+financeira, pagamento ou mudança da regra foi realizada.
