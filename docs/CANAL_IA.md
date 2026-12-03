@@ -1634,3 +1634,21 @@ Almoço Executivo, Fish and Chips (PT e EN) e Sobre ganharam layout para telas l
 ## 2026-12-03 · Codex — ordem e textos do cardápio
 
 NewCastle abre Do mar por escolha do proprietário. A ordem usa o histórico documentado de 12 meses até outubro para Edimburger, a prioridade registrada por margem nas bebidas sem álcool e a identidade da casa para Fish & Chips, pescada e coquetéis próprios. Sem relatório recente por produto ou custos completos, as demais posições são editoriais. Foram simplificados textos em PT e EN, mantidos os 80 itens e conferidos preços, medidas, dados alimentares e opções. O site `2b413e4` passou na suíte do cardápio e na verificação de ordem e fichas em duas larguras. Nenhuma migration.
+
+## 2026-12-03 · Codex — atualização das campanhas
+
+Leituras Meta em 03/12 à tarde, identidade @sirfisherfc confirmada. Teste QR
+26/11–03/12: público aberto R$129,93, 766 visualizações de página; semelhante
+R$129,91, 824 visualizações. Custos por visualização R$0,1696 e R$0,1577,
+respectivamente; dados sujeitos a processamento. Os conjuntos ainda retornam
+ACTIVE apesar de término programado às 9h de Fortaleza já passado; não
+interpretar esse status sozinho como entrega após o término. Reel Orla ativo,
+com término 07/12 às 11h, R$79,08 e 780 visualizações de página no período
+30/11–03/12 parcial. Relatórios Meta usam o fuso da conta America/Noronha.
+
+Ads Manager ChatGPT, conta Sir Fisher: quatro campanhas conferidas, períodos
+encerrados; relatório dos últimos sete dias completos sem linhas de entrega.
+Google Ads não foi relido nesta atualização; última conferência registrada em
+25/11 apontou nenhuma campanha veiculando. Nenhuma campanha, verba ou agenda
+alterada; reserva e vendas não foram verificadas nesta leitura. Comparação Meta
+não comprova retorno financeiro ou resultado causal em vendas.
