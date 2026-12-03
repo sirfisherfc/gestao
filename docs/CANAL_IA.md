@@ -1718,3 +1718,25 @@ aplicado. Após autenticação, conferir o estado salvo e selecionar orçamento
 TOTAL de mídia de até R$280 para período, com margem R$20, validar cobrança,
 recurso de local e revisão antes de publicar a campanha já autorizada pelo
 proprietário (R$300 totais). Não criar outro rascunho. Nenhum anúncio lançado.
+
+## 2026-12-03 · Codex — campanha Google local publicada
+
+Após confirmação de identidade pelo proprietário, publicado no Google Ads
+149-377-8788 o rascunho anterior como campanha 24598323967, nome
+`Sir Fisher | Pesquisa local e Maps | Dez 2026`. Leitura após publicação:
+status Pendente, início 04/12 e término 17/12, orçamento total da campanha
+R$280 de mídia, R$20 de margem fora da plataforma dentro do teto de R$300.
+Pesquisa, maximizar cliques, Fortaleza por presença, sem Display e parceiros,
+AI Max desligada. Sete palavras de intenção local, um anúncio para /conheca/,
+telefone da casa e quatro sitelinks: cardápio, rota, reservas e almoço.
+Quatro frases de destaque adicionadas. Pontuação do rascunho subiu de 79,7%
+para 91,3%; pós-publicação ainda não disponibilizada. Pontuação não garante
+performance. Anúncio em análise e não qualificado na primeira leitura;
+início futuro e revisão não comprovam entrega.
+
+Recurso de local do Perfil da Empresa consta ativado no nível da conta;
+prévia exibiu endereço da Beira-Mar e rotas. A lista detalhada de locais não
+retornou itens nos filtros atuais; confirmar disponibilidade/aprovação do
+local e entrega no Maps após processamento. Campanha anterior preservada.
+Sem novos agendamentos ou alteração de outras campanhas. Antes de publicar,
+orçamento e datas relidos; após publicação conferidos novamente na conta.
