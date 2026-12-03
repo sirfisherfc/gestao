@@ -1652,3 +1652,20 @@ Google Ads não foi relido nesta atualização; última conferência registrada 
 25/11 apontou nenhuma campanha veiculando. Nenhuma campanha, verba ou agenda
 alterada; reserva e vendas não foram verificadas nesta leitura. Comparação Meta
 não comprova retorno financeiro ou resultado causal em vendas.
+
+## 2026-12-03 · Codex — análise comercial do Reel e proposta
+
+GA4 no período 30/11–03/12 parcial (Fortaleza): Reel Orla, 937 sessões,
+318 engajadas, 73 eventos de clique no cardápio e seis no mapa. No mesmo
+período, aberto teve 609 sessões e 184 engajadas; semelhante do teste,
+506 e 155. Eventos de abertura e clique do cardápio não devem ser somados.
+GA4 retornou uma confirmação com campanha aberto, nenhuma para o Reel ou
+semelhante; consulta do portal por UTM das três campanhas no mesmo período
+não retornou reservas. Fontes e atribuição distintas; investigar divergência
+antes de associar a confirmação a uma reserva operacional. Nenhum evento
+visit_realized nas três UTMs na consulta; isso não prova ausência de clientes.
+
+Proposta ao proprietário: avaliar mais sete dias, 07–14/12, com R$170 de
+mídia adicionais e R$30 de margem, sujeita a decisão e conferência de custo,
+interesse e orçamento antes da alteração. Nenhuma prorrogação, alteração de
+campanha ou gasto adicional realizado nesta análise.
