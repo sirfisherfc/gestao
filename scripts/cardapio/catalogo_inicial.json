@@ -57,7 +57,7 @@
   {
    "id": "petiscos",
    "nome": "Petiscos e porções",
-   "resumo": "Para dividir na mesa enquanto a conversa corre.",
+   "resumo": "Porções para compartilhar.",
    "grupo": "comer",
    "subgrupos": [
     {
@@ -91,7 +91,7 @@
   {
    "id": "sobremesas",
    "nome": "Sobremesas e café",
-   "resumo": "Para fechar a conta com doce.",
+   "resumo": "Sobremesas e café.",
    "grupo": "comer",
    "subgrupos": []
   },
@@ -152,8 +152,8 @@
    "nome": "Sir Fisher — Fish & Chips",
    "nome_original": "Sir Fisher - Fish N’ Chips",
    "descritor": "pescada amarela em crosta de panko, com batatas",
-   "descricao": "Pescada amarela envolta em farinha panko, crocante por fora e suculenta por dentro. Acompanha batatas palito.",
-   "detalhe": "Nossa interpretação do clássico Fish & Chips: a pescada amarela é envolta em uma crosta de farinha panko, garantindo textura crocante por fora e suculência por dentro. Acompanhado de batatas palito.",
+   "descricao": "Pescada amarela empanada no panko, com batatas palito.",
+   "detalhe": "Pescada amarela empanada no panko, servida com batatas palito.",
    "preco_centavos": 4500,
    "preco_estado": "declarado",
    "variantes": [],
@@ -232,7 +232,7 @@
     "tipo": "exato",
     "centavos": 4500
    },
-   "indice_busca": "& - a acompanha acompanhado amarela and batata batatas chips chips: classico com crocante crosta de dentro. do e em empanado envolta farinha fish fisher fora frita fritas garantindo interpretacao n nossa n’ palito. panko panko, peixe pescada por sir suculencia suculenta textura uma —"
+   "indice_busca": "& - amarela and batata batatas chips com crosta de em empanada empanado fish fisher frita fritas n no n’ palito. panko panko, peixe pescada servida sir —"
   },
   {
    "id": "london-fish-n-chips",
@@ -242,7 +242,7 @@
    "nome_original": "London - Fish N’ Chips",
    "descritor": "peixe em massa fermentada na cerveja, com batatas",
    "descricao": "Peixe envolto em leve massa fermentada na cerveja e frito até dourar. Acompanha batatas crocantes.",
-   "detalhe": "Autêntico Fish & Chips: o peixe é envolto em uma leve massa fermentada na cerveja e frito até atingir a perfeição dourada. Acompanhado de batatas crocantes, inspirado nas barracas à beira-mar das praias inglesas.",
+   "detalhe": "Peixe em massa fermentada na cerveja, servido com batatas fritas.",
    "preco_centavos": 4500,
    "preco_estado": "declarado",
    "variantes": [],
@@ -318,7 +318,7 @@
     "tipo": "exato",
     "centavos": 4500
    },
-   "indice_busca": "& - a acompanha acompanhado amarela and ate atingir autentico barracas batata batatas beira-mar cerveja cerveja, chips chips: com crocantes, crocantes. das de dourada. dourar. e em envolto fermentada fish frita fritas frito inglesas. inspirado leve london massa n na nas n’ o original peixe perfeicao pescada praias uma —"
+   "indice_busca": "& - acompanha amarela and ate batata batatas cerveja cerveja, chips com crocantes. dourar. e em envolto fermentada fish frita fritas fritas. frito leve london massa n na n’ original peixe pescada servido —"
   },
   {
    "id": "patinha-de-caranguejo",
@@ -498,8 +498,8 @@
    "nome": "NewCastle",
    "nome_original": "NewCastle",
    "descritor": "camarões empanados com batatas",
-   "descricao": "Crocantes por fora, em farinha panko. Inspirado nas ruas de Londres.",
-   "detalhe": "Camarões empanados com uma mistura crocante de farinha panko. Acompanha porção de batatas. Uma explosão de sabores inspirada nas vibrantes ruas londrinas.",
+   "descricao": "Camarões empanados no panko, com batatas.",
+   "detalhe": "Camarões empanados no panko, servidos com batatas.",
    "preco_centavos": 6000,
    "preco_estado": "declarado",
    "variantes": [],
@@ -578,7 +578,7 @@
     "tipo": "exato",
     "centavos": 6000
    },
-   "indice_busca": "acompanha batata batatas batatas. camarao camaroes com crocante crocantes de do em empanado empanados explosao farinha fora, frita fritas frutos inspirada inspirado londres. londrinas. mar mistura nas newcastle panko panko. por porcao ruas sabores uma vibrantes"
+   "indice_busca": "batata batatas batatas. camarao camaroes com de do empanado empanados frita fritas frutos mar newcastle no panko panko, porcao servidos"
   },
   {
    "id": "crocante-carne-de-sol",
@@ -1040,7 +1040,7 @@
    "nome": "Caldo de Peixe",
    "nome_original": "Caldo de Peixe",
    "descritor": null,
-   "descricao": "Caldo de pescada amarela, leve e cheio de sabor.",
+   "descricao": "Caldo de pescada amarela.",
    "detalhe": null,
    "preco_centavos": 1800,
    "preco_estado": "declarado",
@@ -1111,7 +1111,7 @@
     "tipo": "exato",
     "centavos": 1800
    },
-   "indice_busca": "amarela amarela, caldo cheio de e leve peixe pescada sabor. sopa"
+   "indice_busca": "amarela amarela. caldo de peixe pescada sopa"
   },
   {
    "id": "camarao-alho-e-oleo",
@@ -1202,7 +1202,7 @@
    "nome": "Dadinho de Tapioca",
    "nome_original": "Dadinho de Tapioca",
    "descritor": null,
-   "descricao": "Doze dadinhos de tapioca crocantes por fora e macios por dentro, com molho especial.",
+   "descricao": "Doze dadinhos de tapioca com molho especial.",
    "detalhe": null,
    "preco_centavos": 2900,
    "preco_estado": "declarado",
@@ -1276,7 +1276,7 @@
     "tipo": "exato",
     "centavos": 2900
    },
-   "indice_busca": "coalho com crocantes dadinho dadinhos de dentro, doze e especial especial. fora macios molho petisco por queijo tapioca"
+   "indice_busca": "coalho com dadinho dadinhos de doze especial especial. molho petisco queijo tapioca"
   },
   {
    "id": "calabresa-acebolada-com-fritas",
@@ -1285,7 +1285,7 @@
    "nome": "Calabresa Acebolada com Fritas",
    "nome_original": "Calabresa Acebolada com Fritas",
    "descritor": null,
-   "descricao": "Calabresa acebolada com porção generosa de batata frita ou macaxeira crocante.",
+   "descricao": "Calabresa acebolada com batata frita ou macaxeira.",
    "detalhe": null,
    "preco_centavos": 4600,
    "preco_estado": "declarado",
@@ -1365,7 +1365,7 @@
     "tipo": "exato",
     "centavos": 4600
    },
-   "indice_busca": "acebolada aipim batata batatas calabresa com crocante. de frita fritas generosa linguica macaxeira mandioca ou porcao"
+   "indice_busca": "acebolada aipim batata batatas calabresa com frita fritas linguica macaxeira macaxeira. mandioca ou"
   },
   {
    "id": "macaxeira-ou-batata-frita",
@@ -1554,7 +1554,7 @@
    "nome_original": "Fisher Burger",
    "descritor": "hambúrguer de pescada amarela empanada",
    "descricao": "Em pão brioche, com picles e molho especial.",
-   "detalhe": "O Fisher Burger é uma criação inspirada nas delícias do mar. Duas fatias de filé de pescada amarela, empanadas para uma crocância perfeita, dispostas em pão brioche. Complementado por picles e um molho especial.",
+   "detalhe": "Duas fatias de pescada amarela empanada em pão brioche, com picles e molho especial.",
    "preco_centavos": 3700,
    "preco_estado": "declarado",
    "variantes": [],
@@ -1642,7 +1642,7 @@
     "tipo": "exato",
     "centavos": 3700
    },
-   "indice_busca": "adicionar amarela amarela, batata batatas brioche brioche, brioche. burger com complementado criacao crocancia de delicias dispostas do duas e em empanada empanadas empanado especial. fatias file fisher frita fritas hamburguer inspirada mar. molho nas o pao para peixe perfeita, pescada picles por sanduiche um uma"
+   "indice_busca": "adicionar amarela batata batatas brioche brioche, burger com de duas e em empanada empanado especial. fatias fisher frita fritas hamburguer molho pao peixe pescada picles sanduiche"
   },
   {
    "id": "edimburger",
@@ -1652,7 +1652,7 @@
    "nome_original": "Edimburger",
    "descritor": "blend de 120 g de bovino com bacon",
    "descricao": "Em pão brioche, com alface, tomate, maionese especial e cheddar.",
-   "detalhe": "O Edimburger presta homenagem à capital da Escócia com um blend de 120 g de carne, composto por bovino e bacon. Servido em pão brioche macio, com alface crocante, tomate fresco, maionese especial e fatias generosas de cheddar.",
+   "detalhe": "Blend de 120 g de carne bovina e bacon em pão brioche, com alface, tomate, maionese especial e cheddar.",
    "preco_centavos": 3700,
    "preco_estado": "declarado",
    "variantes": [],
@@ -1739,7 +1739,7 @@
     "tipo": "exato",
     "centavos": 3700
    },
-   "indice_busca": "120 a adicionar alface alface, bacon bacon. batata batatas blend bovino brioche brioche, capital carne carne, cheddar cheddar. com composto crocante, da de e edimburger em escocia especial fatias fresco, frita fritas g generosas hamburguer homenagem macio, maionese o pao por presta sanduiche servido tomate tomate, um"
+   "indice_busca": "120 adicionar alface, bacon batata batatas blend bovina bovino brioche brioche, carne cheddar cheddar. com de e edimburger em especial frita fritas g hamburguer maionese pao sanduiche tomate,"
   },
   {
    "id": "file-mignon-dividir",
@@ -1748,7 +1748,7 @@
    "nome": "Filé Mignon",
    "nome_original": "Filé Mignon",
    "descritor": null,
-   "descricao": "Filé mignon suculento, com molho madeira ou preparado ao alho e óleo.",
+   "descricao": "Filé mignon com molho madeira ou preparado ao alho e óleo.",
    "detalhe": null,
    "preco_centavos": 9000,
    "preco_estado": "declarado",
@@ -1849,7 +1849,7 @@
     "tipo": "exato",
     "centavos": 9000
    },
-   "indice_busca": "aipim alho ao arroz artesanal batata batatas carne com compartilhar dividir e extra farofa file frita fritas macaxeira madeira mandioca mignon molho oleo oleo. ou para preparado salada suculento,"
+   "indice_busca": "aipim alho ao arroz artesanal batata batatas carne com compartilhar dividir e extra farofa file frita fritas macaxeira madeira mandioca mignon molho oleo oleo. ou para preparado salada"
   },
   {
    "id": "picanha-importada",
@@ -1858,7 +1858,7 @@
    "nome": "Picanha Importada",
    "nome_original": "Picanha Importada",
    "descritor": null,
-   "descricao": "Picanha importada, grelhada no charbroil para realçar sabor e suculência.",
+   "descricao": "Picanha importada grelhada no charbroil.",
    "detalhe": null,
    "preco_centavos": 9900,
    "preco_estado": "declarado",
@@ -1960,7 +1960,7 @@
     "tipo": "exato",
     "centavos": 9900
    },
-   "indice_busca": "aipim arroz artesanal batata batatas carne charbroil compartilhar dividir e extra farofa frita fritas grelhada importada importada, macaxeira mandioca molho no ou para picanha realcar sabor salada suculencia."
+   "indice_busca": "aipim arroz artesanal batata batatas carne charbroil charbroil. compartilhar dividir extra farofa frita fritas grelhada importada macaxeira mandioca molho no ou para picanha salada"
   },
   {
    "id": "file-de-peixe-grelhado",
@@ -1969,7 +1969,7 @@
    "nome": "Filé de Peixe Grelhado",
    "nome_original": "Filé de Peixe Grelhado",
    "descritor": null,
-   "descricao": "Filé de pescada amarela grelhado, leve e cheio de sabor.",
+   "descricao": "Filé de pescada amarela grelhado.",
    "detalhe": null,
    "preco_centavos": 8000,
    "preco_estado": "declarado",
@@ -2071,7 +2071,7 @@
     "tipo": "exato",
     "centavos": 8000
    },
-   "indice_busca": "aipim amarela arroz artesanal batata batatas cheio compartilhar de dividir e extra farofa file frita fritas grelhado grelhado, leve macaxeira mandioca molho ou para peixe pescada sabor. salada"
+   "indice_busca": "aipim amarela arroz artesanal batata batatas compartilhar de dividir extra farofa file frita fritas grelhado grelhado. leve macaxeira mandioca molho ou para peixe pescada salada"
   },
   {
    "id": "carne-de-sol-acebolada",
@@ -2080,7 +2080,7 @@
    "nome": "Carne de Sol Acebolada",
    "nome_original": "Carne de Sol Acebolada",
    "descritor": null,
-   "descricao": "Carne de sol de primeira, acompanhada de cebolas douradas.",
+   "descricao": "Carne de sol com cebolas douradas.",
    "detalhe": null,
    "preco_centavos": 8800,
    "preco_estado": "declarado",
@@ -2180,7 +2180,7 @@
     "tipo": "exato",
     "centavos": 8800
    },
-   "indice_busca": "acebolada acompanhada aipim arroz artesanal batata batatas carne cebola cebolas compartilhar de dividir douradas. extra farofa frita fritas macaxeira mandioca molho ou para primeira, salada sol"
+   "indice_busca": "acebolada aipim arroz artesanal batata batatas carne cebola cebolas com compartilhar de dividir douradas. extra farofa frita fritas macaxeira mandioca molho ou para salada sol"
   },
   {
    "id": "peito-de-frango-com-ervas",
@@ -2411,7 +2411,7 @@
    "nome": "Brownie de Chocolate",
    "nome_original": "Brownie de Chocolate",
    "descritor": null,
-   "descricao": "Brownie macio, feito com chocolate de alta qualidade.",
+   "descricao": "Brownie de chocolate.",
    "detalhe": null,
    "preco_centavos": 1000,
    "preco_estado": "declarado",
@@ -2475,7 +2475,7 @@
     "tipo": "exato",
     "centavos": 1000
    },
-   "indice_busca": "alta brownie chocolate com de doce feito macio, qualidade. sobremesa"
+   "indice_busca": "brownie chocolate chocolate. de doce sobremesa"
   },
   {
    "id": "brownie-com-sorvete",
@@ -3457,7 +3457,7 @@
    "nome_original": "Caipirinha",
    "descritor": "limão, açúcar e cachaça",
    "descricao": null,
-   "detalhe": "Clássica combinação de limão, açúcar e cachaça, refrescante e cheia de sabor. Escolha a cachaça.",
+   "detalhe": "Limão, açúcar e cachaça. Escolha a cachaça.",
    "preco_centavos": 1800,
    "preco_estado": "declarado",
    "variantes": [
@@ -3539,7 +3539,7 @@
     "max": 2200,
     "centavos": 1800
    },
-   "indice_busca": "150 a acucar cachaca cachaca, cachaca. caipirinha cheia classica combinacao coquetel de drink e escolha limao limao, nacional refrescante sabor. ypioca"
+   "indice_busca": "150 a acucar cachaca cachaca. caipirinha coquetel drink e escolha limao limao, nacional ypioca"
   },
   {
    "id": "caipiroska",
@@ -3760,7 +3760,7 @@
    "nome_original": "Gin Tônica",
    "descritor": "gin, água tônica e toque cítrico",
    "descricao": null,
-   "detalhe": "O clássico refrescante: gin, água tônica e um toque cítrico para equilibrar. Escolha o gin.",
+   "detalhe": "Gin, água tônica e toque cítrico. Escolha o gin.",
    "preco_centavos": 2100,
    "preco_estado": "declarado",
    "variantes": [
@@ -3840,7 +3840,7 @@
     "max": 2300,
     "centavos": 2100
    },
-   "indice_busca": "agua citrico classico coquetel drink e equilibrar. escolha gin gin, gin. gordon's gordons nacional o para refrescante: tonica toque um"
+   "indice_busca": "agua citrico citrico. coquetel drink e escolha gin gin, gin. gordon's gordons nacional o tonica toque"
   },
   {
    "id": "melancita",
@@ -3919,7 +3919,7 @@
    "nome_original": "Sherlock Holmes Gin",
    "descritor": "gin com energético e gengibre",
    "descricao": null,
-   "detalhe": "Gin com energético e um toque sutil de gengibre.",
+   "detalhe": "Gin com energético e gengibre.",
    "preco_centavos": 2900,
    "preco_estado": "declarado",
    "variantes": [],
@@ -3981,7 +3981,7 @@
     "tipo": "exato",
     "centavos": 2900
    },
-   "indice_busca": "com de drink e energetico gengibre gengibre. gin holmes sherlock sutil toque um"
+   "indice_busca": "com drink e energetico gengibre gengibre. gin holmes sherlock"
   },
   {
    "id": "tropicall",
@@ -3991,7 +3991,7 @@
    "nome_original": "Tropicall",
    "descritor": "vodka, energético tropical e limão siciliano",
    "descricao": null,
-   "detalhe": "Vodka com Red Bull Tropical e um toque cítrico de limão siciliano.",
+   "detalhe": "Vodka com Red Bull Tropical e limão siciliano.",
    "preco_centavos": 2700,
    "preco_estado": "declarado",
    "variantes": [],
@@ -4050,7 +4050,7 @@
     "tipo": "exato",
     "centavos": 2700
    },
-   "indice_busca": "bull citrico com de drink e energetico limao red siciliano siciliano. toque tropical tropicall um vodka vodka,"
+   "indice_busca": "bull com drink e energetico limao red siciliano siciliano. tropical tropicall vodka vodka,"
   },
   {
    "id": "margarita",
@@ -4060,7 +4060,7 @@
    "nome_original": "Margarita",
    "descritor": "tequila, triple sec e limão",
    "descricao": null,
-   "detalhe": "Tequila, triple sec e o toque cítrico marcante do limão.",
+   "detalhe": "Tequila, triple sec e limão.",
    "preco_centavos": 2900,
    "preco_estado": "declarado",
    "variantes": [],
@@ -4116,7 +4116,7 @@
     "tipo": "exato",
     "centavos": 2900
    },
-   "indice_busca": "citrico do drink e limao limao. marcante margarita o sec tequila tequila, toque triple"
+   "indice_busca": "drink e limao limao. margarita sec tequila tequila, triple"
   },
   {
    "id": "fitzgerald",
@@ -4126,7 +4126,7 @@
    "nome_original": "Fitzgerald",
    "descritor": "gin, limão, açúcar e bitter artesanal",
    "descricao": null,
-   "detalhe": "Gin, suco de limão, açúcar e um toque sutil de bitter artesanal.",
+   "detalhe": "Gin, suco de limão, açúcar e bitter artesanal.",
    "preco_centavos": 2300,
    "preco_estado": "declarado",
    "variantes": [],
@@ -4184,7 +4184,7 @@
     "tipo": "exato",
     "centavos": 2300
    },
-   "indice_busca": "acucar artesanal artesanal. bitter de drink e fitzgerald gin gin, limao limao, suco sutil toque um"
+   "indice_busca": "acucar artesanal artesanal. bitter de drink e fitzgerald gin gin, limao limao, suco"
   },
   {
    "id": "moscow-mule",

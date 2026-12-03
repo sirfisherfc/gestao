@@ -1620,3 +1620,7 @@ a troca nos demais cadastros. Nenhuma gravação no Teknisa. Conferência em
 ## 2026-12-03 · Codex — lugares de mesas bloqueadas no Réveillon
 
 A migration `20261203150354_reveillon_lugares_bloqueados.sql` foi aplicada ao portal. Bloquear uma mesa passa a pedir a quantidade de lugares, com capacidade padrão para bloqueios anteriores e opção de ajuste. O limite, o resumo e a reativação consideram esses lugares; bistrôs seguem fora do limite. Testes transacionais e reativação passaram com rollback. Conferência atual: 81 de 96, incluindo 12 bloqueados. Interface e testes ficam no repositório reservas.
+
+## 2026-12-03 · Codex — revisão editorial do site
+
+Textos públicos do site e do cardápio revisados segundo os nove tiques informados pelo proprietário. Catálogo versionado e cópias do site atualizados; informações comerciais e avisos preservados. A view pública do cardápio não retornou publicação ativa na conferência, portanto o site usa a cópia embutida. Nenhuma migration. Validações de FAQ, catálogo, CSP, assets e testes do cardápio Google executadas; publicação pelo GitHub Pages após push.
