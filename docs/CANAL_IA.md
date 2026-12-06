@@ -1847,3 +1847,21 @@ Avisos:
   migration.
 - A prévia do cardápio no admin é bloqueada pelo `frame-ancestors` do `www`
   (anotado, sem mudança).
+
+## 2026-12-06 · Claude — histórico do `site` reescrito (token da Meta)
+
+Com autorização do proprietário para o force push, o histórico do `site` foi
+reescrito: o token da Meta vazado em `tools/analytics/upload_and_create_ads.py`
+(commits de 08/09 a 20/10/2026) virou `TOKEN_META_REMOVIDO`. O conteúdo final
+ficou idêntico; mensagens, autores e datas foram preservados. O `main` passou
+de `6b8a3d8` para `832884e`, e os commits desde 08/09 têm identificadores
+novos. A cópia no OneDrive já está alinhada e sem o token.
+
+Avisos:
+- Em qualquer outro clone do `site`, sincronizar com
+  `git fetch origin && git reset --keep origin/main`, sem alterações locais.
+  Nunca publicar a partir de uma cópia antiga, ou o token volta ao GitHub.
+- Os commits antigos ainda abrem no GitHub pelo identificador. A limpeza
+  depende de um pedido ao suporte do GitHub, feito pelo proprietário.
+- O token continuava válido em 06/12/2026. Ele é de outro usuário de sistema;
+  os tokens de produção não são afetados. A revogação fica com o proprietário.
