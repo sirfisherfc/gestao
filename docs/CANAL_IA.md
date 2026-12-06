@@ -1865,3 +1865,22 @@ Avisos:
   depende de um pedido ao suporte do GitHub, feito pelo proprietário.
 - O token continuava válido em 06/12/2026. Ele é de outro usuário de sistema;
   os tokens de produção não são afetados. A revogação fica com o proprietário.
+
+## 2026-12-06 · Claude — token vazado revogado e Conversions API com token novo
+
+O proprietário revogou os tokens do "Conversions API System User", e o token
+vazado do app DeathStar passou a "Válido: Falso". A revogação também derrubou
+o `META_CAPI_TOKEN` de produção, que é do mesmo usuário, no app Conversions
+API Application. Nenhum evento se perdeu: a fila da Meta estava vazia, e o
+último envio tinha sido às 03h49.
+
+O proprietário gerou um token novo no Gerenciador de Eventos. Ele foi gravado
+no `reservas/.env.local` e no segredo das Edge Functions; os dois conferem.
+`debug_token`: SYSTEM_USER, Conversions API Application, sem validade. Um evento
+de teste (`test_event_code`) chegou como Servidor/Processado.
+
+Os tokens `META_IG_TOKEN` (ClaudePerfil) e o token de Página seguem válidos.
+
+Pendente: o "Conversions API System User" ainda tem acesso total às Páginas,
+à conta de anúncios e ao app DeathStar, mas a CAPI só precisa do conjunto de
+dados. Reduzir esse acesso depende do proprietário.
