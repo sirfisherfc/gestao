@@ -1796,3 +1796,18 @@ meses sem decisão seguem a fórmula anterior. Migration
 `20261203195452` aplicada e registrada no portal. Teste com rollback e leitura
 após aplicação confirmaram o mês definido e a fórmula nos demais meses.
 Nenhum pagamento, lançamento financeiro, DRE ou caixa foi alterado.
+
+## 2026-12-06 · Codex — desempenho dos impulsionamentos e Reel em colaboração
+
+A Marketing API retornou seis campanhas entre 13/11 e 06/12, com o último
+dia ainda em andamento. Entre os impulsionamentos recentes, o Reel da Orla
+seguia ativo. No teste QR encerrado, o público semelhante teve custo por
+visualização da página cerca de 7% menor que o público aberto. O GA4
+registrou duas confirmações por UTM. A consulta ao portal encontrou uma
+reserva vinculada à campanha Ambiente, de 13/11.
+
+O Reel em colaboração de @isabela.ggama com @sirfisherfc foi publicado em
+05/12 (ID 18121261090965913). A consulta de descoberta da Meta retornou falta
+de permissão, e a publicação apresenta aviso de música licenciada com opção
+de troca no Gerenciador. A proposta aguarda o teto de gasto e o código do
+anúncio de parceria da criadora. A consulta foi somente de leitura.
