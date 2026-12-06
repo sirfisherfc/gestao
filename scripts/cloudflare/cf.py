@@ -14,6 +14,8 @@ Comandos:
 
   diagnostico      token, DNS, TLS, certificados, regras WAF e alertas
   site             proxy + cache de /assets/ + redirecionamento sem www -> www
+  apps             cabecalhos de seguranca (quadro e referencia) em admin e
+                   reservas, sem mexer em DNS nem nas regras do site
   purgar           esvazia o cache da borda (raramente necessario: os assets
                    levam ?v=<hash> e o HTML expira em 10 min)
   desfazer-proxy   volta www e o dominio sem www para "somente DNS" (rollback)
@@ -97,6 +99,21 @@ REGRA_CABECALHOS = {
         "Cross-Origin-Opener-Policy": {"operation": "set", "value": "same-origin"},
         "Referrer-Policy": {"operation": "set", "value": "strict-origin-when-cross-origin"},
         "Permissions-Policy": {"operation": "set", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"},
+    }},
+}
+# Painel (admin) e reservas: impede que outro site exiba as paginas num quadro
+# (clickjacking) e limita a referencia enviada a outros sites. Auditoria de
+# 06/12/2026, regra F3. Sem Cross-Origin-Opener-Policy nem Permissions-Policy:
+# o login Google e os recursos usados pelas paginas ficam como estao.
+APPS = ("admin.sirfisher.com.br", "reservas.sirfisher.com.br")
+REGRA_CABECALHOS_APPS = {
+    "description": "Apps: cabecalhos de seguranca em admin e reservas (quadro, referencia)",
+    "expression": "(http.host in {" + " ".join(f'"{h}"' for h in APPS) + "})",
+    "action": "rewrite",
+    "action_parameters": {"headers": {
+        "X-Frame-Options": {"operation": "set", "value": "SAMEORIGIN"},
+        "Content-Security-Policy": {"operation": "set", "value": "frame-ancestors 'self'; upgrade-insecure-requests"},
+        "Referrer-Policy": {"operation": "set", "value": "strict-origin-when-cross-origin"},
     }},
 }
 
@@ -254,6 +271,22 @@ def cmd_site(args):
     print("Pronto. Confira: curl -sI https://www.sirfisher.com.br/assets/fonts/fraunces.woff2")
 
 
+def cmd_apps(args):
+    zid = zona_id()
+    print("Plano:")
+    print("  hosts:", ", ".join(APPS))
+    for nome, cab in REGRA_CABECALHOS_APPS["action_parameters"]["headers"].items():
+        print(f"  {nome}: {cab['value']}")
+    if not args.aplicar:
+        print("Simulacao. Rode de novo com --aplicar para alterar a zona.")
+        return
+    print("Aplicando:")
+    if not conferir("cabecalhos de admin e reservas",
+                    gravar_regra(zid, "http_response_headers_transform", REGRA_CABECALHOS_APPS)):
+        sys.exit(1)
+    print("Pronto. Confira: curl -sI https://admin.sirfisher.com.br/ e https://reservas.sirfisher.com.br/")
+
+
 def cmd_purgar(args):
     if not args.aplicar:
         print("Simulacao: esvaziaria todo o cache da zona. Use --aplicar.")
@@ -354,7 +387,7 @@ def main():
     parser = argparse.ArgumentParser(description="Cloudflare da zona sirfisher.com.br (simula por padrao).")
     sub = parser.add_subparsers(dest="comando", required=True)
     sub.add_parser("diagnostico").set_defaults(func=cmd_diagnostico)
-    for nome, func in (("site", cmd_site), ("purgar", cmd_purgar), ("desfazer-proxy", cmd_desfazer_proxy),
+    for nome, func in (("site", cmd_site), ("apps", cmd_apps), ("purgar", cmd_purgar), ("desfazer-proxy", cmd_desfazer_proxy),
                        ("robots", cmd_robots), ("ia", cmd_ia)):
         p = sub.add_parser(nome)
         p.add_argument("--aplicar", action="store_true", help="Altera a zona de verdade.")

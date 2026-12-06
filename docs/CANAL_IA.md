@@ -1811,3 +1811,39 @@ O Reel em colaboração de @isabela.ggama com @sirfisherfc foi publicado em
 de permissão, e a publicação apresenta aviso de música licenciada com opção
 de troca no Gerenciador. A proposta aguarda o teto de gasto e o código do
 anúncio de parceria da criadora. A consulta foi somente de leitura.
+
+## 2026-12-06 · Claude — correções da auditoria de segurança
+
+A pedido do proprietário, apliquei as correções da auditoria de segurança
+de 06/12/2026 (manual em `Projeto_Claude/manual_seguranca_sites.md`).
+
+- Migrations `20261206120000` a `20261206120400`, aplicadas e registradas no
+  portal depois de um ensaio com rollback:
+  - `recalcular_saldo_fechamento` e `refresh_painel` saíram do `authenticated`;
+  - `parametros` só saem pela API para papel ativo;
+  - `app_meta_desduplicacao` virou `security_invoker`, sem SELECT para a API;
+  - saíram as seis políticas `using (true)` dormentes;
+  - os backups de 29/06 foram para o `private`;
+  - o anon executa só 9 funções definer (lista pública na `120300`);
+  - funções novas no `public` não nascem para PUBLIC/anon.
+  
+  A regra nova está em `AGENTS.md`, seção Supabase.
+- `assets/app-config.js` não guarda no cache a resposta sem parâmetros da tela
+  de login. O teste fica em `test_desempenho_front.mjs`.
+- No Supabase:
+  - login por e-mail e senha desligado;
+  - senha mínima de 12 caracteres;
+  - `durthvader.github.io` fora das Redirect URLs;
+  - Edge Function de teste `test-mssql` excluída (cópia em
+    `tmp/auditoria-20261206/`, ignorado).
+  
+  A checagem de senha vazada exige o plano Pro.
+- Cloudflare: `cf.py apps` aplicou cabeçalhos anti-quadro e
+  `Referrer-Policy` em admin e reservas (`docs/CLOUDFLARE_SEGURANCA.md`).
+- `site` e `reservas` publicam sem docs, SQL e ferramentas (`_config.yml`).
+
+Avisos:
+- Função nova que página pública chama precisa de grant para `anon` na
+  migration.
+- A prévia do cardápio no admin é bloqueada pelo `frame-ancestors` do `www`
+  (anotado, sem mudança).

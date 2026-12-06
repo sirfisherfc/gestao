@@ -396,3 +396,16 @@ test('sem os parametros nada e guardado e a pagina seguinte consulta de novo',as
   assert.equal(segunda.chamadas.length,2);
   assert.equal(segunda.numero('caixa_saldo_minimo'),5);
 });
+
+test('antes do login os parametros vazios nao entram no cache, mas a unidade aparece',async()=>{
+  const local=storage();
+  const semLogin={data:[{unidade_codigo:'PRAIA',unidade_nome:'Praia',parametros:{}}],error:null};
+  const primeira=paginaComConfig(local,{app_configuracao_empresa:empresa('Empresa Teste'),app_configuracao_operacional:semLogin});
+  await primeira.pronto;
+  assert.equal(local.getItem('finance_panel_config_v1'),null,'valores padrao nao podem ser guardados como configurados');
+  assert.equal(vm.runInContext('window.SirFisherApp.settings().unidade',primeira.c),'Praia');
+  const logado=paginaComConfig(local,{app_configuracao_empresa:empresa('Empresa Teste'),app_configuracao_operacional:operacional(5)});
+  await logado.pronto;
+  assert.equal(logado.chamadas.length,2,'depois do login a pagina consulta de novo');
+  assert.equal(logado.numero('caixa_saldo_minimo'),5);
+});

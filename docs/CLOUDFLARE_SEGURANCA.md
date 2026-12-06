@@ -226,3 +226,27 @@ está registrada em `REVISAO_SEGURANCA_MEDICAO_SEO_2026-11-03.md`.
 - [Política DMARC de subdomínios](https://resend.com/blog/how-dmarc-applies-to-subdomains)
 - [Endereços GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 - [Verificação do domínio GitHub](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
+
+## Cabeçalhos de segurança em admin e reservas (06/12/2026)
+
+A auditoria de segurança de 06/12/2026 (regra F3) encontrou `admin` e
+`reservas` só com HSTS e `nosniff`. A regra "Apps: cabecalhos de seguranca
+em admin e reservas" foi criada pelo comando `python
+scripts/cloudflare/cf.py apps --aplicar`, na mesma fase da regra do `www`,
+que foi preservada. Ela envia:
+
+- `X-Frame-Options: SAMEORIGIN` e
+  `Content-Security-Policy: frame-ancestors 'self'; upgrade-insecure-requests`,
+  para que outro site não exiba o painel ou as reservas num quadro;
+- `Referrer-Policy: strict-origin-when-cross-origin`.
+
+Ficaram de fora `Cross-Origin-Opener-Policy` e `Permissions-Policy`, para não
+afetar o login Google. Os scripts de cada página seguem com a política própria.
+Depois da aplicação, `admin/`, `reservas/` e `reservas/admin/` responderam
+200 com os três cabeçalhos, e o `www` manteve os seus.
+
+Pendência anotada, sem alteração: a prévia do cardápio em `admin/cardapio.html`
+abre `https://www.sirfisher.com.br/cardapio/` num quadro. Como o `www` envia
+`frame-ancestors 'self'` desde a regra do site, o navegador bloqueia essa
+prévia. Corrigir pede incluir `https://admin.sirfisher.com.br` no
+`frame-ancestors` do `www`, numa decisão à parte.

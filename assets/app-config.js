@@ -136,14 +136,21 @@
     const row = Array.isArray(empresa.data) ? empresa.data[0] : empresa.data;
     const op = Array.isArray(operacional.data) ? operacional.data[0] : operacional.data;
     let lidos = null;
+    let unidade = null;
     if (!operacional.error && op) {
       const parametros = op.parametros && typeof op.parametros === 'object' ? op.parametros : {};
-      lidos = Object.freeze(Object.assign({}, settingsFallback, parametros, {
+      unidade = Object.freeze({
         unidade: String(op.unidade_nome || settingsFallback.unidade).trim() || settingsFallback.unidade,
         unidadeCodigo: String(op.unidade_codigo || settingsFallback.unidadeCodigo).trim() || settingsFallback.unidadeCodigo
-      }));
+      });
+      // Sem login com papel o servidor devolve parametros vazios
+      // (20261206120100). Essa leitura vale so para o nome da unidade: os
+      // valores padrao nunca sao guardados como se fossem os configurados.
+      if (Object.keys(parametros).length) {
+        lidos = Object.freeze(Object.assign({}, settingsFallback, parametros, unidade));
+      }
     }
-    return { empresa: !empresa.error && row ? normalized(row) : null, settings: lidos };
+    return { empresa: !empresa.error && row ? normalized(row) : null, settings: lidos, unidade };
   }
 
   // Com o cache valido, a pagina segue com os valores guardados e a leitura
@@ -190,6 +197,8 @@
       if (lido.settings) {
         settings = lido.settings;
         saveCache();
+      } else if (lido.unidade) {
+        settings = Object.freeze(Object.assign({}, settings, lido.unidade));
       }
     }
     apply();
