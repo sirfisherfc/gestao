@@ -1884,3 +1884,16 @@ Os tokens `META_IG_TOKEN` (ClaudePerfil) e o token de Página seguem válidos.
 Pendente: o "Conversions API System User" ainda tem acesso total às Páginas,
 à conta de anúncios e ao app DeathStar, mas a CAPI só precisa do conjunto de
 dados. Reduzir esse acesso depende do proprietário.
+
+## 2026-12-07 · Codex — cancelamentos no Teknisa
+
+Consulta de leitura de 03 a 07/12 na Praia, com o dia 07 em andamento.
+Em Vendas → Relatórios → Relatórios de Cancelamento, usar Itens (Analítico),
+Serviço e Cupom. O horário vem do Log de Controle de Acesso em Relatórios de
+Caixa. Conferir todos os caixas e os filtros de cancelamento e retirada de taxa.
+Itens foram cruzados por data, mesa e produto. Para taxa zerada, o cruzamento
+usou data, caixa e mesa quando havia uma operação e uma venda. O movimento de
+venda e o evento de caixa têm datas próprias. Nos casos sem vínculo único,
+a tabela local identifica o campo pendente. A consulta de cupom veio vazia.
+Detalhes e valores ficaram no relatório local ignorado pelo Git. O cruzamento
+continua dependente de conferência, sem novo comando de consulta automática.
