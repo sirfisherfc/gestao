@@ -1936,3 +1936,12 @@ O recorte disponível de 03 a 06/12 na Praia contém 15 retiradas com o
 supervisor consultado e outro operador. Cinco tiveram vínculo único de
 valor por data, caixa e mesa com taxa zerada no relatório de serviço.
 A tabela local mantém explícitos os dez valores sem confirmação.
+
+## 2026-12-07 · Claude — encontro de contas na conferência de depósitos
+
+A pedido do proprietário, três justificativas foram registradas pelo painel:
+o lote de 07/10 (sangrias de 31/08 a 28/09, marcadas tarde) casa com o
+depósito de 30/09. A sobra de R$ 50 nesse depósito abate a falta de R$ 80 em
+26/10. Restam R$ 30 de falta real. A migration `20261207120000` (aplicada e
+registrada) faz a linha de depósito sem sangria marcada considerar as
+justificativas da data, como os lotes já faziam. O resumo não mudou.
