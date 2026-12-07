@@ -1897,3 +1897,20 @@ venda e o evento de caixa têm datas próprias. Nos casos sem vínculo único,
 a tabela local identifica o campo pendente. A consulta de cupom veio vazia.
 Detalhes e valores ficaram no relatório local ignorado pelo Git. O cruzamento
 continua dependente de conferência, sem novo comando de consulta automática.
+
+## 2026-12-07 · Codex — atribuição de cancelamentos e permissões do caixa
+
+Na Praia, a releitura confirmou o grupo 05 com um operador e os três
+operadores questionados no grupo 04. Em Controle de Acesso ao Caixa, o 04
+exige código e senha de supervisor para Cancela Item Genérico e Cancela
+Último Item, tem apenas o grupo 02 como supervisor e mantém Desistência do
+item (Balcão) liberada.
+
+No Log de Controle de Acesso, os 26 eventos de item dos três operadores
+foram registrados como Waiter - Cancelamento de produto, com o mesmo
+operador nos campos Operador e Supervisor. Dos 26, 22 foram cruzados
+com itens marcados como Não produzido. A data da venda e a identificação
+do vendedor não comprovam quem cancelou. Nas retiradas de taxa dos mesmos
+operadores, o log registrou supervisores distintos. O portal não esclarece
+se o fluxo Waiter usou a regra de desistência ou outra regra em vigor no
+aparelho. A conferência foi de leitura, sem mudança de permissões.
