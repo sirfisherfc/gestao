@@ -1921,3 +1921,11 @@ A leitura do Log de Controle de Acesso da Praia foi conferida pelo horário
 real do evento, após as 18h de 06/12, em todos os caixas do recorte. O operador
 consultado não aparece nos cancelamentos desse intervalo, nem como operador
 nem como supervisor. A conferência incluiu retiradas de taxa de serviço.
+
+## 2026-12-07 · Codex — supervisão de cancelamentos após as 18h
+
+O recorte disponível da Praia, de 03 a 06/12, confirmou dois cancelamentos
+noturnos de item com o mesmo login como operador e supervisor. O cruzamento
+confirmou os dois itens como Não produzido. Retiradas de taxa autorizadas para
+outros operadores foram verificadas separadamente. A sessão do navegador não
+reconectou para ampliar a consulta aos dias anteriores da semana.
