@@ -1914,3 +1914,10 @@ do vendedor não comprovam quem cancelou. Nas retiradas de taxa dos mesmos
 operadores, o log registrou supervisores distintos. O portal não esclarece
 se o fluxo Waiter usou a regra de desistência ou outra regra em vigor no
 aparelho. A conferência foi de leitura, sem mudança de permissões.
+
+## 2026-12-07 · Codex — recorte do log de caixa de 06/12 à noite
+
+A leitura do Log de Controle de Acesso da Praia foi conferida pelo horário
+real do evento, após as 18h de 06/12, em todos os caixas do recorte. O operador
+consultado não aparece nos cancelamentos desse intervalo, nem como operador
+nem como supervisor. A conferência incluiu retiradas de taxa de serviço.
