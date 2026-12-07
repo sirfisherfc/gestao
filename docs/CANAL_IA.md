@@ -1929,3 +1929,10 @@ noturnos de item com o mesmo login como operador e supervisor. O cruzamento
 confirmou os dois itens como Não produzido. Retiradas de taxa autorizadas para
 outros operadores foram verificadas separadamente. A sessão do navegador não
 reconectou para ampliar a consulta aos dias anteriores da semana.
+
+## 2026-12-07 · Codex — detalhamento das retiradas de taxa após as 18h
+
+O recorte disponível de 03 a 06/12 na Praia contém 15 retiradas com o
+supervisor consultado e outro operador. Cinco tiveram vínculo único de
+valor por data, caixa e mesa com taxa zerada no relatório de serviço.
+A tabela local mantém explícitos os dez valores sem confirmação.
