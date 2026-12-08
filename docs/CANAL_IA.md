@@ -1955,3 +1955,20 @@ portal inclusive quando precedida de saudação, WhatsApp, cardápio e Réveillo
 Detalhes em `docs/instagram-atendimento/JOTFORM.md`, com orientação atualizada
 em `CONHECIMENTO.md` e `BOOK_QA_ATENDIMENTO.md`. Configuração salva no Jotform.
 Validação restrita à prévia, sem novos envios a clientes.
+
+## 2026-12-08 · Codex — atualização da Graph API da CAPI Meta
+
+O aviso da Meta sobre o fim da v21.0 em 21/01/2027 levou à conferência do
+app **Conversions API Application**, do Portfólio Sir Fisher. Em Configurações
+do app → Avançado, as versões para todas as chamadas e para funções do app
+estavam em v21.0. As duas passaram para v26.0 e foram relidas após recarregar.
+Com o token da CAPI, a consulta de leitura `/me?fields=id` respondeu HTTP 200
+com `facebook-api-version: v26.0` tanto com versão explícita quanto sem versão.
+
+O emissor `send-openai-ads-conversions` já grava na Graph API v26.0 desde a
+mudança `103339c` em `reservas`. O corpo da Edge Function ativa no `portal`
+(versão de implantação 50) confirmou o endpoint v26.0 de eventos. A fila
+tinha nove envios nos sete dias anteriores, sem falhas registradas no período
+e sem eventos aguardando reenvio. Quatro testes locais da CAPI passaram.
+Esta mudança foi feita no painel da Meta, sem reimplantar a função nem gerar
+evento de conversão para teste.
