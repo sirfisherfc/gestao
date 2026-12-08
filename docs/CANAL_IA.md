@@ -1972,3 +1972,12 @@ tinha nove envios nos sete dias anteriores, sem falhas registradas no período
 e sem eventos aguardando reenvio. Quatro testes locais da CAPI passaram.
 Esta mudança foi feita no painel da Meta, sem reimplantar a função nem gerar
 evento de conversão para teste.
+
+## 2026-12-08 · Codex — crédito de anúncios da 99Food
+
+O portal confirmou o cupom de dezembro da Pontuação de Qualidade, resgatável
+até 31/12, com um dia de cobertura. O formulário permite selecionar um cupom
+por plano e exige orçamento diário. A 99Food cobra cliques após o benefício
+se o plano continuar ativo. O primeiro plano também tem a oferta de sete
+dias grátis. O formulário ficou preparado com o cupom de dezembro. A ativação
+aguarda decisão do proprietário sobre a pausa manual e a oferta de estreia.
