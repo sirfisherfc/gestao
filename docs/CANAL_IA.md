@@ -1986,3 +1986,15 @@ continuar ativo após o benefício.
 O cupom de estreia de sete dias segue listado como disponível, com resgate
 até 06/01/2027. A orientação da 99Food limita o teste ao primeiro plano e a
 elegibilidade após a ativação deste anúncio segue sem confirmação.
+
+## 2026-12-08 · Codex — tentativa de ativar o teste da 99Food
+
+O portal voltou a mostrar o cupom de sete dias em Meus cupons → Disponível.
+A área de anúncios abriu o plano de R$ 100 já vinculado. Nessa tela, o
+cupom de estreia só exibe as regras e a data de resgate. Com autorização
+do proprietário, o chat oficial recebeu o pedido de aplicação sem cobrança
+e a solicitação do horário de término ou do motivo da inelegibilidade.
+
+O atendente recebeu a captura do cupom e registrou um chamado para a equipe
+especializada. A ativação aguarda análise da 99Food. O lembrete de pausa
+das 21h30 continua sendo o controle para o plano do cupom de dezembro.
