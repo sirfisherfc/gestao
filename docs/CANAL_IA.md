@@ -1996,5 +1996,6 @@ do proprietário, o chat oficial recebeu o pedido de aplicação sem cobrança
 e a solicitação do horário de término ou do motivo da inelegibilidade.
 
 O atendente recebeu a captura do cupom e registrou um chamado para a equipe
-especializada. A ativação aguarda análise da 99Food. O lembrete de pausa
-das 21h30 continua sendo o controle para o plano do cupom de dezembro.
+especializada. A ativação aguarda análise da 99Food, com retorno previsto
+por e-mail em até dois dias úteis. O lembrete de pausa das 21h30 continua
+sendo o controle para o plano do cupom de dezembro.
