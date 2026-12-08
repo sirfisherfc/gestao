@@ -1,5 +1,30 @@
 # Atendimento ativo no Jotform
 
+**Revisão de 07 e 08/12/2026:** dois atendimentos no Direct mostraram que o agente
+oferecia mandar promoções ou o link de reservas e esperava outra mensagem.
+A regra geral de persona passou a pedir a informação confirmada e o próximo
+passo na mesma resposta, desde a primeira mensagem. Para dúvidas que a base
+não resolve, indicar o destino adequado com o link completo. Se um “ok” vier
+enquanto uma resposta ou link estiver pendente, concluir o pedido nesse turno.
+Perguntar só o dado indispensável e adiantar a parte que já estiver clara.
+
+- **Happy hour.** Ação de resposta fixa e pergunta cadastrada na base. A casa
+  não tem happy hour. Bebidas e petiscos ficam no cardápio
+  https://www.sirfisher.com.br/cardapio/ .
+- **Reserva opcional.** Ação de resposta fixa e perguntas cadastradas na
+  base. Visita comum por ordem de chegada, conforme a disponibilidade, e
+  portal para quem quiser reservar para 1 a 10 pessoas já na mesma resposta.
+  Réveillon, grupos e reservas existentes seguem as regras específicas.
+
+Na prévia do Instagram, o happy hour recebeu a negativa e o cardápio na
+primeira resposta. “Boa noite. É preciso reserva?” ainda saiu sem link na
+primeira rodada. Após explicitar a saudação junto da pergunta no gatilho e
+reforçar na persona que a resposta inclui as duas frases, a prévia respondeu
+com o portal tanto à pergunta isolada quanto à pergunta com saudação. O
+pedido de falar com a equipe trouxe o WhatsApp oficial, a dúvida sobre peixe
+trouxe o cardápio e a dúvida sobre preço da mesa de Réveillon trouxe a página
+do evento. Testes feitos na prévia, sem novos envios em conversas reais.
+
 **Revisão de 02/12/2026:** o proprietário relatou resposta do bot com WhatsApp
 final 4272 e confirmou (85) 98854-4274. A página pública do evento usa 4274.
 Na persona, ação de contato e FAQ de encaminhamento examinadas, o contato já

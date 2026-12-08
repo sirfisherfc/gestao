@@ -153,17 +153,17 @@ O agente continua restrito à conta de teste enquanto a produção aguarda liber
 
 ## Respostas prontas
 
-Tom: próximo e curto, como o perfil já fala ("Olá, tudo bem? ☺️"). Uma pergunta,
-uma resposta; sem mandar para o link da bio quando a resposta cabe na mensagem.
+Tom próximo e curto, como o perfil já fala. Responda ao pedido no primeiro
+turno e inclua na mesma mensagem o link que permite ao cliente seguir. Para
+dúvida que depende da equipe, envie https://wa.me/5585988544274. Se faltar
+um dado indispensável, pergunte só por ele e adiante o que estiver confirmado.
 
 ### Reservas
 
 **Precisa reservar?**
-> Não precisa fazer reserva: temos mesas disponíveis para quem chega sem
-> reserva. Mas, se preferir reservar, é só acessar reservas.sirfisher.com.br
-> (de 1 a 10 pessoas).
-> *(Texto definido pelo proprietário em 22/11/2026, depois de o agente responder
-> "Sim" a essa pergunta. Réveillon e grupos seguem as regras próprias.)*
+> Não é obrigatório fazer reserva para uma visita comum. Mas, caso queira
+> fazer reserva para 1 a 10 pessoas, acesse https://reservas.sirfisher.com.br/
+> *(Réveillon e grupos seguem as regras próprias.)*
 
 **Como reservo?**
 > Até 10 pessoas, direto pelo site: reservas.sirfisher.com.br. A confirmação chega
@@ -299,10 +299,14 @@ uma resposta; sem mandar para o link da bio quando a resposta cabe na mensagem.
 *(No Jotform, uma ação por cupom responde só sobre o app perguntado desde
 16/11/2026. Ver `instagram-atendimento/REVISAO_2026-11-16.md`.)*
 
-**Tem happy hour? Tem outra promoção?**
-> Não temos happy hour. Da casa, temos a terça em dobro do executivo (em
-> novembro; em dezembro e janeiro não) e a quarta do camarão. Pelos
-> aplicativos, aceitamos Fortal em Dobro, Prime Gourmet e Duo Gourmet.
+**Tem happy hour?**
+> Não temos happy hour. Você pode conferir nossas bebidas e petiscos no
+> cardápio https://www.sirfisher.com.br/cardapio/
+
+**Tem outra promoção?**
+> Temos a quarta do camarão. A terça em dobro do executivo está pausada em
+> dezembro de 2026 e janeiro de 2027. Pelos aplicativos, aceitamos Fortal em
+> Dobro, Prime Gourmet e Duo Gourmet.
 > *(Ausência de happy hour reconfirmada pelo proprietário em 01/11/2026. Lista
 > de promoções informada pelo proprietário em 22/11/2026.)*
 

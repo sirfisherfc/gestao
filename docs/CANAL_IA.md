@@ -1945,3 +1945,13 @@ depósito de 30/09. A sobra de R$ 50 nesse depósito abate a falta de R$ 80 em
 26/10. Restam R$ 30 de falta real. A migration `20261207120000` (aplicada e
 registrada) faz a linha de depósito sem sangria marcada considerar as
 justificativas da data, como os lotes já faziam. O resumo não mudou.
+
+## 2026-12-08 · Codex — resposta e link no primeiro turno do Jotform
+
+Persona do Sir Fisher passou a entregar o que se sabe e o link oficial já
+na mesma resposta. Ações e perguntas e respostas cobrem happy hour e reserva
+opcional. A prévia confirmou a negativa com cardápio, a reserva opcional com
+portal inclusive quando precedida de saudação, WhatsApp, cardápio e Réveillon.
+Detalhes em `docs/instagram-atendimento/JOTFORM.md`, com orientação atualizada
+em `CONHECIMENTO.md` e `BOOK_QA_ATENDIMENTO.md`. Configuração salva no Jotform.
+Validação restrita à prévia, sem novos envios a clientes.
