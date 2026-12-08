@@ -1975,9 +1975,14 @@ evento de conversão para teste.
 
 ## 2026-12-08 · Codex — crédito de anúncios da 99Food
 
-O portal confirmou o cupom de dezembro da Pontuação de Qualidade, resgatável
-até 31/12, com um dia de cobertura. O formulário permite selecionar um cupom
-por plano e exige orçamento diário. A 99Food cobra cliques após o benefício
-se o plano continuar ativo. O primeiro plano também tem a oferta de sete
-dias grátis. O formulário ficou preparado com o cupom de dezembro. A ativação
-aguarda decisão do proprietário sobre a pausa manual e a oferta de estreia.
+O plano de anúncios do Sir Fisher – Fish & Chip foi ativado com autorização
+do proprietário. O histórico confirmou a aplicação do cupom da Pontuação de
+Qualidade e a validade até 08/12 após o vínculo. O orçamento diário está
+limitado ao valor do cupom. Lembrete único salvo no Microsoft To Do para
+08/12 às 21h30 (Fortaleza), com o link do plano e o controle de veiculação
+que o proprietário precisa desligar. O portal cobra cliques se o plano
+continuar ativo após o benefício.
+
+O cupom de estreia de sete dias segue listado como disponível, com resgate
+até 06/01/2027. A orientação da 99Food limita o teste ao primeiro plano e a
+elegibilidade após a ativação deste anúncio segue sem confirmação.
