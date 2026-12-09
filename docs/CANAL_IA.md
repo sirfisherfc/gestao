@@ -2070,3 +2070,13 @@ aplicada no portal e registrada no histórico. A view segue o RLS de reservas.
 Em produção, a primeira página dos cadastros mais antigos passou de zero
 para 50 resultados com o filtro Confirmada. Playwright validou ordenação,
 busca, paginação, CSV, mobile e Dashboard na prévia local.
+
+## 2026-12-09 · Codex — data e total filtrado no portal de reservas
+
+O painel passou a mostrar a data selecionada por extenso e a validar o ano
+de quatro dígitos na criação e na edição. A migration 20261209202907 foi
+aplicada no portal e registrada no histórico. O trigger valida novas datas
+e permite corrigir o registro legado após confirmação da data correta.
+A tela mostra 20 reservas por página e o total filtrado. Playwright passou
+nos fluxos de criação, edição, total e paginação. O teste SQL confirmou
+a rejeição do ano de cinco dígitos com o papel authenticated.
