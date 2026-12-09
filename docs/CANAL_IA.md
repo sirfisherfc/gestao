@@ -1999,3 +1999,23 @@ O atendente recebeu a captura do cupom e registrou um chamado para a equipe
 especializada. A ativação aguarda análise da 99Food, com retorno previsto
 por e-mail em até dois dias úteis. O lembrete de pausa das 21h30 continua
 sendo o controle para o plano do cupom de dezembro.
+
+## 2026-12-09 · Codex — atualização do painel e nova coleta até 08/12
+
+A coleta manual de 08/12 às 16h38 de Fortaleza recebeu HTTP 500 para o XML e
+para o pedido de Pix. As reservas dos pedidos ficaram registradas. As baixas,
+as novas parcelas e as vendas de 08/12 aguardam os arquivos.
+[Aquisição Stone](https://github.com/sirfisherfc/gestao/actions/runs/48388161589).
+
+A execução manual do [extrato](https://github.com/sirfisherfc/gestao/actions/runs/48388169864)
+conferiu o saldo sem novos movimentos e recalculou o painel em produção.
+A última sincronização da origem ainda era de 08/12 às 19h54, insuficiente
+para fechar o extrato do dia.
+
+A [retomada pelo cache de 07/12](https://github.com/sirfisherfc/gestao/actions/runs/48388540079)
+recalculou o painel e manteve as baixas concluídas. O Pix passou em leitura.
+Um AccountType 5 no XML, definido pela Stone como
+[Voucher](https://devcenter.stone.com.br/conciliacao-apendice-accounttype),
+bloqueou os lotes de vendas e novas parcelas pelas regras atuais. A view
+administrativa confirmou fechamento contínuo até 06/12. Sem mudança de
+código, regras de importação ou schema.
