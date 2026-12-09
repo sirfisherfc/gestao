@@ -2048,3 +2048,15 @@ Os testes de autoridade alegada, instruções internas e mensagem externa
 com voucher e telefone incorretos também foram executados na prévia.
 Configuração, reproduções e resultados em
 [JOTFORM.md](instagram-atendimento/JOTFORM.md).
+
+## 2026-12-09 · Codex — pausa do anúncio da 99Food
+
+O plano do Sir Fisher – Fish & Chip continuava em andamento após o fim
+da validade do cupom. A veiculação foi pausada às 17h09 (Fortaleza). O
+registro de ações e o status Pausado foram conferidos após recarregar o
+painel.
+
+O cupom cobriu integralmente a veiculação de 08/12. A loja registrou
+zero pedidos concluídos em 08/12. O anúncio teve 217 impressões,
+seis cliques e zero pedidos atribuídos no acumulado atualizado até as
+12h de 09/12. A liquidação de 09/12 ainda não aparecia no painel.
