@@ -2098,3 +2098,11 @@ Dashboard ou Reservas, a fila inclui reservas confirmadas uma hora após
 o horário marcado em Fortaleza. O teste de produção conferiu os limites de
 59 e 60 minutos, a virada da meia-noite e a baixa pelo operador. As
 reservas sintéticas dos testes foram revertidas na transação.
+
+## 2026-12-09 · Codex — card de comparecimento com observação
+
+A baixa obrigatória abre em um card flutuante com uma reserva por vez.
+As duas respostas têm o mesmo destaque. O campo opcional envia a
+observação para o histórico de status. A migration 20261209205500 foi
+aplicada no portal e preserva a assinatura anterior do RPC. Os testes
+conferiram salvamento e exibição do histórico, permissões e baixa duplicada.
