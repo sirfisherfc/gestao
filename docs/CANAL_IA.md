@@ -2090,3 +2090,11 @@ filtro aparece também no rodapé da lista. As migrations 20261209204313 e
 20261209204537 foram aplicadas e registradas no portal. Testes do navegador
 e da consulta em produção passaram para operador e administrador. Os testes
 de mudança de status usaram dados sintéticos revertidos na mesma transação.
+
+## 2026-12-09 · Codex — comparecimento uma hora após o horário marcado
+
+A migration 20261209205117 foi aplicada e registrada no portal. Ao abrir
+Dashboard ou Reservas, a fila inclui reservas confirmadas uma hora após
+o horário marcado em Fortaleza. O teste de produção conferiu os limites de
+59 e 60 minutos, a virada da meia-noite e a baixa pelo operador. As
+reservas sintéticas dos testes foram revertidas na transação.
