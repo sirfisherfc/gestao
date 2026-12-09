@@ -185,8 +185,10 @@ e sincronizações da origem serão processados pela agenda, sem sondagens extra
   antes de baixar o CSV em segundo plano. Testes fictícios cobrem autenticação
   e download sem enviar a chave de serviço ao endereço do arquivo.
 - Cartão/Pix com cancelamento ou código ainda sem regra validada recusam a
-  carga de vendas inteira, para conferência com o CSV. Voucher continua no
-  CSV. Até 02/11, a agenda Saipos reconsultava sete dias para recuperar falhas
+  carga de vendas inteira, para conferência com o CSV. Transações marcadas
+  como Voucher (`AccountType` 5) no XML seguem pelo CSV de vendas. Elas são
+  separadas na leitura para que cartão, Pix e recebíveis do dia avancem.
+  Até 02/11, a agenda Saipos reconsultava sete dias para recuperar falhas
   e alterações; agora a consulta é manual, por período. Sua conciliação lê
   a Stone no banco, sem chamar a API Stone.
 

@@ -60,6 +60,12 @@ def main():
     unionpay = XML.replace(b"<BrandId>2</BrandId>", b"<BrandId>5</BrandId>")
     assert v.ler_cartao(unionpay, "123", DIA, DOC)[0]["bandeira"] == "UnionPay"
     rejeita(v.ler_cartao, XML.replace(b"<BrandId>2</BrandId>", b"<BrandId>99</BrandId>"), "123", DIA, DOC)
+    voucher = b"""<Transaction><Events><Captures>1</Captures></Events>
+      <AcquirerTransactionKey>VOUCHER1</AcquirerTransactionKey><AccountType>5</AccountType>
+    </Transaction>"""
+    misto = XML.replace(b"</FinancialTransactions>", voucher + b"</FinancialTransactions>")
+    assert v.ler_cartao(misto, "123", DIA, DOC) == [cartao]
+    rejeita(v.ler_cartao, misto.replace(b"<AccountType>2</AccountType>", b"<AccountType>99</AccountType>"), "123", DIA, DOC)
     # Tarifa diferente do MDR conferido não pode ser reclassificada como MDR.
     for campo in (b'<FeeType>2</FeeType>',b'<AdvanceRateAmount>1</AdvanceRateAmount>',
                   b'<SaleFee>1</SaleFee>',b'<AdvancedReceivableOriginalPaymentDate>20261121</AdvancedReceivableOriginalPaymentDate>'):

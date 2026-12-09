@@ -2019,3 +2019,19 @@ Um AccountType 5 no XML, definido pela Stone como
 bloqueou os lotes de vendas e novas parcelas pelas regras atuais. A view
 administrativa confirmou fechamento contínuo até 06/12. Sem mudança de
 código, regras de importação ou schema.
+
+## 2026-12-09 · Codex — voucher no XML Stone de 07/12
+
+O registro que bloqueava vendas e recebíveis era um Voucher (`AccountType` 5),
+capturado em maquininha com chip e senha, em uma parcela. O importador passou
+a separar somente o tipo explícito de voucher no XML, conforme a
+[documentação da Stone](https://devcenter.stone.com.br/conciliacao-apendice-accounttype).
+Outros códigos desconhecidos continuam sujeitos à validação. Voucher segue
+pelo relatório CSV de vendas, indisponível para esse registro na busca local.
+
+Os testes de venda, recebíveis, rotina e fechamento passaram. Com os arquivos
+reais de 07/12, os dois importadores passaram em simulação. A execução pelo
+cache, sem novos pedidos à Stone, concluiu cartão, Pix, novas parcelas e
+painel. A view administrativa confirmou as cinco etapas de 07/12 concluídas.
+08/12 permanece pendente pelos erros HTTP 500 da Stone e pela posição do
+extrato ainda anterior ao encerramento do dia. Sem mudança de schema.

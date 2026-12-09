@@ -296,6 +296,13 @@ def test_recebiveis_stone() -> None:
             raise AssertionError(f"Venda: {campo} = {venda[campo]!r}, esperado {valor!r}")
     if str(venda["data_venda"]) != "2026-09-07 19:42:23":
         raise AssertionError("data da venda deve ser a captura local, com segundos")
+    misto = captura_xml("11111111111111") + captura_xml("55555555555555", account="5")
+    leitura_mista = api_stone_recebiveis.ler_arquivo(
+        xml_conciliacao("20260907", misto), "123456789", date(2026, 9, 7)
+    )
+    parcelas_mistas, rejeicoes_mistas = api_stone_recebiveis.montar_registros(leitura_mista, BancoFake())
+    assert leitura_mista.vouchers_separados == 1 and not rejeicoes_mistas
+    assert [parcela["stone_id"] for parcela in parcelas_mistas] == ["11111111111111"]
     esperado_cancelamento = {
         "valor_bruto": Decimal("-29.800000"), "valor_liquido": Decimal("-29.493060"),
         "desconto_mdr": Decimal("0.306940"), "entradas_brutas": Decimal("0"),

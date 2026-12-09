@@ -51,6 +51,7 @@ def ler_cartao(dados: bytes, stonecode: str, dia: date, documento: str) -> list[
         conciliacao.texto(t, "AcquirerTransactionKey"): t
         for secao in conciliacao.filhos(raiz, "FinancialTransactions")
         for t in conciliacao.filhos(secao, "Transaction")
+        if conciliacao.texto(t, "AccountType") != recebiveis.TIPO_CONTA_VOUCHER
     }
     linhas = []
     for captura in leitura.capturas:

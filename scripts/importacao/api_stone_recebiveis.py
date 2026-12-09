@@ -45,6 +45,7 @@ from importacao_core import (
 # adivinhar o texto quebraria os filtros por bandeira.
 BANDEIRAS = {"1": "Visa", "2": "MasterCard", "3": "AmericanExpress", "5": "UnionPay", "171": "Elo"}
 PRODUTOS = {"1": "Debito", "2": "Credito", "3": "Debito Pre-pago", "4": "Credito Pre-pago"}
+TIPO_CONTA_VOUCHER = "5"
 COLUNAS = [
     "conta_id", "documento", "stonecode", "categoria", "data_venda",
     "data_vencimento", "data_vencimento_original", "bandeira", "produto",
@@ -99,6 +100,7 @@ class Leitura:
     cobrancas: dict[str, tuple[date, date]] = field(default_factory=dict)
     eventos_ignorados: int = 0
     rejeicoes: list[str] = field(default_factory=list)
+    vouchers_separados: int = 0
 
     def juntar(self, outra: "Leitura") -> None:
         self.capturas.extend(outra.capturas)
@@ -107,6 +109,7 @@ class Leitura:
         self.cobrancas.update(outra.cobrancas)
         self.eventos_ignorados += outra.eventos_ignorados
         self.rejeicoes.extend(outra.rejeicoes)
+        self.vouchers_separados += outra.vouchers_separados
 
 
 @dataclass(frozen=True)
@@ -233,6 +236,9 @@ def ler_arquivo(dados: bytes, stonecode: str, dia: date) -> Leitura:
         nome = local(secao.tag)
         if nome == "FinancialTransactions":
             for transacao in filhos(secao, "Transaction"):
+                if texto(transacao, "AccountType") == TIPO_CONTA_VOUCHER:
+                    leitura.vouchers_separados += 1
+                    continue
                 chave = texto(transacao, "AcquirerTransactionKey") or "(sem chave)"
                 eventos = next(iter(filhos(transacao, "Events")), None)
                 try:
@@ -508,6 +514,8 @@ def resumo(leitura: Leitura, registros: list[dict]) -> None:
     print(f"  cancelamentos:       {len(leitura.cancelamentos)}")
     print(f"  parcelas pagas:      {len(leitura.pagamentos)} (atualizam vencimento e status das parcelas do período)")
     print(f"  eventos ignorados:   {leitura.eventos_ignorados} (o CSV de recebíveis também não os traz)")
+    if leitura.vouchers_separados:
+        print(f"  vouchers separados: {leitura.vouchers_separados} (tratamento pelo CSV de vendas)")
     print(f"  linhas montadas:     {len(registros)} {categorias}")
     print(f"  duplicatas internas: {len(registros) - len(chaves)}")
 
