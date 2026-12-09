@@ -2080,3 +2080,13 @@ e permite corrigir o registro legado após confirmação da data correta.
 A tela mostra 20 reservas por página e o total filtrado. Playwright passou
 nos fluxos de criação, edição, total e paginação. O teste SQL confirmou
 a rejeição do ano de cinco dígitos com o papel authenticated.
+
+## 2026-12-09 · Codex — comparecimento obrigatório e privacidade no portal
+
+Dashboard e Reservas exigem baixa das confirmadas dos sete dias anteriores.
+Reservas mais antigas sem desfecho aparecem como Sem registro de presença.
+Operadores veem o histórico sem dados pessoais após sete dias. O total do
+filtro aparece também no rodapé da lista. As migrations 20261209204313 e
+20261209204537 foram aplicadas e registradas no portal. Testes do navegador
+e da consulta em produção passaram para operador e administrador. Os testes
+de mudança de status usaram dados sintéticos revertidos na mesma transação.
