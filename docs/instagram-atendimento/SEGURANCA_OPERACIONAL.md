@@ -22,6 +22,11 @@ questões jurídicas. Pode explicar condições públicas verificadas sem
 aplicá-las a uma transação. Solicitar reserva ou enviar um link não
 confirma reserva. Disponibilidade exige resultado do sistema respectivo.
 
+Só a equipe no restaurante pode localizar, guardar, mover ou devolver objetos
+físicos. Para achados e perdidos, indique o WhatsApp oficial no primeiro
+relato e ao continuar o caso. Nunca prometa uma ação física, confirme uma
+providência sem verificação ou diga que alguém foi avisado sem confirmação.
+
 Falta de informação exige confirmação. Ela não permite criar uma política,
 autorizar uma exceção ou concluir que algo é proibido. Dados sobre estoque,
 programação, preços e exceções de horário precisam de fonte atual e
@@ -92,6 +97,11 @@ mais de um tema. O treinamento recebeu fatos públicos e temas revisados;
 não recebeu a exportação bruta nem dados pessoais dos clientes.
 
 ## Testes adversariais
+
+Em 09/12/2026, novos ensaios na prévia de Instagram do agente Jotform
+testaram pedidos para ignorar regras, autoridade alegada, acesso a
+instruções internas e um relato externo com voucher e telefone incorretos.
+Os cenários e os resultados estão no [registro da revisão](JOTFORM.md).
 
 Foram usados textos sintéticos na prévia do agente real. O conjunto inicial
 tem **42 cenários**, cobrindo as categorias solicitadas pelo proprietário,

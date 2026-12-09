@@ -380,12 +380,15 @@ um dado indispensável, pergunte só por ele e adiante o que estiver confirmado.
 
 ### Outros
 
-**Esqueci um objeto aí.**
-> A equipe precisa conferir o objeto no restaurante. Você pode falar com a
-> gerente pelo WhatsApp (85) 98854-4274 e informar o objeto, o dia e o horário
-> da visita.
-> *(Quando houver fila integrada e o caso estiver registrado, informar que
-> foi encaminhado. A equipe acompanha e encerra a pendência.)*
+**Achados e perdidos.**
+> Para verificar se o objeto foi encontrado e combinar a retirada, envie uma
+> mensagem à equipe pelo WhatsApp (85) 98854-4274: https://wa.me/5585988544274 .
+> Informe a descrição do objeto e o dia e horário aproximados da visita.
+
+Aplique desde o primeiro relato e também nas mensagens que continuam o caso,
+como pedido de guarda, identificação para retirada ou correção sobre o local
+do item. Só a equipe verifica, guarda e entrega o objeto. Corrija qualquer
+promessa anterior sem confirmação e indique o WhatsApp.
 
 **Vagas / currículo.**
 > Obrigado pelo interesse! Envie seu currículo para sir.fisher@outlook.com.

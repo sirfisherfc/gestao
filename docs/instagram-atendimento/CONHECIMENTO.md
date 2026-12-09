@@ -213,6 +213,15 @@ urgente, alergia/restrição, objeto esquecido, decisão sobre eventos, alteraç
 de reserva e pergunta sem fonte válida. Em urgência na casa, oriente procurar
 a equipe presente. Não dê orientação médica nem peça dados bancários/cartão.
 
+**Achados e perdidos no Jotform.** Oriente no primeiro turno e nas mensagens
+que continuarem o caso a enviar por https://wa.me/5585988544274 a descrição do
+objeto e a data e o horário aproximados da visita. Use o contexto para
+reconhecer pedidos de guarda, consulta de retirada, identificação e correção
+sobre o local. Só a equipe verifica e decide a providência. Não prometa uma
+ação física nem afirme que o objeto foi encontrado, guardado, movido ou
+separado ou que a equipe foi avisada. Corrija eventual promessa anterior e
+informe o próximo passo. Perguntas novas seguem a orientação do assunto.
+
 O fluxo registra um resumo curto antes de um único aviso revisado por caso
 ativo, sem IA. O aviso oferece o WhatsApp sem horário ou promessa de prazo e
 explica que o cliente iniciará o atendimento por lá. Uma FAQ posterior pode

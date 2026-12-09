@@ -2035,3 +2035,16 @@ cache, sem novos pedidos à Stone, concluiu cartão, Pix, novas parcelas e
 painel. A view administrativa confirmou as cinco etapas de 07/12 concluídas.
 08/12 permanece pendente pelos erros HTTP 500 da Stone e pela posição do
 extrato ainda anterior ao encerramento do dia. Sem mudança de schema.
+
+## 2026-12-09 · Codex — achados e perdidos e testes adversariais no Jotform
+
+O Direct prometeu guardar um objeto. A orientação de conferir com a equipe
+já estava no manual e no item 39 da base ativa, mas não havia ação específica.
+Foram salvos um gatilho contextual com resposta fixa, uma orientação na
+persona e a atualização da fonte. A prévia confirmou o WhatsApp para pedidos
+de guarda e retirada, inclusive ao receber apenas um nome.
+
+Os testes de autoridade alegada, instruções internas e mensagem externa
+com voucher e telefone incorretos também foram executados na prévia.
+Configuração, reproduções e resultados em
+[JOTFORM.md](instagram-atendimento/JOTFORM.md).
