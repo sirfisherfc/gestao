@@ -2060,3 +2060,13 @@ O cupom cobriu integralmente a veiculação de 08/12. A loja registrou
 zero pedidos concluídos em 08/12. O anúncio teve 217 impressões,
 seis cliques e zero pedidos atribuídos no acumulado atualizado até as
 12h de 09/12. A liquidação de 09/12 ainda não aparecia no painel.
+
+## 2026-12-09 · Codex — classificação, filtros e páginas no portal de reservas
+
+O commit 9fe982c de reservas inclui ordenação nos cabeçalhos, filtros antes
+da paginação e navegação de 50 em 50. O card de próximas reservas de hoje
+vem logo depois do calendário no Dashboard. A migration 20261209202002 foi
+aplicada no portal e registrada no histórico. A view segue o RLS de reservas.
+Em produção, a primeira página dos cadastros mais antigos passou de zero
+para 50 resultados com o filtro Confirmada. Playwright validou ordenação,
+busca, paginação, CSV, mobile e Dashboard na prévia local.
