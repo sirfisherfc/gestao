@@ -1,5 +1,35 @@
 # Correções dos alertas do Cloudflare
 
+## Incidente no site público em 10/12/2026
+
+O certificado da origem do GitHub Pages para `sirfisher.com.br` e
+`www.sirfisher.com.br` venceu às 14h50min22s em Fortaleza. As quatro origens
+IPv4 devolveram erro de certificado vencido. O GitHub informou `bad_authz`,
+e o Cloudflare devolveu 526 em requisições que chegaram à origem.
+
+A regra de configuração `Incidente TLS GitHub Pages 2026-12-10 - site publico`
+aplica `Full` a `www.sirfisher.com.br` e ao caminho de desafio ACME no
+domínio sem `www`. A zona continua em `Full (strict)`. O HTTPS público
+continua validado no Cloudflare. Durante a
+contingência, o trecho entre a borda e a origem aceita o certificado vencido.
+Após a regra, 26 consultas ao site, painel e portal de reservas retornaram
+200, incluindo página inicial, cardápio e URLs sem cache. A origem e o fluxo
+de publicação do site continuaram no GitHub Pages. A regra de redirecionamento
+canônico preserva o encaminhamento para todos os caminhos públicos e deixa
+`/.well-known/acme-challenge/` chegar à origem que responde pelo desafio.
+
+O GitHub recusou a atualização de Pages pela conta disponível, que tem
+acesso de escrita ao repositório. A reemissão exige a conta administradora.
+Depois da reemissão, confira SAN, validade e cadeia nos quatro IPv4 e teste
+as URLs públicas após desativar a regra temporária. O certificado da origem
+de reservas também reportava `bad_authz` e vencia em 10/12 às 23h14min49s em
+Fortaleza. O certificado do painel vencia em 14/12 às 19h12min48s.
+
+Foi publicada uma prévia de contingência do commit `832884e` em Cloudflare
+Pages, na branch `contingencia-tls` do projeto `sirfisher-site`. Foram
+conferidos o conteúdo de oito URLs e o cabeçalho `noindex` da prévia. O
+domínio público manteve o fluxo de publicação pelo GitHub Pages.
+
 Estado atualizado em 03/11/2026, no horário de Fortaleza, após autorização
 do proprietário para corrigir os itens necessários. A primeira leitura
 retornou 21 ocorrências em dez classes: 17 Moderate e quatro Low.

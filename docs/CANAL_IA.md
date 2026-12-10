@@ -2129,3 +2129,12 @@ consulta de 10/12. O recorte mantém 198 produtos, 174 preços, 114 vínculos
 de combinação e as configurações associadas à operação da loja. As chaves,
 as quantidades mínimas dos grupos e a ausência de outra unidade foram
 conferidas. O arquivo de entrega foi substituído no mesmo local.
+
+## 2026-12-10 · Codex — recuperação do site público após erro 526
+
+Origem do GitHub Pages com certificado vencido e estado `bad_authz`. Site
+recuperado com uma regra TLS temporária no Cloudflare, restrita ao `www` e
+ao desafio ACME no domínio raiz. A exceção de ACME foi registrada no script
+do redirecionamento. As 26 consultas públicas passaram, assim como os 27
+testes Cloudflare. O procedimento e a prévia de contingência constam em
+[`CLOUDFLARE_SEGURANCA.md`](CLOUDFLARE_SEGURANCA.md).

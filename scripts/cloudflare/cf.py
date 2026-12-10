@@ -81,7 +81,8 @@ REGRA_CACHE = {
 }
 REGRA_REDIRECIONAMENTO = {
     "description": "Site: sirfisher.com.br -> www.sirfisher.com.br na borda",
-    "expression": f'(http.host eq "{ZONA}")',
+    "expression": (f'(http.host eq "{ZONA}"'
+                   ' and not starts_with(http.request.uri.path, "/.well-known/acme-challenge/"))'),
     "action": "redirect",
     "action_parameters": {"from_value": {
         "status_code": 301, "preserve_query_string": True,
