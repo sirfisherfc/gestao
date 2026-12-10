@@ -1,6 +1,39 @@
 # Correções dos alertas do Cloudflare
 
-## Incidente no site público em 10/12/2026
+## Publicação do site institucional no Cloudflare Pages
+
+Desde 10/12/2026, `www.sirfisher.com.br` é um domínio ativo do projeto
+`sirfisher-site` e aponta para `sirfisher-site.pages.dev` em um CNAME com
+proxy. O site público é servido diretamente pelo Pages com HTTPS gerenciado
+pelo Cloudflare. A zona usa `Full (strict)`. A rota do Worker de transição e
+a exceção de rota ACME foram retiradas. A regra TLS temporária do incidente
+foi desativada. O domínio personalizado foi retirado do GitHub Pages e a
+publicação antiga do repositório `site` foi desativada.
+
+O projeto `sirfisher-site` recebe a `main` de `sirfisherfc/site` pelo workflow
+**Publicar site**. A publicação automática valida cardápio, assets, CSP e FAQ.
+O script `tools/deploy/preparar.py` copia os arquivos públicos rastreados pelo
+Git para um diretório vazio. O pacote mantém as páginas, os assets, o sitemap,
+o robots.txt, a chave pública do IndexNow e a página 404. O endereço técnico
+`sirfisher-site.pages.dev` e as prévias usam `X-Robots-Tag: noindex`.
+
+A integração usa o secret `CLOUDFLARE_PAGES_API_TOKEN` e a variável
+`CLOUDFLARE_ACCOUNT_ID` no repositório do site. O token de conta tem permissão
+**Pages Write**. A publicação confere o cardápio servido antes de executar o
+IndexNow para URLs do sitemap afetadas. Para restaurar conteúdo, use **Roll back
+to this deployment** em uma publicação anterior do projeto no Cloudflare Pages
+e confira o domínio público. Um push posterior à `main` publica a revisão atual.
+
+O domínio `sirfisher.com.br` faz o redirecionamento 301 para `www` no
+Cloudflare, preservando caminho e parâmetros. Seu DNS contém um A com proxy
+para `192.0.2.1`, endereço reservado indicado pelo Cloudflare para domínio
+usado exclusivamente em redirecionamentos.
+
+[Publicação pelo GitHub Actions](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) ·
+[Reversão de publicação no Pages](https://developers.cloudflare.com/pages/configuration/rollbacks/) ·
+[DNS para domínio de redirecionamento](https://developers.cloudflare.com/fundamentals/manage-domains/redirect-domain/)
+
+## Histórico do incidente no site público em 10/12/2026
 
 O certificado da origem do GitHub Pages para `sirfisher.com.br` e
 `www.sirfisher.com.br` venceu às 14h50min22s em Fortaleza. As quatro origens
@@ -33,12 +66,12 @@ quando responder com certificado válido. O DNS e a publicação pelo GitHub
 Pages foram preservados.
 
 A cópia é a branch `contingencia-tls` do projeto `sirfisher-site`, publicação
-`d84c4da9`, do commit `d494ca0` com uma página 404. A prévia tem `noindex`,+removido pelo Worker somente ao servir o endereço público. Foram verificados
+`d84c4da9`, do commit `d494ca0` com uma página 404. O Worker removia o
+`noindex` da prévia ao servir o endereço público. Foram verificados
 o redirecionamento da raiz, início, cardápio, inglês, localização, robots,
 sitemap, JavaScript, `security.txt`, 404, painel e reservas. A rota isolada de
-teste foi retirada. Após reemissão, confira SAN, validade e cadeia nos
-quatro IPv4, habilite `Enforce HTTPS` no Pages e retire a configuração
-temporária do Cloudflare quando as verificações públicas passarem.
+teste foi retirada. A migração para a publicação descrita acima encerrou a
+dependência do certificado do GitHub Pages para o site público.
 
 O certificado da origem de reservas também reportava `bad_authz` e vencia
 em 10/12 às 23h14min49s em Fortaleza. O certificado do painel vencia em

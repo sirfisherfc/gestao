@@ -18,7 +18,7 @@ Comandos:
                    reservas, sem mexer em DNS nem nas regras do site
   purgar           esvazia o cache da borda (raramente necessario: os assets
                    levam ?v=<hash> e o HTML expira em 10 min)
-  desfazer-proxy   volta www e o dominio sem www para "somente DNS" (rollback)
+  desfazer-proxy   desliga o proxy de uma origem legada que aceite acesso direto
   robots           desliga o robots.txt gerenciado do Cloudflare; quem publica
                    o robots.txt (com os mesmos rastreadores bloqueados)
                    e o site. --religar devolve o bloco do Cloudflare (rollback)
@@ -57,7 +57,7 @@ UM_ANO = 31536000
 # Ordem segura: configuracoes e regras antes do proxy, para o primeiro acesso
 # pela borda ja sair com o cache e o redirecionamento certos.
 CONFIGURACOES = {
-    "ssl": "strict",             # Exige certificado valido na origem; GitHub Pages conferido em 03/11/2026
+    "ssl": "strict",             # Exige certificado valido nas origens que usam proxy
     "min_tls_version": "1.2",     # TLS 1.0/1.1 recusados na borda desde 02/11/2026
     "always_use_https": "on",
     "rocket_loader": "off",      # reescreveria os scripts da pagina
@@ -81,8 +81,7 @@ REGRA_CACHE = {
 }
 REGRA_REDIRECIONAMENTO = {
     "description": "Site: sirfisher.com.br -> www.sirfisher.com.br na borda",
-    "expression": (f'(http.host eq "{ZONA}"'
-                   ' and not starts_with(http.request.uri.path, "/.well-known/acme-challenge/"))'),
+    "expression": f'(http.host eq "{ZONA}")',
     "action": "redirect",
     "action_parameters": {"from_value": {
         "status_code": 301, "preserve_query_string": True,
@@ -297,7 +296,11 @@ def cmd_purgar(args):
 
 def cmd_desfazer_proxy(args):
     zid = zona_id()
-    for r in registros_do_site(zid):
+    registros = registros_do_site(zid)
+    if any(r["content"].rstrip(".").endswith(".pages.dev") or r["content"] == "192.0.2.1"
+           for r in registros):
+        sys.exit("O site no Cloudflare Pages e o redirecionamento sem origem usam o proxy da zona.")
+    for r in registros:
         print(f"  {r['type']} {r['name']}: proxied {r.get('proxied')} -> False")
         if args.aplicar:
             conferir("somente DNS", api("PATCH", f"/zones/{zid}/dns_records/{r['id']}", {"proxied": False}))

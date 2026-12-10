@@ -2147,3 +2147,12 @@ servido pela origem. As páginas voltaram a exigir TLS estrito. O Worker
 serve a cópia HTTPS verificada quando o GitHub falha no TLS e volta à origem
 assim que ela responde com certificado válido. Página inicial, cardápio,
 versão inglesa, assets, 404, painel e reservas passaram em produção.
+
+## 2026-12-10 · Codex — site institucional migrado para Cloudflare Pages
+
+O `www.sirfisher.com.br` foi vinculado ao projeto `sirfisher-site` do
+Cloudflare Pages, com HTTPS gerenciado e TLS estrito. O domínio raiz
+redireciona para `www`. O Worker de transição e a exceção TLS do incidente
+saíram da rota pública. O repositório `site` publica a `main` pelo workflow
+**Publicar site**. A execução automática e as rotas públicas passaram.
+O GitHub Pages foi desativado apenas no repositório `site`.

@@ -4,6 +4,7 @@ import contextlib
 import importlib.util
 import io
 from pathlib import Path
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 import urllib.error
@@ -18,6 +19,16 @@ OK = {"success": True}
 
 
 class RulePreservationTest(unittest.TestCase):
+    def test_dns_only_would_disable_the_pages_site_or_the_apex_redirect(self):
+        for destination in ("sirfisher-site.pages.dev", "192.0.2.1"):
+            with self.subTest(destination=destination), \
+                 patch.object(cf, "zona_id", return_value="zone"), \
+                 patch.object(cf, "registros_do_site", return_value=[{"content": destination}]), \
+                 patch.object(cf, "api") as api:
+                with self.assertRaises(SystemExit):
+                    cf.cmd_desfazer_proxy(SimpleNamespace(aplicar=True))
+                api.assert_not_called()
+
     def test_existing_rule_is_patched_without_replacing_other_rules(self):
         current = {"success": True, "result": {"id": "set", "rules": [
             {"id": "apex", "description": RULE["description"]},

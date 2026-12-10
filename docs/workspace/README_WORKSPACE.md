@@ -6,12 +6,15 @@ seu proprio historico, remoto e deploy.
 
 | Projeto | Pasta local | Repositorio oficial | Branch principal | Finalidade |
 | --- | --- | --- | --- | --- |
-| Site institucional | `site/` | `sirfisherfc/site` | `main` | Site publico em `sirfisher.com.br` |
+| Site institucional | `site/` | `sirfisherfc/site` | `main` | Site publico em `sirfisher.com.br`, publicado no Cloudflare Pages |
 | Reservas | `reservas/` | `sirfisherfc/reservas` | `main` | Portal em `reservas.sirfisher.com.br` |
 | Gestao financeira | `gestao/` | `sirfisherfc/gestao` | `main` | Painel em `admin.sirfisher.com.br` |
 
 ## Organizacao local
 
+- `site/.github/workflows/publicar.yml`: publica a `main` do site no projeto
+  `sirfisher-site` do Cloudflare Pages. O roteiro de operacao esta em
+  `gestao/docs/CLOUDFLARE_SEGURANCA.md`.
 - `site/_materiais/`: fotos-fonte, diagnosticos e briefs locais do site. Sao
   ignorados pelo Git; os derivados publicados vivem no proprio site.
 - `site/tools/analytics/`: scripts de Analytics, Google Business Profile e
