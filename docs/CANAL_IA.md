@@ -2121,3 +2121,11 @@ registros anteriores da equipe aparece em aba histórica. Os vínculos de
 produto por loja da Imprensa, os subníveis de terminais e os demais itens
 sem cobertura estão indicados na planilha. Artefato e dados permanecem
 fora do Git. Consulta sem gravações no Teknisa, sem migration e sem deploy.
+
+## 2026-12-10 · Codex — recorte da exportação para a Praia
+
+O Excel privado foi refeito com os cadastros ativos vinculados à Praia na
+consulta de 10/12. O recorte mantém 198 produtos, 174 preços, 114 vínculos
+de combinação e as configurações associadas à operação da loja. As chaves,
+as quantidades mínimas dos grupos e a ausência de outra unidade foram
+conferidas. O arquivo de entrega foi substituído no mesmo local.
