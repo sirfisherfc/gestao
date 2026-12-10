@@ -2138,3 +2138,12 @@ ao desafio ACME no domínio raiz. A exceção de ACME foi registrada no script
 do redirecionamento. As 26 consultas públicas passaram, assim como os 27
 testes Cloudflare. O procedimento e a prévia de contingência constam em
 [`CLOUDFLARE_SEGURANCA.md`](CLOUDFLARE_SEGURANCA.md).
+
+## 2026-12-10 · Codex — site com TLS estrito e contingência automática
+
+O Pages recebeu novamente `www.sirfisher.com.br` pela sessão administradora
+e concluiu a publicação no commit `d494ca0`. O certificado antigo ainda era
+servido pela origem. As páginas voltaram a exigir TLS estrito. O Worker
+serve a cópia HTTPS verificada quando o GitHub falha no TLS e volta à origem
+assim que ela responde com certificado válido. Página inicial, cardápio,
+versão inglesa, assets, 404, painel e reservas passaram em produção.
