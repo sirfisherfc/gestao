@@ -2106,3 +2106,18 @@ As duas respostas têm o mesmo destaque. O campo opcional envia a
 observação para o histórico de status. A migration 20261209205500 foi
 aplicada no portal e preserva a assinatura anterior do RPC. Os testes
 conferiram salvamento e exibição do histórico, permissões e baixa duplicada.
+
+## 2026-12-10 · Codex — exportação para migração do Teknisa
+
+Exportação privada de leitura do Odhen Retail, com 50 abas no Excel e
+conferência integral das células gravadas. Foram exportados 207 produtos,
+202 preços, 402 linhas da grade fiscal por unidade e 120 vínculos de
+combinação, além de parâmetros operacionais, configurações de caixa,
+impressão, operadores, grupos, perfis e permissões. As abas de referência
+documentam fontes, chaves, cobertura e dados históricos.
+
+A grade atual de operadores cobre a organização selecionável. Parte dos
+registros anteriores da equipe aparece em aba histórica. Os vínculos de
+produto por loja da Imprensa, os subníveis de terminais e os demais itens
+sem cobertura estão indicados na planilha. Artefato e dados permanecem
+fora do Git. Consulta sem gravações no Teknisa, sem migration e sem deploy.
