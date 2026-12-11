@@ -2300,3 +2300,10 @@ Os oito molhos da tabela 001 da Praia de 10/12 foram cadastrados em
 Você escolhe no rascunho de Molho Extra, com revisão alimentar pendente.
 Preços, pesos, alérgenos declarados, estoque e demais itens publicados
 foram conferidos na validação transacional.
+
+## 2026-12-11 · Codex — Cópia de e-mails comuns da Hostinger
+
+O webmail tem uma regra ativa de cópia das novas mensagens comuns para o
+destino solicitado. A regra preserva os originais e complementa o filtro
+de relatórios DMARC. A configuração salva foi conferida no webmail.
+Detalhes operacionais em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
