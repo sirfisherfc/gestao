@@ -2316,3 +2316,11 @@ taças, balde e gelo ficam por conta do cliente para essas bebidas. A ficha
 no QR explica as duas regras em português e inglês. A unidade de cobrança
 ainda precisa de confirmação e ficou fora do texto público. A migration
 20261211141604 atualiza a Rolha; o restante da publicação foi preservado.
+
+## 2026-12-11 · Codex — Horário regular no Business Hub
+
+Os sete intervalos do Sir Fisher foram cadastrados com autorização do
+proprietário. A ficha salva mostra 9h às 22h15 de domingo a quinta e 9h às
+23h às sextas e aos sábados, no fuso Fortaleza. Os dados foram conferidos
+em uma nova abertura da ficha. Os detalhes estão no registro local
+`tmp/PROJETO_CHATGPT_OPERACAO.md`.
