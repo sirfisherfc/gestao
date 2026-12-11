@@ -2266,3 +2266,13 @@ e variantes do site coincidem. Spaten 600 e Original 600 aparecem por
 R$ 19,39 no Excel e R$ 19,40 no site. O caixa inclui maracujá no Suco
 Copo e oferece macaxeira como adicional de sanduíche a R$ 9,90.
 Nenhuma alteração no caixa, nos dados de estoque ou nos preços públicos.
+
+## 2026-12-11 · Codex — Cardápio em inglês no HTML do site
+
+O commit `ebd16af` do site publica `/en/menu/` com o catálogo em inglês
+gerado do mesmo snapshot e dicionário da versão interativa. O gerador usa
+Python e Node.js. Os testes conferiram os 80 itens e 10 seções sem
+JavaScript, detalhes, busca, estoque simulado e atribuição da reserva.
+A entrega foi conferida no domínio oficial e o workflow de publicação
+concluiu no segundo processamento. A operação de Business Hub segue
+registrada em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
