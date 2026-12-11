@@ -2232,3 +2232,12 @@ muda. O navegador testou preenchimento, edição em celular, reabertura e
 remoção com dados simulados. A leitura pública confirmou que não há
 publicação ativa no banco e o site segue com o catálogo estático.
 Nenhuma lista de sabores foi alterada nem houve migration.
+
+## 2026-12-11 · Codex — Nome Sir Fisher no site institucional
+
+A revisão `8bd5f4f` de `sirfisherfc/site` foi publicada com autorização do
+proprietário. A home em português e inglês, a página Sobre e o `llms.txt`
+usam Sir Fisher como nome da casa. As quatro URLs responderam HTTP 200 com
+o conteúdo do commit. Os testes e a publicação pelo Cloudflare passaram.
+O registro da operação e das etapas de Business Hub está em
+`tmp/PROJETO_CHATGPT_OPERACAO.md`.
