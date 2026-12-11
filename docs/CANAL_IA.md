@@ -2185,3 +2185,18 @@ cardápio e de eventos retornaram HTTP 200. O portal de reservas retornou HTTP
 origem vencido em 10/12 e estado `bad_authz`. As quatro origens IPv4 do Pages
 falharam na verificação do certificado para o domínio de reservas. Recuperar
 o acesso público é pré-requisito para divulgar o portal pelo agente.
+
+## 2026-12-11 · Codex — auditoria de aquisição e recuperação de reservas
+
+A auditoria de GEO, Business Hub, Ads, presença local e conversão consultou as
+fontes autorizadas de leitura. O diagnóstico e o plano comercial detalhado estão
+no arquivo local `tmp/PROJETO_CHATGPT_SIR_FISHER_2026-12-11.md`, excluído do Git.
+A ficha no Business Hub e o agente dependem da verificação no painel com login.
+As propostas de anúncios aguardam aprovação própria após validar a medição.
+
+Com autorização do proprietário, o portal de reservas foi vinculado ao projeto
+`sirfisher-reservas` no Cloudflare Pages, com proxy e TLS estrito. A validação
+de prévia e domínio oficial conferiu páginas, assets, preservação de parâmetros
+e exclusão de arquivos internos. A publicação e a reversão estão em
+`reservas/docs/cloudflare-pages.md`. O site institucional já estava no Pages,
+e o painel financeiro respondeu 200 na conferência.
