@@ -2,6 +2,13 @@
 
 Atualizado em 13/11/2026. Este documento registra o estado real do cardápio em `https://www.sirfisher.com.br/cardapio/` e substitui o handoff anterior que tratava dados não confirmados como definitivamente validados.
 
+## Integração de 11/12/2026
+
+O proprietário definiu o cardápio então publicado como referência inicial.
+O painel recebeu essa versão. O site e o QR passaram a consultar a publicação
+ativa. As decisões de outubro e novembro abaixo permanecem como histórico.
+Para operar o fluxo atual, consulte [Cardápio](CARDAPIO.md).
+
 ## Parecer jurídico de 12/11/2026
 
 **Decisão posterior em 13/11/2026:** o proprietário pediu retirar o ícone de

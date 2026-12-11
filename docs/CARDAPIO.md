@@ -1,16 +1,14 @@
 # Cardápio — arquitetura, manutenção e migração
 
-Atualizado em 25/10/2026. A fonte editorial usada no site é o catálogo interno
-versionado. O pipeline atual está em
-[HANDOFF_CARDAPIO.md](HANDOFF_CARDAPIO.md), com as decisões mais recentes do
-proprietário e as pendências de preços, porções e alérgenos.
+Atualizado em 11/12/2026. O painel é a fonte editorial do cardápio online.
+O site e o QR leem a versão ativa da publicação do painel. Os arquivos do
+site guardam uma cópia para a primeira pintura e para falhas de conexão.
+O histórico de decisões está em [HANDOFF_CARDAPIO.md](HANDOFF_CARDAPIO.md).
 
 ```text
-scripts/cardapio/catalogo_inicial.py
-  → scripts/cardapio/catalogo_inicial.json
-  → scripts/cardapio/exportar_snapshot.py
-  → site/cardapio/dados/cardapio.json
-  → bloco CARDAPIO-DADOS em site/cardapio/index.html
+Painel → rascunho → Publicar → versão ativa no Supabase → site e QR
+                                   ↓
+                        exportação da cópia de contingência
 ```
 
 O cardápio próprio substituiu o Hubt. O cliente pode abri-lo pela home e pelas
@@ -18,18 +16,13 @@ páginas comerciais, em português e inglês. O QR das mesas continua levando à
 home com origem `qr_code`; o cliente toca em “Cardápio”. O QR novo da entrada
 leva ao cardápio com a campanha externa `cardapio_entrada`.
 
-O painel mantém tabelas de rascunho e publicação no Supabase. O JavaScript do
-site pode conferir a view de publicação ativa `cardapio_publico`, depois de
-renderizar a cópia embutida. A disponibilidade de cada item vem de
-`cardapio_esgotados`, inclusive quando o site usa a cópia estática. Essa
-capacidade não torna o rascunho fonte do
-site. Nas revisões de 22 e 23/10, o rascunho foi realinhado ao catálogo sem
-publicar uma nova versão pelo painel. Não trocar a fonte editorial ou exportar
-`--do-banco` como rotina de produção sem reconciliar uma publicação ativa
-com as decisões do catálogo versionado.
+O site aplica a versão ativa de `cardapio_publico` assim que a recebe.
+A disponibilidade de cada item vem de `cardapio_esgotados`, inclusive
+quando o site usa a cópia estática. Na primeira importação, a migration
+`20261211134153_cardapio_base_publicada_do_site.sql` usou exatamente os 80
+itens que já estavam no ar. As alterações de sabores do Suco Copo e a ficha
+com foto enviada do Sir Fisher Fish & Chips ficaram em rascunho.
 
-As seções abaixo descrevem o contrato do painel e os cuidados de manutenção.
-A migração planejada em setembro foi superada pelo pipeline acima.
 As divergências das fontes históricas estão em
 [CARDAPIO_CONFERENCIA.md](CARDAPIO_CONFERENCIA.md).
 
@@ -41,8 +34,8 @@ As divergências das fontes históricas estão em
 
 `cardapio_produto` guarda o que a operação edita no painel. O contrato de
 leitura pública do banco usa `cardapio_publicacao`: uma fotografia do catálogo
-criada ao apertar *Publicar*, com uma linha por versão. O site usa a cópia
-embutida e só pode consultar essa publicação por `cardapio_publico`.
+criada ao apertar *Publicar*, com uma linha por versão. O site consulta
+a versão ativa por `cardapio_publico` e mantém a cópia embutida como reserva.
 
 Isso resolve três coisas de uma vez: meia edição não vaza para a mesa;
 publicação que falha não derruba o que está no ar; e dá para voltar atrás.
@@ -192,9 +185,10 @@ set role anon;  update public.cardapio_produto set preco_centavos = 1;
 | Item novo | Editar/criar em rascunho → **Publicar** | Sim. |
 | Errou e quer voltar | **Versões publicadas** → Restaurar | A restauração já publica. |
 
-As operações acima alteram o banco. Para atualizar a cópia estática usada no
-site, seguir o pipeline do início deste documento e o handoff; o botão do
-painel, isoladamente, não atualiza os arquivos publicados no GitHub Pages.
+O botão **Publicar** atualiza a versão que o site e o QR consultam. O selo
+**Alterações em rascunho** identifica fichas que o cliente já pode ver em uma
+versão anterior. A cópia de contingência dos arquivos do site segue o
+procedimento abaixo.
 
 A tela mostra qual versão do banco está ativa, quantos produtos foram
 alterados desde a publicação e quantos têm campo a conferir. Antes de publicar,
@@ -212,22 +206,21 @@ intacta. Catálogo vazio também é recusado.
 
 ## 5. Publicação usada no site
 
-Depois de uma alteração confirmada no catálogo:
+Edite no painel e clique em **Publicar** depois da revisão alimentar exigida.
+Confira o site em português e inglês. A versão publicada chega a quem abre
+o cardápio e pode ser oferecida a quem volta para uma aba antiga. Textos
+alterados sem tradução atualizada aparecem em português no menu em inglês.
 
-1. Rodar `catalogo_inicial.py` e `exportar_snapshot.py` pelo fluxo de arquivo.
-2. Conferir os 78 produtos e a ausência de campos internos nos derivados.
-3. Executar as verificações do cardápio, revisar a interface e publicar o site.
-4. Conferir os arquivos públicos e, pela decisão de 22/10/2026, simular e
-   publicar o FoodMenus com `scripts/gbp/gbp.py cardapio` e `--publicar`.
+Para renovar a cópia de contingência e o HTML pré-renderizado do próximo
+deploy, rode `scripts/cardapio/exportar_snapshot.py --do-banco`. Em seguida,
+rode `site/tools/cardapio/prerenderizar.py` e as verificações de assets e
+CSP do site. Essa cópia vem da mesma publicação ativa. Se a leitura falhar
+no navegador, ela aparece com um aviso para conferir com a equipe.
 
-Para realinhar o rascunho no banco, usar uma migration nova gerada por
-`gerar_migration.py --realinhar`, conforme o handoff, preservando fotos enviadas
-pelo painel e itens arquivados. Isso não publica o rascunho no site.
-
-O site renderiza primeiro o catálogo embutido. A leitura opcional de uma
-publicação ativa mais recente no banco pode oferecer um aviso de atualização;
-sem ela, o cliente continua com a cópia estática. Uma troca de fonte exige
-verificar versão, conteúdo e regras editoriais nas duas bases.
+Pela decisão de 22/10/2026, alterações editoriais também seguem para o Google
+pela rotina existente de prévia e publicação de FoodMenus. Use como
+`--origem` a exportação da publicação ativa. A importação inicial de 11/12
+preservou o catálogo público, sem alteração no Google.
 
 ## 6. Percurso do QR e atribuição
 
@@ -264,13 +257,11 @@ Em `scripts/cardapio/`:
 |---|---|
 | `catalogo_inicial.py` | A reconciliação das três fontes, com proveniência e estado de revisão por campo. Gera `catalogo_inicial.json`. Valida: 78 publicáveis (81 até 22/10/2026), nenhum adicional mais caro que o produto, porção divergente sem texto, declaração alimentar sem fonte. |
 | `gerar_migration.py` | `catalogo_inicial.json` → migration de carga. Com `--realinhar ARQUIVO`, gera uma migration nova que realinha o rascunho do banco, preserva foto enviada pelo painel e arquiva os produtos de `RETIRADOS`, sem mexer no estado nem publicar. |
-| `exportar_snapshot.py` | Catálogo de arquivo → cópia pública no pipeline atual. `--do-banco` é uma opção para uma publicação ativa reconciliada; não é a rotina adotada nesta revisão. Recusa campos internos no resultado. |
+| `exportar_snapshot.py` | `--do-banco` lê a publicação ativa e regenera a cópia de contingência. O modo de arquivo atende às fontes históricas. Recusa campos internos no resultado. |
 | `gerar_conferencia.py` | Gera `docs/CARDAPIO_CONFERENCIA.md`. |
 
-A montagem do SQL define o conteúdo da publicação do banco. O `montar()`
-Python define os derivados da fonte versionada usada no site. Antes de mudar
-para uma publicação do banco, comparar os resultados e resolver divergências
-conforme as decisões registradas no handoff.
+A montagem do SQL define o conteúdo público. A cópia de contingência
+acompanha a publicação ativa.
 
 ---
 

@@ -2251,3 +2251,18 @@ prazo e Voltou a ter funcionam em qualquer item esgotado. A migration
 na leitura e expõe apenas IDs dos itens publicáveis esgotados. O site
 oculta os itens na lista, busca e detalhe nos dois idiomas. Testes em
 Postgres, validação transacional no portal e teste em navegador passaram.
+
+## 2026-12-11 · Codex — Fonte comum para o painel e o cardápio online
+
+O proprietário definiu o site como referência inicial. A migration
+20261211134153 registra os mesmos 80 itens como versão ativa do painel.
+O site e o QR carregam a publicação ativa, com cópia de contingência.
+Dois rascunhos foram preservados: sabores do Suco Copo e ficha do Sir
+Fisher Fish & Chips com foto do painel. A revisão alimentar continua
+exigida; 46 itens seguem pendentes para uma publicação integral.
+
+Conferência do Excel Teknisa Praia de 10/12, tabela 001: 84 dos 86 preços
+e variantes do site coincidem. Spaten 600 e Original 600 aparecem por
+R$ 19,39 no Excel e R$ 19,40 no site. O caixa inclui maracujá no Suco
+Copo e oferece macaxeira como adicional de sanduíche a R$ 9,90.
+Nenhuma alteração no caixa, nos dados de estoque ou nos preços públicos.

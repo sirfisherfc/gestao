@@ -188,7 +188,10 @@ function resumo() {
 
 function selosProduto(p) {
   const selos = [];
-  if (!p.publicar) selos.push('<span class="status neutral">rascunho, fora do portal</span>');
+  if (!p.publicar) {
+    selos.push('<span class="status neutral">' +
+      (p.publicado ? 'retirada em rascunho' : 'rascunho, fora do portal') + '</span>');
+  }
   if (!p.disponivel) {
     const retorno = p.indisponivel_ate
       ? 'volta em ' + new Date(p.indisponivel_ate).toLocaleDateString('pt-BR', {timeZone: 'America/Fortaleza'})
@@ -196,7 +199,8 @@ function selosProduto(p) {
     selos.push('<span class="status bad">Esgotado · ' + esc(retorno) + '</span>');
   }
   if (p.alterado_apos_publicacao && p.publicar) {
-    selos.push('<span class="status warn">não publicado</span>');
+    selos.push('<span class="status warn">' +
+      (p.publicado ? 'alterações em rascunho' : 'aguardando publicação') + '</span>');
   }
   (p.pendencias || []).forEach(x => {
     selos.push('<span class="status info">' + esc(ROTULOS_PENDENCIA[x] || x) + ' a conferir</span>');
