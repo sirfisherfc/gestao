@@ -2178,3 +2178,10 @@ legados com lance fixo por clique só precisam de revisão se forem reutilizados
 A OpenAI retira Max Bid e Max CPC na semana de 04/01/2027. O botão de chat no
 anúncio exige agente publicado e campanha de conversão elegível. A análise
 usou consultas de leitura ao GA4 e ao Ads Manager e documentação oficial.
+
+Na validação pública em 11/12 pela manhã, as páginas inicial, em inglês, de
+cardápio e de eventos retornaram HTTP 200. O portal de reservas retornou HTTP
+526 nas rotas em português e inglês. O GitHub Pages informou certificado da
+origem vencido em 10/12 e estado `bad_authz`. As quatro origens IPv4 do Pages
+falharam na verificação do certificado para o domínio de reservas. Recuperar
+o acesso público é pré-requisito para divulgar o portal pelo agente.
