@@ -1,0 +1,98 @@
+[
+  {
+    "item_id": "sir-fisher-fish-n-chips",
+    "title": "Sir Fisher — Fish & Chips",
+    "description": "Pescada amarela empanada no panko, servida com batatas palito. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-sir-fisher-fish-n-chips",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/prato-800.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  },
+  {
+    "item_id": "newcastle",
+    "title": "NewCastle",
+    "description": "Camarões empanados no panko, servidos com batatas fritas. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-newcastle",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/newcastle-camarao-empanado-sir-fisher-440.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  },
+  {
+    "item_id": "file-de-peixe-grelhado",
+    "title": "Filé de Peixe Grelhado",
+    "description": "Filé de pescada amarela grelhado, servido na travessa para compartilhar. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-file-de-peixe-grelhado",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/peixe-grelhado-para-dividir-sir-fisher-440.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  },
+  {
+    "item_id": "edimburger",
+    "title": "Edimburger",
+    "description": "Hambúrguer bovino de 120 g com bacon, alface, tomate, maionese especial e cheddar no pão brioche. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-edimburger",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/edimburger-sir-fisher-440.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  },
+  {
+    "item_id": "fisher-burger",
+    "title": "Fisher Burger",
+    "description": "Hambúrguer de pescada amarela empanada no pão brioche, com picles e molho especial. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-fisher-burger",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/fisher-burger-sir-fisher-440.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  },
+  {
+    "item_id": "crocante-carne-de-sol",
+    "title": "Crocante de Carne de Sol com Abóbora",
+    "description": "Bolinhos crocantes de jerimum (abóbora) recheados com carne de sol. Servido no Sir Fisher, na Beira-Mar de Fortaleza.",
+    "url": "https://www.sirfisher.com.br/cardapio/#p-crocante-carne-de-sol",
+    "brand": "Sir Fisher",
+    "seller_name": "Sir Fisher",
+    "image_url": "https://www.sirfisher.com.br/assets/img/crocante-carne-de-sol-sir-fisher-440.jpg",
+    "target_countries": [
+      "BR"
+    ],
+    "store_country": "BR",
+    "is_eligible_search": true,
+    "is_ads_eligible": false,
+    "is_eligible_checkout": false
+  }
+]
