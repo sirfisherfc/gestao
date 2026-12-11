@@ -2214,3 +2214,11 @@ O certificado de origem do painel ainda informava `bad_authz` e vencimento em
 as permissões do painel em rotas conhecidas que o Cloudflare serve sem
 `.html`. Foram conferidos a matriz de papéis e o pacote estático permitido.
 A mudança de produção depende da autorização e da validação de prévia e login.
+
+## 2026-12-11 · Codex — Campo Você escolhe no cardápio
+
+O formulário de produto preserva as opções existentes e não oferece um
+campo para editá-las. O bloco público lê as opções do produto e, para
+alterar o conteúdo da cópia estática, usa-se o catálogo versionado e o
+fluxo de publicação descrito em docs/CARDAPIO.md. Consulta de orientação,
+sem mudança nas opções ou na interface.
