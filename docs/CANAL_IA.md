@@ -2345,3 +2345,10 @@ A seção “O que pedir no Sir Fisher” foi publicada em português e inglês
 no commit `b3c4112` do site. Os seis atalhos levam aos itens do cardápio e
 os esgotados deixam de aparecer na seção quando o estoque é atualizado.
 As duas páginas foram conferidas no domínio oficial.
+
+## 2026-12-11 · Codex — Reversão das sugestões no cardápio do site
+
+O proprietário esclareceu que a inclusão dos pratos era para o Business
+Hub e autorizou remover a seção publicada. O commit `2fe7498` reverte
+apenas `b3c4112`. As duas versões do cardápio voltaram à revisão anterior,
+conferida no domínio oficial.
