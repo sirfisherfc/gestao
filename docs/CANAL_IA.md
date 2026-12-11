@@ -2276,3 +2276,11 @@ JavaScript, detalhes, busca, estoque simulado e atribuição da reserva.
 A entrega foi conferida no domínio oficial e o workflow de publicação
 concluiu no segundo processamento. A operação de Business Hub segue
 registrada em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Relatórios DMARC na Hostinger
+
+Os relatórios agregados do domínio foram separados na pasta Relatórios
+DMARC. Um filtro ativo move os próximos relatórios com o domínio e o
+identificador no assunto. A caixa de entrada e a pasta foram conferidas
+após mover 71 mensagens. Os resultados da amostra estão no registro local
+`tmp/PROJETO_CHATGPT_OPERACAO.md`.
