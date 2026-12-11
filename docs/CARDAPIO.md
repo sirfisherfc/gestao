@@ -20,7 +20,9 @@ leva ao cardápio com a campanha externa `cardapio_entrada`.
 
 O painel mantém tabelas de rascunho e publicação no Supabase. O JavaScript do
 site pode conferir a view de publicação ativa `cardapio_publico`, depois de
-renderizar a cópia embutida. Essa capacidade não torna o rascunho fonte do
+renderizar a cópia embutida. A disponibilidade de cada item vem de
+`cardapio_esgotados`, inclusive quando o site usa a cópia estática. Essa
+capacidade não torna o rascunho fonte do
 site. Nas revisões de 22 e 23/10, o rascunho foi realinhado ao catálogo sem
 publicar uma nova versão pelo painel. Não trocar a fonte editorial ou exportar
 `--do-banco` como rotina de produção sem reconciliar uma publicação ativa
@@ -50,19 +52,24 @@ publicação que falha não derruba o que está no ar; e dá para voltar atrás.
 "Acabou a picanha" precisa valer na mesa em segundos, sem publicar nada — e
 **não pode** ser desfeito por alguém restaurando uma versão editorial antiga.
 
-Por isso `disponivel` mora em `cardapio_produto` e a view pública aplica o
-valor de hoje por cima do que estava congelado na publicação:
+O painel registra `disponivel` e `indisponivel_ate` em `cardapio_produto`.
+**Por alguns dias** conta o dia da marcação como o primeiro. O item reaparece
+à meia-noite após o último dia, no horário de Fortaleza. **Indefinido** permanece
+ativo até **Voltou a ter** ou até que alguém use **Alterar prazo**. Marcações
+anteriores sem prazo continuam indefinidas.
 
-```sql
-jsonb_set(p.conteudo, '{produtos}', (
-  select jsonb_agg(jsonb_set(item, '{disponivel}', to_jsonb(d.disponivel)) ...)
-  from jsonb_array_elements(p.conteudo->'produtos') with ordinality as t(item, ord)
-  left join public.cardapio_produto d on d.id = item->>'id'
-))
-```
+A migration `20261211132413_cardapio_esgotado_com_prazo.sql` calcula o estado
+efetivo na leitura do painel, da prévia e da publicação. A nova assinatura
+de `cardapio_alterar_disponibilidade` recebe o total de dias e registra o prazo
+no histórico. A assinatura anterior continua registrando marcações
+indefinidas. A expiração ocorre pelo relógio do banco, sem tarefa agendada.
 
-Restaurar a versão 3 traz os textos da versão 3 e mantém esgotado o que está
-esgotado hoje.
+O site consulta `cardapio_esgotados`, que expõe somente `produto_id` para
+itens publicáveis e esgotados. Oculta esses itens da lista, da busca e do
+detalhe em ambos os idiomas. A consulta ocorre na abertura, ao retornar à
+aba e a cada 30 segundos enquanto ela estiver visível. Em caso de falha de
+rede, a página conserva a última leitura bem-sucedida ou usa a cópia estática.
+Restaurar uma edição do cardápio preserva o estoque vigente.
 
 ---
 
@@ -177,7 +184,8 @@ set role anon;  update public.cardapio_produto set preco_centavos = 1;
 
 | Situação | O que fazer | Precisa publicar? |
 |---|---|---|
-| Acabou um item | **Marcar esgotado** na lista | Atualiza a disponibilidade do banco; conferir uma publicação ativa e o efeito no site. |
+| Acabou um item | **Marcar esgotado** → dias ou **Indefinido** | Não. |
+| Mudou o prazo | **Alterar prazo** na linha do produto esgotado | Não. |
 | Voltou a ter | **Voltou a ter** na lista | Não. |
 | Mudou preço | Editar → Salvar rascunho → **Publicar** | Sim. |
 | Foto nova | Editar → enviar foto → **Publicar** | Sim. |

@@ -36,6 +36,10 @@
   <div class="mi-box" id="boxProduto"></div>
 </div>
 
+<div class="mi-modal" id="modalEstoque" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="tituloEstoque">
+  <div class="mi-box" id="boxEstoque"></div>
+</div>
+
 <div class="mi-modal" id="modalPublicar" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Publicar cardápio">
   <div class="mi-box" id="boxPublicar"></div>
 </div>
@@ -185,7 +189,12 @@ function resumo() {
 function selosProduto(p) {
   const selos = [];
   if (!p.publicar) selos.push('<span class="status neutral">rascunho, fora do portal</span>');
-  if (!p.disponivel) selos.push('<span class="status bad">hoje não temos</span>');
+  if (!p.disponivel) {
+    const retorno = p.indisponivel_ate
+      ? 'volta em ' + new Date(p.indisponivel_ate).toLocaleDateString('pt-BR', {timeZone: 'America/Fortaleza'})
+      : 'prazo indefinido';
+    selos.push('<span class="status bad">Esgotado · ' + esc(retorno) + '</span>');
+  }
   if (p.alterado_apos_publicacao && p.publicar) {
     selos.push('<span class="status warn">não publicado</span>');
   }
@@ -247,6 +256,7 @@ function htmlProduto(p) {
       ${selosProduto(p)}
     </div>
     <div class="cd-acoes">
+      ${p.disponivel ? '' : '<button class="button secondary cd-prazo" type="button">Alterar prazo</button>'}
       <button class="button secondary cd-estoque" type="button">${
         p.disponivel ? 'Marcar esgotado' : 'Voltou a ter'}</button>
       <button class="button cd-editar" type="button">Editar</button>
@@ -281,8 +291,8 @@ function desenhar() {
       <div>
         <h2>Cardápio</h2>
         <p>Catálogo único do restaurante. O que você edita aqui fica em rascunho;
-           o cliente só vê depois de <b>Publicar</b>. Marcar um item como esgotado
-           vale na hora e não precisa de publicação.</p>
+           o cliente só vê depois de <b>Publicar</b>. Itens esgotados saem do cardápio
+           do cliente até o prazo terminar ou até você clicar em <b>Voltou a ter</b>.</p>
       </div>
     </div>
 
@@ -359,7 +369,12 @@ function ligarLista() {
   document.querySelectorAll('.cd-item').forEach(el => {
     const id = el.dataset.id;
     el.querySelector('.cd-editar').addEventListener('click', () => abrirProduto(id));
-    el.querySelector('.cd-estoque').addEventListener('click', () => alternarEstoque(id));
+    el.querySelector('.cd-prazo')?.addEventListener('click', () => abrirEstoque(id));
+    el.querySelector('.cd-estoque').addEventListener('click', e => {
+      const p = PRODUTOS.find(x => x.id === id);
+      if (p.disponivel) abrirEstoque(id);
+      else salvarEstoque(p, true, null, null, e.currentTarget);
+    });
   });
 }
 
@@ -367,24 +382,93 @@ function ligarLista() {
 // Disponibilidade: ação rápida, com registro, sem publicar
 // --------------------------------------------------------------------------
 
-async function alternarEstoque(id) {
+function abrirEstoque(id) {
   const p = PRODUTOS.find(x => x.id === id);
   if (!p) return;
-  let motivo = null;
-  if (p.disponivel) {
-    motivo = prompt('Marcar “' + p.nome + '” como esgotado.\n' +
-      'Motivo (opcional, fica registrado):', '');
-    if (motivo === null) return;
-  }
-  const { error } = await sb.rpc('cardapio_alterar_disponibilidade', {
-    p_id: id, p_disponivel: !p.disponivel, p_motivo: motivo || null
+  const prazoIndefinido = !p.disponivel && !p.indisponivel_ate;
+  const dias = p.disponivel || prazoIndefinido ? 1
+    : Math.max(1, Math.ceil((Date.parse(p.indisponivel_ate) - Date.now()) / 86400000));
+  const box = document.getElementById('boxEstoque');
+  box.innerHTML = `
+    <h3 id="tituloEstoque">${p.disponivel ? 'Marcar esgotado' : 'Alterar prazo'} · ${esc(p.nome)}</h3>
+    <form id="formEstoque">
+      <label class="mi-campo"><span>Duração</span>
+        <select name="prazo">
+          <option value="dias"${prazoIndefinido ? '' : ' selected'}>Por alguns dias</option>
+          <option value="indefinido"${prazoIndefinido ? ' selected' : ''}>Indefinido</option>
+        </select>
+      </label>
+      <div id="boxDiasEstoque">
+        <label class="mi-campo"><span>Por quantos dias?</span>
+          <input type="number" name="dias" min="1" step="1" value="${dias}" aria-describedby="dicaDiasEstoque">
+        </label>
+        <p class="hint" id="dicaDiasEstoque">Hoje conta como o primeiro dia. O item volta à meia-noite após o último dia, no horário de Fortaleza.</p>
+      </div>
+      <label class="mi-campo"><span>Motivo (opcional)</span>
+        <input type="text" name="motivo" value="${esc(p.disponivel ? '' : p.indisponivel_motivo)}">
+      </label>
+      <p class="mi-erro" id="erroEstoque" role="alert"></p>
+      <div class="mi-rodape">
+        <button class="button secondary" type="button" id="cancelarEstoque">Cancelar</button>
+        <button class="button" type="submit">${p.disponivel ? 'Marcar esgotado' : 'Salvar prazo'}</button>
+      </div>
+    </form>`;
+
+  const form = box.querySelector('form');
+  const prazo = form.elements.prazo;
+  const diasCampo = form.elements.dias;
+  const atualizarPrazo = () => {
+    const temPrazo = prazo.value === 'dias';
+    box.querySelector('#boxDiasEstoque').hidden = !temPrazo;
+    diasCampo.disabled = !temPrazo;
+    diasCampo.required = temPrazo;
+  };
+  prazo.addEventListener('change', atualizarPrazo);
+  atualizarPrazo();
+  box.querySelector('#cancelarEstoque').addEventListener('click', () => fechar('modalEstoque'));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    salvarEstoque(p, false, form.elements.motivo.value.trim() || null,
+      diasCampo.disabled ? null : diasCampo.valueAsNumber, form.querySelector('[type=submit]'));
   });
-  if (error) { aviso(error.message, true); return; }
-  p.disponivel = !p.disponivel;
-  aviso(p.disponivel
-    ? '“' + p.nome + '” voltou ao cardápio. Já vale para quem está na mesa.'
-    : '“' + p.nome + '” marcado como esgotado. Já vale para quem está na mesa.');
-  desenhar();
+  abrir('modalEstoque');
+  prazo.focus();
+}
+
+async function salvarEstoque(p, disponivel, motivo, dias, botao) {
+  if (botao.disabled) return;
+  botao.disabled = true;
+  const mensagemErro = disponivel ? null : document.getElementById('erroEstoque');
+  if (mensagemErro) mensagemErro.textContent = '';
+  try {
+    const { error } = await sb.rpc('cardapio_alterar_disponibilidade', {
+      p_id: p.id, p_disponivel: disponivel, p_motivo: motivo, p_dias: dias
+    });
+    if (error) {
+      if (mensagemErro) mensagemErro.textContent = error.message;
+      else aviso(error.message, true);
+      return;
+    }
+    fechar('modalEstoque');
+    aviso(disponivel ? '“' + p.nome + '” voltou ao cardápio.'
+      : '“' + p.nome + '” está esgotado' + (dias === null ? ' por prazo indefinido.' : '.'));
+    await carregar();
+    desenhar();
+  } catch (error) {
+    aviso(error.message, true);
+  } finally {
+    botao.disabled = false;
+  }
+}
+
+async function conferirRetornos() {
+  if (document.hidden || !PRODUTOS.some(p => !p.disponivel && Date.parse(p.indisponivel_ate) <= Date.now())) return;
+  try {
+    await carregar();
+    desenhar();
+  } catch (error) {
+    aviso(error.message, true);
+  }
 }
 
 async function marcarConferido() {
@@ -873,10 +957,10 @@ async function abrirHistorico() {
 
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
-  ['modalProduto', 'modalPublicar', 'modalPrevia'].forEach(fechar);
+  ['modalProduto', 'modalEstoque', 'modalPublicar', 'modalPrevia'].forEach(fechar);
 });
 
-['modalProduto', 'modalPublicar', 'modalPrevia'].forEach(id => {
+['modalProduto', 'modalEstoque', 'modalPublicar', 'modalPrevia'].forEach(id => {
   const modal = document.getElementById(id);
   if (modal) {
     modal.addEventListener('click', e => {
@@ -891,6 +975,8 @@ document.addEventListener('keydown', e => {
   try {
     await carregar();
     desenhar();
+    setInterval(conferirRetornos, 30000);
+    document.addEventListener('visibilitychange', conferirRetornos);
   } catch (e) {
     document.getElementById('main').innerHTML =
       `<div class="erro">Não consegui carregar o cardápio: ${esc(e.message || e)}</div>`;

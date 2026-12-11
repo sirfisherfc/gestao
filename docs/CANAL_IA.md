@@ -2241,3 +2241,13 @@ usam Sir Fisher como nome da casa. As quatro URLs responderam HTTP 200 com
 o conteúdo do commit. Os testes e a publicação pelo Cloudflare passaram.
 O registro da operação e das etapas de Business Hub está em
 `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Estoque com prazo no cardápio
+
+O botão Marcar esgotado aceita dias ou Indefinido. O dia da marcação
+conta como primeiro, com retorno à meia-noite em Fortaleza. Alterar
+prazo e Voltou a ter funcionam em qualquer item esgotado. A migration
+20261211132413 preserva marcações anteriores, calcula a disponibilidade
+na leitura e expõe apenas IDs dos itens publicáveis esgotados. O site
+oculta os itens na lista, busca e detalhe nos dois idiomas. Testes em
+Postgres, validação transacional no portal e teste em navegador passaram.
