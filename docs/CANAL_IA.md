@@ -2284,3 +2284,19 @@ DMARC. Um filtro ativo move os próximos relatórios com o domínio e o
 identificador no assunto. A caixa de entrada e a pasta foram conferidas
 após mover 71 mensagens. Os resultados da amostra estão no registro local
 `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Fichas do cardápio QR sem pendências antigas
+
+O QR passou a ser o único cardápio em uso. A migration 20261211140738 retira
+referências ao impresso das notas de edição e limpa pendências de peso onde
+a medida já está informada. A quantidade de pessoas não é pendência dos
+pratos para compartilhar. As marcações alimentares são do prato completo.
+Pasteizinhos têm um recheio por porção. Os Fish & Chips seguem com 200 g
+de peixe empanado. Sumo de Limão fica em Bebidas sem álcool. A alegacão
+do papel sobre a Stella Pure Gold saiu da ficha.
+
+A Corona Zero é classificada como sem álcool no painel e na publicação.
+Os oito molhos da tabela 001 da Praia de 10/12 foram cadastrados em
+Você escolhe no rascunho de Molho Extra, com revisão alimentar pendente.
+Preços, pesos, alérgenos declarados, estoque e demais itens publicados
+foram conferidos na validação transacional.

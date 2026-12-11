@@ -12,7 +12,8 @@ Painel → rascunho → Publicar → versão ativa no Supabase → site e QR
 ```
 
 O cardápio próprio substituiu o Hubt. O cliente pode abri-lo pela home e pelas
-páginas comerciais, em português e inglês. O QR das mesas continua levando à
+páginas comerciais, em português e inglês. Desde 11/12/2026 o QR é o cardápio
+em uso. Referências ao impresso servem à consulta histórica. O QR das mesas leva à
 home com origem `qr_code`; o cliente toca em “Cardápio”. O QR novo da entrada
 leva ao cardápio com a campanha externa `cardapio_entrada`.
 
@@ -262,6 +263,10 @@ Em `scripts/cardapio/`:
 
 A montagem do SQL define o conteúdo público. A cópia de contingência
 acompanha a publicação ativa.
+
+Use as informações confirmadas pelo proprietário e registre o peso da
+porção. Os símbolos representam o prato completo. A porção de Pasteizinhos
+sai com um único recheio, escolhido pelo cliente.
 
 ---
 

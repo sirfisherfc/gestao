@@ -6,7 +6,8 @@ Atualizado em 13/11/2026. Este documento registra o estado real do cardápio em 
 
 O proprietário definiu o cardápio então publicado como referência inicial.
 O painel recebeu essa versão. O site e o QR passaram a consultar a publicação
-ativa. As decisões de outubro e novembro abaixo permanecem como histórico.
+ativa. O QR é o único cardápio em uso. As referências ao impresso e as
+decisões de outubro e novembro abaixo servem à consulta histórica.
 Para operar o fluxo atual, consulte [Cardápio](CARDAPIO.md).
 
 ## Parecer jurídico de 12/11/2026

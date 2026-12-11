@@ -563,7 +563,7 @@ function abrirProduto(id) {
         <select id="cPorcaoEstado">
           ${['declarado', 'parcial', 'divergente', 'ausente'].map(v =>
             `<option value="${v}"${(porcao.estado || 'ausente') === v ? ' selected' : ''}>${
-              { declarado: 'Confirmada — o portal mostra o número',
+            { declarado: 'Informada — o portal mostra o número',
                 parcial: 'Parcial — mostra o que há e registra o resto',
                 divergente: 'Divergente — o portal diz “em conferência”',
                 ausente: 'Sem informação — o portal não mostra porção' }[v]}</option>`).join('')}
@@ -753,7 +753,8 @@ async function salvarProduto(p) {
     termos: p.termos,
     etiquetas: p.etiquetas,
     publicar: g('cPublicar').value === '1',
-    pendencias: g('cPendencias').value.split(',').map(s => s.trim()).filter(Boolean),
+    pendencias: g('cPendencias').value.split(',').map(s => s.trim()).filter(Boolean)
+      .filter(x => x !== 'porcao' || porcao.estado !== 'declarado' || !porcao.texto || porcao.divergencia),
     fontes: p.fontes,
     notas_internas: p.notas_internas
   };
