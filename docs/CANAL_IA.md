@@ -2338,3 +2338,10 @@ A campanha aprovada foi configurada no Ads Manager e seus dois anúncios
 entraram em revisão. A janela de entrega e os critérios de leitura foram
 conferidos. O estado da revisão e os resultados de entrega ficam em
 `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Sugestões no cardápio oficial
+
+A seção “O que pedir no Sir Fisher” foi publicada em português e inglês
+no commit `b3c4112` do site. Os seis atalhos levam aos itens do cardápio e
+os esgotados deixam de aparecer na seção quando o estoque é atualizado.
+As duas páginas foram conferidas no domínio oficial.
