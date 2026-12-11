@@ -2324,3 +2324,10 @@ proprietário. A ficha salva mostra 9h às 22h15 de domingo a quinta e 9h às
 23h às sextas e aos sábados, no fuso Fortaleza. Os dados foram conferidos
 em uma nova abertura da ficha. Os detalhes estão no registro local
 `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Pedido de correção do nome no Business Hub
+
+A edição do nome público da ficha reivindicada só permite maiúsculas e
+minúsculas. Com autorização do proprietário, o pedido para usar Sir
+Fisher foi enviado ao suporte da OpenAI, que confirmou encaminhamento a
+um especialista. O andamento está em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
