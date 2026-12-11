@@ -2156,3 +2156,25 @@ redireciona para `www`. O Worker de transição e a exceção TLS do incidente
 saíram da rota pública. O repositório `site` publica a `main` pelo workflow
 **Publicar site**. A execução automática e as rotas públicas passaram.
 O GitHub Pages foi desativado apenas no repositório `site`.
+
+## 2026-12-11 · Codex — Business Hub e lances do ChatGPT Ads
+
+O encaixe recomendado para o Sir Fisher é reivindicar a ficha da Beira-Mar
+no [Business Hub](https://chatgpt.com/business-hub/) e, se a ficha oferecer
+Agent builder, testar o atendimento em português e inglês com as páginas
+públicas de cardápio, reservas e eventos. A confirmação da ficha e da
+elegibilidade depende do painel autenticado. Se o agente for liberado, revisar
+as respostas e os links antes de publicar e usar o link direto sem campanha.
+O portal atende até 10 pessoas, o WhatsApp atende grupos de 11 a 29 e a página
+de eventos recebe propostas para 30 a 100 convidados sentados.
+
+O GA4 de 12/11 a 09/12 registrou 148 sessões com fonte `chatgpt.com`, incluindo
+140 com meio `ai-assistant`, e três eventos `reservation_confirmed` nesse meio.
+São métricas de sessão e eventos do GA4, sem atribuição ao Business Hub.
+
+Nas duas contas acessíveis do Ads Manager, quatro campanhas tinham data de
+término no passado e não havia campanhas na segunda conta. Dois grupos
+legados com lance fixo por clique só precisam de revisão se forem reutilizados.
+A OpenAI retira Max Bid e Max CPC na semana de 04/01/2027. O botão de chat no
+anúncio exige agente publicado e campanha de conversão elegível. A análise
+usou consultas de leitura ao GA4 e ao Ads Manager e documentação oficial.
