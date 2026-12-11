@@ -2222,3 +2222,13 @@ campo para editá-las. O bloco público lê as opções do produto e, para
 alterar o conteúdo da cópia estática, usa-se o catálogo versionado e o
 fluxo de publicação descrito em docs/CARDAPIO.md. Consulta de orientação,
 sem mudança nas opções ou na interface.
+
+## 2026-12-11 · Codex — Edição de Você escolhe no painel
+
+O formulário de produto ganhou um campo antes de Variantes, com uma
+opção por linha. Salva pelo RPC existente, preserva os metadados das
+opções mantidas e segue a regra de revisão alimentar quando a composição
+muda. O navegador testou preenchimento, edição em celular, reabertura e
+remoção com dados simulados. A leitura pública confirmou que não há
+publicação ativa no banco e o site segue com o catálogo estático.
+Nenhuma lista de sabores foi alterada nem houve migration.

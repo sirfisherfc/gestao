@@ -487,6 +487,12 @@ function abrirProduto(id) {
         <input type="text" id="cInclui" value="${esc((p.inclui || []).join(' · '))}">
         <small class="muted">Separe por “ · ”. É o que vem junto sem custo.</small></label>
 
+      <label class="mi-campo larga"><span>Você escolhe</span>
+        <textarea id="cOpcoes" rows="3" aria-describedby="cOpcoesDica">${esc(
+          (p.opcoes || []).map(opcao => opcao.texto).join('\n')
+        )}</textarea>
+        <small class="muted" id="cOpcoesDica">Sabores, recheios ou acompanhamentos à escolha sem mudança de preço. Cada linha vira um item na ficha do produto.</small></label>
+
       ${linhasPreco('Variantes', 'cVariantes', p.variantes,
         'Jeitos de pedir o mesmo item, com preços próprios. Viram faixa de preço na lista.')}
       ${linhasPreco('Adicionais', 'cAdicionais', p.adicionais,
@@ -631,6 +637,16 @@ async function salvarProduto(p) {
     alimentar.revisao = { fonte, em: new Date().toISOString(), conferido: true };
   }
 
+  const campoOpcoes = g('cOpcoes');
+  let opcoes = p.opcoes || [];
+  if (campoOpcoes.value !== campoOpcoes.defaultValue) {
+    const opcoesAnteriores = [...opcoes];
+    opcoes = campoOpcoes.value.split('\n').map(linha => linha.trim()).filter(Boolean).map(texto => {
+      const indice = opcoesAnteriores.findIndex(opcao => opcao.texto === texto);
+      return indice < 0 ? { texto, estado: 'declarado' } : opcoesAnteriores.splice(indice, 1)[0];
+    });
+  }
+
   const dados = {
     categoria_id: p.categoria_id,
     subgrupo: p.subgrupo,
@@ -642,7 +658,7 @@ async function salvarProduto(p) {
     preco_centavos: preco,
     ordem: p.ordem,
     inclui: g('cInclui').value.split('·').map(s => s.trim()).filter(Boolean),
-    opcoes: p.opcoes,
+    opcoes,
     porcao: porcao,
     alimentar: alimentar,
     foto: foto,
@@ -656,7 +672,7 @@ async function salvarProduto(p) {
 
   if (!g('cRevisaoAlimentar').checked) {
     const composicao = x => [x.nome, x.descritor, x.descricao, x.detalhe,
-      x.inclui, x.opcoes, (x.alimentar || {}).declarados];
+      x.inclui, x.opcoes || [], (x.alimentar || {}).declarados];
     if (JSON.stringify(composicao(dados)) === JSON.stringify(composicao(p))) {
       dados.alimentar.revisao = (p.alimentar || {}).revisao || null;
       dados.alimentar.estado = (p.alimentar || {}).estado || 'nao_revisado';
