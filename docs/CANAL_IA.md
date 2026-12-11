@@ -2352,3 +2352,10 @@ O proprietário esclareceu que a inclusão dos pratos era para o Business
 Hub e autorizou remover a seção publicada. O commit `2fe7498` reverte
 apenas `b3c4112`. As duas versões do cardápio voltaram à revisão anterior,
 conferida no domínio oficial.
+
+## 2026-12-11 · Codex — Categoria e descrição no Business Hub
+
+A aba Sobre da ficha do Sir Fisher foi salva como Restaurante de frutos
+do mar, com uma descrição em português do Brasil. Os dois campos foram
+conferidos após recarregar a ficha. A correção do nome público continua
+com o suporte da OpenAI.
