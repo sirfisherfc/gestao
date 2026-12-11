@@ -147,6 +147,9 @@
 
   function currentPage() {
     const page = window.location.pathname.split('/').pop();
+    // O Cloudflare Pages serve arquivos HTML também sem a extensão na URL.
+    const htmlPage = `${page}.html`;
+    if (KNOWN_PAGES.has(htmlPage)) return htmlPage;
     return page || 'index.html';
   }
 

@@ -2200,3 +2200,17 @@ de prévia e domínio oficial conferiu páginas, assets, preservação de parâm
 e exclusão de arquivos internos. A publicação e a reversão estão em
 `reservas/docs/cloudflare-pages.md`. O site institucional já estava no Pages,
 e o painel financeiro respondeu 200 na conferência.
+
+## 2026-12-11 · Codex — frente de aquisição e prévia do painel
+
+A operação das quatro frentes está no arquivo local
+`tmp/PROJETO_CHATGPT_OPERACAO.md`, excluído do Git. A verificação da ficha
+depende do proprietário no Business Hub. O piloto de mídia segue em rascunho.
+O site tem uma prévia local em branch própria com CTA de reserva na página de
+pôr do sol, acesso ao cardápio e correção de atribuição no atalho em inglês.
+
+O certificado de origem do painel ainda informava `bad_authz` e vencimento em
+14/12 enquanto o domínio respondia 200. A branch local desta prévia mantém
+as permissões do painel em rotas conhecidas que o Cloudflare serve sem
+`.html`. Foram conferidos a matriz de papéis e o pacote estático permitido.
+A mudança de produção depende da autorização e da validação de prévia e login.

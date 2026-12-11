@@ -29,7 +29,7 @@ function find(root,pred){
   return null;
 }
 
-function ambiente({role='socio',cachedRole=null,userId='u1',page='caixa.html'}={}){
+function ambiente({role='socio',cachedRole=null,userId='u1',page='caixa.html',path=page}={}){
   const calls=[];
   let liberaConfig;
   const appReady=new Promise(resolve=>{liberaConfig=resolve;});
@@ -46,7 +46,7 @@ function ambiente({role='socio',cachedRole=null,userId='u1',page='caixa.html'}={
   };
   const c=vm.createContext({
     localStorage:local,sessionStorage:session,performance:{mark(name){calls.push('mark:'+name);}},
-    location:{pathname:'/'+page,search:'',hash:'',href:'https://painel.exemplo/'+page,replace(url){calls.push('replace:'+url);}},
+    location:{pathname:'/'+path,search:'',hash:'',href:'https://painel.exemplo/'+path,replace(url){calls.push('replace:'+url);}},
     history:{replaceState(){}},URLSearchParams,
     document:{getElementById:()=>null,querySelector:()=>null,querySelectorAll:()=>[],
       createElement:element,head:element('head'),body,addEventListener(){}}
@@ -79,6 +79,17 @@ test('admin com papel em cache entra sem consultar papel nem matriz',async()=>{
   const ctx=await pronto;
   assert.equal(ctx.role,'admin');
   assert.ok(!t.calls.some(x=>x.startsWith('rpc:')||x.startsWith('from:')),t.calls.join(','));
+});
+
+test('rota sem extensao usa a mesma permissao da pagina HTML',async()=>{
+  const permitida=ambiente({page:'caixa.html',path:'caixa'});
+  permitida.liberaConfig();
+  const ctx=await permitida.c.SirFisherAuth.requireRole(permitida.sb);
+  assert.equal(ctx.role,'socio');
+
+  const exclusiva=ambiente({page:'status.html',path:'status'});
+  exclusiva.liberaConfig();
+  assert.equal(await exclusiva.c.SirFisherAuth.requireRole(exclusiva.sb),null);
 });
 
 test('cache de papel de outro usuario e ignorado',async()=>{
