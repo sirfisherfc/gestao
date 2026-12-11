@@ -245,9 +245,9 @@ um dado indispensável, pergunte só por ele e adiante o que estiver confirmado.
 > Temos chope, sim! E cerveja sem álcool: Corona Zero.
 
 **A casa vende vinho? Posso levar o meu?**
-> Pode trazer! Não cobramos taxa de rolha para vinhos e espumantes. Só não temos
-> balde de gelo nem taças para vinho, então traga os seus se quiser. Para
-> destilados e cervejas trazidos de fora, cobramos taxa de rolha.
+> Você pode trazer vinho ou espumante sem pagar taxa de rolha. Para essas
+> bebidas, taças, balde e gelo ficam por sua conta. A taxa vale para bebidas
+> de fora nas categorias do quiosque, como destilados, cervejas e refrigerantes.
 
 **Posso levar bolo?**
 > Pode levar bolo, sem taxa. Para outros alimentos e para organizar a

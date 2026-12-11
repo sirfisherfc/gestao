@@ -2307,3 +2307,12 @@ O webmail tem uma regra ativa de cópia das novas mensagens comuns para o
 destino solicitado. A regra preserva os originais e complementa o filtro
 de relatórios DMARC. A configuração salva foi conferida no webmail.
 Detalhes operacionais em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Regra de rolha no cardápio QR
+
+Rolha a R$ 30 se aplica a bebidas de fora nas categorias do quiosque, como
+destilados, cervejas e refrigerantes. Vinho e espumante entram sem taxa e
+taças, balde e gelo ficam por conta do cliente para essas bebidas. A ficha
+no QR explica as duas regras em português e inglês. A unidade de cobrança
+ainda precisa de confirmação e ficou fora do texto público. A migration
+20261211141604 atualiza a Rolha; o restante da publicação foi preservado.
