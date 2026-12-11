@@ -2359,3 +2359,11 @@ A aba Sobre da ficha do Sir Fisher foi salva como Restaurante de frutos
 do mar, com uma descrição em português do Brasil. Os dois campos foram
 conferidos após recarregar a ficha. A correção do nome público continua
 com o suporte da OpenAI.
+
+## 2026-12-11 · Codex — Feed automático do Business Hub
+
+O feed de seis pratos foi publicado em um projeto separado no Cloudflare
+Pages e conectado ao Business Hub para ingestão diária. A URL devolveu os
+seis itens em português e em reais. A primeira importação e a transição
+do arquivo manual ficam registradas em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+O código está em `scripts/business-hub-feed`.
