@@ -2331,3 +2331,10 @@ A edição do nome público da ficha reivindicada só permite maiúsculas e
 minúsculas. Com autorização do proprietário, o pedido para usar Sir
 Fisher foi enviado ao suporte da OpenAI, que confirmou encaminhamento a
 um especialista. O andamento está em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
+
+## 2026-12-11 · Codex — Piloto de ChatGPT Ads
+
+A campanha aprovada foi configurada no Ads Manager e seus dois anúncios
+entraram em revisão. A janela de entrega e os critérios de leitura foram
+conferidos. O estado da revisão e os resultados de entrega ficam em
+`tmp/PROJETO_CHATGPT_OPERACAO.md`.
