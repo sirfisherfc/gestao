@@ -1,5 +1,39 @@
 # Correções dos alertas do Cloudflare
 
+## Publicação do painel no Cloudflare Pages
+
+Em 11/12/2026, `admin.sirfisher.com.br` foi associado ao projeto
+`sirfisher-admin`. O CNAME com proxy aponta para `sirfisher-admin.pages.dev`
+e a zona mantém Full (strict). A origem anterior era GitHub Pages, que
+informava certificado válido até 14/12, com falha `bad_authz` na renovação.
+O domínio oficial, o backend Supabase e o callback de login permanecem os
+mesmos. O painel reconhece também as URLs sem `.html` do Pages, aplicando
+a matriz de papéis aos mesmos nomes canônicos de página.
+
+Para publicar uma revisão, use `python -B scripts/implantacao/publicar_painel_cloudflare.py`
+a partir de um checkout de `gestao` que tenha acesso à credencial Cloudflare
+já configurada. O padrão é publicar na branch de prévia `validar-admin`.
+Use `--preparar <diretório-vazio>` para gerar somente o pacote local ou
+`--producao` para publicar a revisão atual de `origin/main` com o domínio
+ativo. O procedimento exige a autorização de produção aplicável. Push para
+o GitHub atualiza o código. O comando de publicação atualiza o site no Pages.
+
+O pacote usa a lista oficial do workflow GitHub Pages e exclui documentação,
+SQL, ferramentas e arquivos locais. A compilação conserva as versões dos
+assets de vouchers e aplica `noindex`, política de referência e proteção
+de enquadramento ao painel. Teste `/caixa.html` e `/caixa`, retorno do login
+Google, página autorizada de um perfil de teste e negação da mesma rota para
+perfil sem permissão. Confira `/`, `/status`, `/assets/auth.js` e 404 para
+arquivos privados. O Supabase já autoriza o callback local em `localhost:8000`
+para a prévia de autenticação. A hospedagem não amplia permissões no banco.
+
+Para reverter conteúdo, selecione uma publicação anterior do projeto somente
+quando disponível e verifique o domínio oficial. Antes de voltar ao GitHub
+Pages, confira se o certificado da origem ainda é válido e se a resposta
+direta passa com TLS. A configuração da zona deve permanecer estrita.
+
+[Domínios do Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/custom-domains/) · [Rollback de publicação](https://developers.cloudflare.com/pages/configuration/rollbacks/) · [Callbacks Supabase Auth](https://supabase.com/docs/guides/auth/redirect-urls)
+
 ## Publicação do site institucional no Cloudflare Pages
 
 Desde 10/12/2026, `www.sirfisher.com.br` é um domínio ativo do projeto
