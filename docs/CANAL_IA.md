@@ -2380,3 +2380,18 @@ alteração no banco foi necessária.
 A conferência do aviso de Stonecode mostrou que ele conta as linhas do
 arquivo inteiro. Entre as 158 novas, 29 eram Pix sem código gravado.
 As 29 ficaram na conta Stone e constam na base do faturamento.
+
+## 2026-12-16 · Codex — Prazos vencidos na proposta de evento
+
+O PDF usa a data de emissão em Fortaleza para conferir os prazos de
+cardápio, lista de convidados e saldo. Quando o prazo de cardápio ou lista
+já passou, o cliente informa os detalhes ao confirmar o evento. Quando o
+prazo do saldo já passou, o cliente combina a data com a equipe antes
+da confirmação. A correção foi publicada no Supabase portal como
+`event-quote` v73, a partir de `reservas` `ea95964`.
+
+Quatro testes do PDF passaram. A prévia de sete páginas do orçamento
+conferido eliminou todas as ocorrências da data vencida. A suíte de
+preços tem 23 falhas preexistentes com datas fixas passadas. A versão
+oficial do orçamento ainda precisa ser baixada pelo painel, pois a
+sessão do Chrome não estava acessível para reemissão.
