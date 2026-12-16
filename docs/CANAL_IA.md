@@ -2452,3 +2452,13 @@ cardápio passaram com dataset e classList simulados apenas em memória.
 Sem alteração de produto, banco ou migration. Só este registro segue no
 Git. Aguardar aprovação do proprietário para os anúncios, a pausa do
 piloto, o chamado e a validação do rastreamento em produção.
+
+## 2026-12-16 · Codex — Abertura da página de evento
+
+A proposta volta a abrir a página do evento com “Sua experiência no
+Sir Fisher” e um parágrafo de boas-vindas com o primeiro nome do cliente.
+Os dados do evento aparecem logo abaixo. A prévia de sete páginas foi
+conferida e os onze testes de PDF, agenda e dimensionamento passaram.
+
+`reservas` `52b29d9` publicado no Supabase portal como
+`event-quote` v78 e verificado.
