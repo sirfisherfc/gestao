@@ -2462,3 +2462,15 @@ conferida e os onze testes de PDF, agenda e dimensionamento passaram.
 
 `reservas` `52b29d9` publicado no Supabase portal como
 `event-quote` v78 e verificado.
+
+## 2026-12-16 · Codex — Condições junto ao aceite da proposta
+
+O quadro de assinatura informa que o Sir Fisher reserva a data quando
+o cliente assina o contrato e paga o sinal. Os próximos passos explicam
+quando combinar o saldo e enviar as informações finais. O rodapé dispõe
+o aceite e a assinatura do contrato como etapas distintas. As regras
+voltam a indicar que os ombrelones são a cobertura do espaço.
+
+A prévia da última página e os doze testes de PDF, agenda e
+dimensionamento passaram. `reservas` `7336923`, publicado no portal
+como `event-quote` v79 e verificado.
