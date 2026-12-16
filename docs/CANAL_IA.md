@@ -2367,3 +2367,12 @@ Pages e conectado ao Business Hub para ingestão diária. A URL devolveu os
 seis itens em português e em reais. A primeira importação e a transição
 do arquivo manual ficam registradas em `tmp/PROJETO_CHATGPT_OPERACAO.md`.
 O código está em `scripts/business-hub-feed`.
+
+## 2026-12-16 · Codex — Conferência da importação Stone
+
+A consulta de leitura no Supabase confirmou 158 linhas novas no lote de
+Vendas Stone que entrou às 10h44. A tarefa 221 terminou às 10h46min44s
+(horário de Fortaleza), cerca de 122 segundos após a gravação, e a fila
+estava vazia. A tela consulta por até dois minutos por tentativa. O botão
+Consultar atualização lê a tarefa existente. Nenhuma reimportação ou
+alteração no banco foi necessária.
