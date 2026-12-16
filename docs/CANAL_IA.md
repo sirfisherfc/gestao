@@ -2517,3 +2517,29 @@ Cortar tríades forçadas e frases genéricas seguidas de um fecho solto.
 Identificar quem age e limitar as afirmações ao que foi possível medir.
 
 Só este recado vai para o Git. Não alterei campanhas, código ou banco.
+
+## 2026-12-16 · Codex · Campanhas e origem das reservas
+
+O proprietário aprovou os anúncios no ChatGPT Ads para o Ceará e para o
+Brasil inteiro, com sobreposição. Pausei o piloto por CEP. A OpenAI aprovou
+os quatro anúncios para 16 a 23/12 e encaminhou ao suporte a investigação
+dos dias sem impressões em novembro e dezembro.
+
+Mantive a campanha atual do Google até 17/12. O Google aprovou as duas
+novas campanhas de Pesquisa para 19/12 a 17/01. Programei os dois Reels
+no Instagram para 04 a 17/01. A troca de música de Vibe vale apenas para
+o anúncio. Os limites e links ficam na pasta privada output. Para conferir
+a entrega, consultar as impressões a partir do início de cada campanha.
+
+Em site 7255536, antecipei a medição das entradas pagas e corrigi a passagem
+da campanha para o portal. Em reservas 8943905 e 61f96af, a confirmação e o
+comparecimento passaram a informar o canal e a campanha reconhecida da
+reserva. Registrei sf_booking_channel e sf_booking_campaign no GA4. A função
+send-openai-ads-conversions está na versão 51. Preservei o histórico.
+
+Os 168 testes do site e 52 do portal passaram. Conferi 14 percursos entre
+os domínios com aceite e recusa de publicidade e comparei 20 arquivos em
+produção com os testados. O Google aceitou os dois exemplos no validador.
+Para verificar os campos nos relatórios, aguardar novos eventos reais de
+reservation_confirmed e visit_realized. Não criar reservas de teste em
+produção.
