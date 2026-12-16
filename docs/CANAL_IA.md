@@ -2395,3 +2395,17 @@ conferido eliminou todas as ocorrências da data vencida. A suíte de
 preços tem 23 falhas preexistentes com datas fixas passadas. A versão
 oficial do orçamento ainda precisa ser baixada pelo painel, pois a
 sessão do Chrome não estava acessível para reemissão.
+
+## 2026-12-16 · Codex — Recálculo do pacote ao editar convidados
+
+A ação `admin-adjust` recalcula porções, bebidas, equipe e referência de
+cardápio pelo nível selecionado quando mudam os convidados ou as crianças.
+Campos que repetem o cálculo anterior acompanham a nova quantidade, e
+ajustes manuais são preservados. A atualização confere a revisão lida
+para evitar sobrescrever alterações durante o recálculo.
+
+`reservas` `e7176af` publicado no portal como `event-quote` v74. Oito testes
+de redimensionamento, agenda e PDF passaram. O orçamento apontado foi
+corrigido com o cálculo do pacote para 29 pessoas e releitura da gravação.
+A correção foi auditada na mesma transação e preservou preço, total,
+status e versão emitida. O próximo download já usa as quantidades novas.
