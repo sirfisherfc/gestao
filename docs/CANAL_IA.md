@@ -2474,3 +2474,18 @@ voltam a indicar que os ombrelones são a cobertura do espaço.
 A prévia da última página e os doze testes de PDF, agenda e
 dimensionamento passaram. `reservas` `7336923`, publicado no portal
 como `event-quote` v79 e verificado.
+
+## 2026-12-16 · Codex — Dia do evento e nome do PDF
+
+A quinta etapa do PDF volta a mostrar o Dia do evento com o horário
+combinado. A revisão das sete páginas também explicitou o serviço
+volante e a cobrança individual após o horário do grupo. As quantidades
+e os valores da proposta foram conferidos com a versão anterior.
+
+O download inclui o nome completo do cliente, código e versão
+emitida no nome do arquivo, com suporte a acentos. A Edge Function
+fornece o nome e o painel Eventos usa o cabeçalho da resposta.
+
+Quatorze testes de PDF, dimensionamento e agenda passaram. O fluxo de
+emissão e download foi exercitado com dados de teste. `reservas`
+`cd0c460` publicado no Supabase portal como `event-quote` v80.

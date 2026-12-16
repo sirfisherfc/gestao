@@ -166,10 +166,15 @@
       const current = await session();
       const response = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${current.access_token}` }, body: JSON.stringify({ action: 'admin-proposal-pdf', id }) });
       if (!response.ok) { const body = await response.json().catch(() => ({})); throw new Error(body.error || 'Não foi possível gerar o PDF.'); }
+      const disposition = response.headers.get('Content-Disposition') || '';
+      const encodedName = disposition.match(/filename\*=UTF-8''([^;]+)/i)?.[1];
+      const filename = encodedName
+        ? decodeURIComponent(encodedName)
+        : disposition.match(/filename="([^"]+)"/i)?.[1] || `proposta-${code}.pdf`;
       const blob = await response.blob();
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
-      link.href = url; link.download = `proposta-${code}.pdf`; document.body.appendChild(link); link.click(); link.remove();
+      link.href = url; link.download = filename; document.body.appendChild(link); link.click(); link.remove();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
       closeDetail(); await load();
     } catch (error) { errorMount.innerHTML = `<div class="event-error">${esc(error.message)}</div>`; button.disabled = false; }
