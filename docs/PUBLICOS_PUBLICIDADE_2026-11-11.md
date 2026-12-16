@@ -1,5 +1,39 @@
 # Públicos de quem aceitou publicidade
 
+## Diretriz para o próximo teste de público na Meta · 16/12/2026
+
+Manter o teste de **Mesa × Vibe** de 04 a 17/01/2027 com o público
+semelhante de 1% e o Público Advantage+ desligado nos dois conjuntos.
+Ao encerrar, conferir no experimento da Meta qual Reel venceu pelo custo
+por visualização da página de destino. Se o resultado for inconclusivo,
+registrar a dúvida antes de escolher o vídeo.
+
+Na rodada seguinte, usar **o mesmo Reel vencedor nos dois grupos**.
+Sortear o público em partes iguais pelo teste A/B da Meta. Variar apenas
+a forma de selecionar o público.
+
+| Grupo | Configuração |
+| --- | --- |
+| A · Semelhante QR 1% | Restringir ao semelhante de 1% dos clientes do QR, com Público Advantage+ e expansão de semelhantes desligados. |
+| B · Público Advantage+ | Ativar o Público Advantage+ e usar o mesmo semelhante de 1% como sugestão, permitindo alcance além dele. |
+
+Em ambos, manter o raio de 20 km da casa, a idade mínima de 21 anos
+e a exclusão da base de clientes do QR com aceite dos últimos 180 dias.
+Usar Feed e Reels do Instagram, com o mesmo texto, áudio, botão e destino.
+Igualar verba, período e horários. Distinguir os grupos no rastreamento
+e conferir as configurações salvas antes da veiculação.
+
+Comparar o custo por visualização da página de destino. Conferir também
+os inícios de reserva, as confirmações e os comparecimentos atribuíveis
+a cada grupo. Se a origem estiver incompleta, indicar o que ficou sem
+identificação. Uma abertura mais barata, por si só, não comprova aumento
+de clientes na casa.
+
+Os 9,7% de redução sugeridos pela Meta são uma estimativa. No
+[teste de novembro](TESTE_PUBLICOS_QR_2026-11-26.md), o Público Advantage+
+ficou desligado nos dois grupos. A nova rodada ainda não tem datas nem
+verba aprovadas.
+
 ## Público QR e semelhante criados em 25/11/2026
 
 Direção confirmada pelo proprietário: aproveitar os clientes que aceitaram

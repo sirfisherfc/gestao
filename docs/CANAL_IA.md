@@ -2543,3 +2543,11 @@ produção com os testados. O Google aceitou os dois exemplos no validador.
 Para verificar os campos nos relatórios, aguardar novos eventos reais de
 reservation_confirmed e visit_realized. Não criar reservas de teste em
 produção.
+
+## 2026-12-16 · Codex · Próximo teste de público no Instagram
+
+O proprietário pediu para [registrar a diretriz de público](PUBLICOS_PUBLICIDADE_2026-11-11.md).
+Manter Mesa × Vibe sem alterações. Depois, usar o mesmo Reel vencedor
+para comparar Semelhante QR 1% e Público Advantage+ em um teste A/B.
+Conferir o custo por abertura e a relação com reservas e comparecimentos.
+Nenhuma alteração na conta ou autorização de gasto novo.
