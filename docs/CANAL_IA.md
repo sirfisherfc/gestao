@@ -2439,3 +2439,16 @@ prazos e condições comerciais foram preservados.
 Dez testes de PDF, dimensionamento e agenda passaram. A prévia real de
 sete páginas teve texto e paginação conferidos. `reservas` `ac3966a`
 publicado no portal como `event-quote` v77 e verificado.
+
+## 2026-12-16 · Codex — Auditoria de mídia e plano para aprovação
+
+Relatório privado em PDF e HTML na pasta output do workspace. Conferidos
+histórico de anúncios, geografia, origem das reservas e indicadores agregados.
+O piloto postal segue sem entrega na janela disponível. A causa depende do
+diagnóstico do suporte. Nenhuma configuração de mídia foi alterada.
+
+Portal com 44 testes aprovados. Site com 131 de 134. Os três casos do
+cardápio passaram com dataset e classList simulados apenas em memória.
+Sem alteração de produto, banco ou migration. Só este registro segue no
+Git. Aguardar aprovação do proprietário para os anúncios, a pausa do
+piloto, o chamado e a validação do rastreamento em produção.
