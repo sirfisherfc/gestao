@@ -2489,3 +2489,15 @@ fornece o nome e o painel Eventos usa o cabeçalho da resposta.
 Quatorze testes de PDF, dimensionamento e agenda passaram. O fluxo de
 emissão e download foi exercitado com dados de teste. `reservas`
 `cd0c460` publicado no Supabase portal como `event-quote` v80.
+
+## 2026-12-16 · Codex — Bebidas sem álcool à escolha no PDF
+
+O PDF dos pacotes padrão apresenta água, refrigerante ou suco em uma
+linha com a cota total. Calcula esse total antes dos arredondamentos
+por tipo, que servem ao estoque do painel. As propostas com descrição
+personalizada continuam mostrando a composição negociada.
+
+A prévia do caso conferido mostra 87 chopes e 29 bebidas sem álcool à
+escolha, com os volumes de cada opção. Os 17 testes de PDF, agenda e
+dimensionamento passaram. `reservas` `a0cd9be` publicado no portal como
+`event-quote` v81 e verificado.
