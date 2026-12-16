@@ -2376,3 +2376,7 @@ Vendas Stone que entrou às 10h44. A tarefa 221 terminou às 10h46min44s
 estava vazia. A tela consulta por até dois minutos por tentativa. O botão
 Consultar atualização lê a tarefa existente. Nenhuma reimportação ou
 alteração no banco foi necessária.
+
+A conferência do aviso de Stonecode mostrou que ele conta as linhas do
+arquivo inteiro. Entre as 158 novas, 29 eram Pix sem código gravado.
+As 29 ficaram na conta Stone e constam na base do faturamento.
