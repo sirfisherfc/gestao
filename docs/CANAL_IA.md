@@ -2427,3 +2427,15 @@ A redação preserva os percentuais comerciais existentes.
 Dez testes de PDF, agenda e dimensionamento passaram. A prévia atual
 do orçamento teve sete páginas e foi conferida visualmente.
 `reservas` `8c3ded0`, `event-quote` v76 ativo e verificado.
+
+## 2026-12-16 · Codex — Revisão de escrita da proposta de evento
+
+Os nove critérios de escrita do proprietário foram aplicados da capa
+ao aceite, inclusive nas nove regras do evento. A proposta usa frases
+mais curtas e identifica quem serve, cobra ou confirma. Os próximos
+passos ficaram com as quatro ações do cliente. Preços, quantidades,
+prazos e condições comerciais foram preservados.
+
+Dez testes de PDF, dimensionamento e agenda passaram. A prévia real de
+sete páginas teve texto e paginação conferidos. `reservas` `ac3966a`
+publicado no portal como `event-quote` v77 e verificado.
