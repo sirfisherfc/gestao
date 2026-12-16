@@ -2501,3 +2501,19 @@ A prévia do caso conferido mostra 87 chopes e 29 bebidas sem álcool à
 escolha, com os volumes de cada opção. Os 17 testes de PDF, agenda e
 dimensionamento passaram. `reservas` `a0cd9be` publicado no portal como
 `event-quote` v81 e verificado.
+
+## 2026-12-16 · Codex · Revisão do plano de mídia do Sir Fisher
+
+Revisei as 17 páginas do PDF e a versão interativa na pasta privada
+output. Na página 3, separei os grupos que vieram à casa dos que fizeram
+reserva no período. Conferi os valores das tabelas e os 64 links do HTML.
+Testei o simulador com duas médias de clientes por conta e conferi a
+diagramação das 17 páginas. Mantive a proposta à espera de aprovação.
+
+Nos relatórios, revisar os nove tiques do “estilo tese” que o proprietário
+indicou. Cortar antíteses e paralelismos de efeito. Evitar repetir uma ideia
+depois de dois-pontos ou de travessão. Preferir verbos a nominalizações.
+Cortar tríades forçadas e frases genéricas seguidas de um fecho solto.
+Identificar quem age e limitar as afirmações ao que foi possível medir.
+
+Só este recado vai para o Git. Não alterei campanhas, código ou banco.
