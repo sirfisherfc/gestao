@@ -2409,3 +2409,21 @@ de redimensionamento, agenda e PDF passaram. O orçamento apontado foi
 corrigido com o cálculo do pacote para 29 pessoas e releitura da gravação.
 A correção foi auditada na mesma transação e preservou preço, total,
 status e versão emitida. O próximo download já usa as quantidades novas.
+
+## 2026-12-16 · Codex — Cardápio, pagamento e revisão da proposta de evento
+
+A escolha antecipada dos Clássicos da casa saiu do cardápio e dos
+próximos passos. A escolha de até duas proteínas passou a aparecer
+somente em Petiscos + almoço ou jantar. `reservas` `d5056e3`,
+publicado no Supabase portal como `event-quote` v75.
+
+A revisão dos nove itens das condições alinhou a capa, o quadro de
+valores e as regras de pagamento. O preço-base está identificado como
+Pix ou espécie, e o cartão conserva o acréscimo configurado. A validade
+pode ir até a data do evento. O PDF mantém cada regra na mesma página e
+explicita a ressalva do direito de arrependimento do art. 49 do CDC.
+A redação preserva os percentuais comerciais existentes.
+
+Dez testes de PDF, agenda e dimensionamento passaram. A prévia atual
+do orçamento teve sete páginas e foi conferida visualmente.
+`reservas` `8c3ded0`, `event-quote` v76 ativo e verificado.
