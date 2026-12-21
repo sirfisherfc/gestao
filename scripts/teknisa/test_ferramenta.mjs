@@ -125,6 +125,30 @@ test('consulta distingue formato inválido, outro destino e paginação repetida
   const repeated = Array.from({ length: 50 }, (_, i) => ({ ...product(i), SGUNIDADE: 'UN', IDESTOCOMP: 'E', IDIMPRODUVEZ: 'N' }));
   await assert.rejects(readResource(async () => ({ dataset: { produto_produto: repeated } }), 'produtos', target), /página repetida/);
 });
+test('consulta retorna caixas do layout e da vigência informados', async () => {
+  const options = { configuration: '00002', effectiveFrom: '01/01/2026 00:00:00' };
+  const row = { NRORG: 42, CDFILIAL: '0002', CDLOJA: '0001', CDFILICAIXA: '0002',
+    NMFILIAL: 'PRAIA', CDCAIXA: '006', NMCAIXA: '006 - POS 004', IDATIVO: 'S',
+    NRCONFTELA: options.configuration, DTINIVIGENCIA: options.effectiveFrom };
+  const request = async (path, body) => {
+    assert.equal(path, '/backend_man/index.php/vnd80600_configterminalcaixa_caixasAssoc');
+    assert.equal(body.requestType, 'FilterData');
+    assert.deepEqual(body.filter, [
+      { name: 'NRORG', operator: '=', value: 42 },
+      { name: 'CDFILIAL', operator: '=', value: '0002' },
+      { name: 'NRCONFTELA', operator: '=', value: options.configuration },
+      { name: 'DTINIVIGENCIA', operator: '=', value: options.effectiveFrom },
+    ]);
+    return { dataset: [row] };
+  };
+  const tool = createTeknisa({ request, target });
+  const result = await tool.run('caixas.layout.listar', options);
+  assert.equal(result.total, 1);
+  assert.equal(result.rows[0].CDCAIXA, '006');
+  await assert.rejects(tool.run('caixas.layout.listar'), /vigência/);
+  row.NRCONFTELA = '00003';
+  await assert.rejects(tool.run('caixas.layout.listar', options), /outro destino/);
+});
 test('separação usa o preparo da bebida e recusa códigos com destinos conflitantes', () => {
   assert.equal(classifyProduction({ group: 'DESTILADOS', name: 'Dose de Rum' }), 'balcao');
   assert.equal(classifyProduction({ group: 'BEBIDAS', name: 'Suco copo' }), 'bar');

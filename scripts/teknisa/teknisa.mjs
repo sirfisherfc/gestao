@@ -28,6 +28,7 @@ export const COMMANDS = Object.freeze([
   { name: 'precos.planejar', status: 'prévia; escrita a validar', purpose: 'Preparar preços com valores anteriores e propostos.' },
   { name: 'loja.produtos.auditar', status: 'validado', purpose: 'Conferir cancelamento, rotas e produtos sem impressora.' },
   { name: 'loja.impressoras.listar', status: 'validado', purpose: 'Identificar impressoras por código, nome e modelo.' },
+  { name: 'caixas.layout.listar', status: 'leitura validada', purpose: 'Conferir os caixas associados a uma configuração de tela e vigência.' },
   { name: 'loja.impressoras.nomear', status: 'validado', purpose: 'Preparar nomes dos destinos sem alterar conexões.' },
   { name: 'loja.impressoras.planejar', status: 'validado', purpose: 'Preparar a rota de produção por produto.' },
   { name: 'impressao.organizar', status: 'validado', purpose: 'Preparar rotas por fonte do catálogo e regra Balcão/Cozinha/Bar.' },
@@ -178,6 +179,9 @@ export function createTeknisa({ request, target, operator, journal = createFileJ
         case 'precos.tabelas.listar': return selectPublic(await read('precos.tabelas', args), ['CDTABEPREC', 'NMTABEPREC', 'DTINIVGPREC', 'DTFINVGPREC', 'IDATIVO'], args);
         case 'precos.listar': return selectPublic(await read('precos', args), ['CDPRODUTO', 'CDARVPROD', 'NMPRODUTO', 'VRPRECITEM', 'VRPRECITEMDLV', 'VRPRECITEMCMD'], args);
         case 'loja.impressoras.listar': return selectPublic(await read('loja.impressoras', args), ['NRSEQIMPRLOJA', 'NMIMPRLOJA', 'NMIMPRESSORA', 'IDATIVO'], args);
+        case 'caixas.layout.listar': return selectPublic(await read('caixas.layout', { scope: {
+          configuration: args.configuration, effectiveFrom: args.effectiveFrom,
+        } }), ['CDFILICAIXA', 'NMFILIAL', 'CDCAIXA', 'NMCAIXA', 'IDATIVO'], args);
         case 'loja.produtos.auditar': {
           const rows = await read('loja.produtos', args), routes = {};
           for (const row of rows) routes[row.NRSEQIMPRPROD || 'sem_rota'] = (routes[row.NRSEQIMPRPROD || 'sem_rota'] || 0) + 1;

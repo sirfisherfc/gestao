@@ -43,6 +43,7 @@ não foi validada.
 | Composição: grupos, componentes, limites e tipo | Gravação e releitura validadas em 31/10/2026; 48 produtos e 118 vínculos conferidos |
 | Componentes alimentares e sabores de soda | Criação, imposto, preço e loja validados no cliente especializado |
 | Fotos de produto e de botão PC/POS | Inclusão e releitura dos bytes validadas; 27 produtos e 56 botões conferidos em 31/10 |
+| Caixas associados a uma tela | Consulta disponível. Inclusão e releitura conferidas pelo painel |
 
 ## Conectar uma sessão
 
@@ -110,6 +111,32 @@ A regra aprovada é: Balcão para bebidas prontas, cervejas e destilados;
 Bar para coquetéis e sucos preparados; Cozinha para alimentos. Café, soda
 italiana e sumo de limão acompanham o preparo no Bar. Produtos novos devem
 receber destino conferido. O estado ativo/inativo permanece preservado.
+
+## Tela de um POS novo
+
+Em **Cadastro de Caixa**, confirme o nome e o código do POS. Na Praia, o
+POS 004 tem código `006` na loja `0001`. Em **Configuração de Terminal de
+Caixa → PADRÃO POS → Caixas Associados**, confira os caixas da mesma
+unidade. Use **Adicionar**, selecione a unidade e o caixa, confirme o
+seletor com **Ok** e salve. Releia a lista para confirmar que o destino
+aparece uma vez, ao lado dos POS em uso.
+
+O comando de consulta recebe o código do layout e a vigência mostrada no
+painel. Em dezembro de 2026, a tela compartilhada pelos quatro POS da
+Praia era `00002`, com vigência a partir de 01/01/2026.
+
+```js
+await tool.run('caixas.layout.listar', {
+  configuration: '00002', effectiveFrom: '01/01/2026 00:00:00',
+});
+```
+
+A consulta usa `vnd80600_configterminalcaixa_caixasAssoc` no módulo MAN.
+O painel salva em `/save` com `requestType: DataSet` e envia listas de
+caixas, lojas e unidades. Faça a inclusão pela tela. Em **Cadastro de
+Caixa → Parâmetros**, use os outros POS como referência para as opções
+comuns e confira o código do terminal TEF do aparelho novo. Na Praia,
+os terminais Stone usam o mesmo número do caixa com oito dígitos.
 
 ## Escolhas do cardápio
 

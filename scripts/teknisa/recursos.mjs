@@ -31,6 +31,20 @@ export const RESOURCES = Object.freeze({
     origin: origin('ger12300_cadloja', 'impLojaWidget', 'Cadastro de Loja', 'Impressoras por Loja'),
     filters: () => [], writable: ['NMIMPRLOJA'], derived: ['DTULTATU', 'CDOPERULTATU', 'NRORGULTATU'], writeValidated: true, saveResponse: 'keys',
   },
+  'caixas.layout': {
+    path: `${base}vnd80600_configterminalcaixa_caixasAssoc`, dataset: null, store: true, limit: 500,
+    keys: ['NRORG', 'CDFILIAL', 'CDLOJA', 'CDFILICAIXA', 'CDCAIXA'],
+    required: ['NMCAIXA', 'NMFILIAL', 'NRCONFTELA', 'DTINIVIGENCIA', 'IDATIVO'],
+    origin: origin('vnd80600_configterminalcaixa', 'caixas', 'Configuração Terminal de Caixa', 'Caixas Associados'),
+    scopeFilters: target => [
+      { name: 'NRORG', operator: '=', value: target.organization },
+      { name: 'CDFILIAL', operator: '=', value: target.branch },
+      { name: 'NRCONFTELA', operator: '=', value: target.configuration },
+      { name: 'DTINIVIGENCIA', operator: '=', value: target.effectiveFrom },
+    ],
+    matchesScope: (row, target) => row.NRCONFTELA === target.configuration && row.DTINIVIGENCIA === target.effectiveFrom,
+    writable: [], derived: [], writeValidated: false,
+  },
   'precos.tabelas': {
     path: `${base}vnd42400_tabelapreco_vigencias`, dataset: 'vnd42400_tabelapreco_vigencias', limit: 500,
     keys: ['NRORG', 'CDFILIAL', 'CDTABEPREC', 'DTINIVGPREC'],
@@ -94,6 +108,8 @@ export function validateTarget(target, name) {
       || (spec.store && !/^\d{4}$/.test(target.store))) throw new Error('Informe organização, unidade e loja do destino.');
   if (name === 'precos' && (!/^\d{3}$/.test(target.table) || !/^\d{2}\/\d{2}\/\d{4} 00:00:00$/.test(target.effectiveFrom)
       || !/^\d{1,2}$/.test(target.productLevel))) throw new Error('Informe tabela, início da vigência e nível de produto observados.');
+  if (name === 'caixas.layout' && (!/^\d{5}$/.test(target.configuration) || !/^\d{2}\/\d{2}\/\d{4} 00:00:00$/.test(target.effectiveFrom)))
+    throw new Error('Informe o código da configuração de tela e o início da vigência observados.');
   if (name === 'vendas.garcons') {
     const parse = text => {
       if (!/^\d{2}\/\d{2}\/\d{4}$/.test(text)) throw new Error('Informe o período no formato DD/MM/AAAA.');
@@ -116,7 +132,7 @@ export async function readResource(request, name, target) {
       ...(spec.store ? [{ name: 'CDLOJA', operator: '=', value: target.store }] : []), ...spec.filters(target),
     ];
     const response = await request(spec.path, { disableLoader: false, filter, page, itemsPerPage: spec.limit, requestType: 'FilterData', origin: { ...spec.origin } });
-    const rows = response?.dataset?.[spec.dataset];
+    const rows = spec.dataset === null ? response?.dataset : response?.dataset?.[spec.dataset];
     if (!Array.isArray(rows)) throw new Error('A consulta não retornou o conjunto de dados esperado.');
     if (spec.repeatedKeys && rows.length) {
       const fingerprint = createHash('sha256').update(JSON.stringify(rows)).digest('hex');
@@ -126,6 +142,7 @@ export async function readResource(request, name, target) {
     for (const row of rows) {
       if (String(row.NRORG) !== String(target.organization) || (!spec.global && row.CDFILIAL !== target.branch)
           || (spec.store && row.CDLOJA !== target.store)
+          || (spec.matchesScope && !spec.matchesScope(row, target))
           || (name === 'precos' && (row.CDTABEPREC !== target.table || row.DTINIVGPREC !== target.effectiveFrom))
           || [...spec.keys, ...spec.required].some(field => row[field] === undefined)
           || (name === 'loja.produtos' && (!['S', 'N'].includes(row.IDIMPCANITEM) || (row.NRSEQIMPRPROD !== null && !/^\d{5}$/.test(row.NRSEQIMPRPROD))))

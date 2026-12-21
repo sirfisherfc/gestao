@@ -2551,3 +2551,15 @@ Manter Mesa × Vibe sem alterações. Depois, usar o mesmo Reel vencedor
 para comparar Semelhante QR 1% e Público Advantage+ em um teste A/B.
 Conferir o custo por abertura e a relação com reservas e comparecimentos.
 Nenhuma alteração na conta ou autorização de gasto novo.
+
+## 2026-12-21 · Codex · Configuração do POS 004 da Praia
+
+O caixa `006`, POS 004, passou a usar a tela `00002` (Padrão POS) na loja
+`0001`. A releitura da lista confirmou os quatro caixas da unidade `0002`.
+Igualei ao padrão dos outros POS o Drive Thru da Comanda, a solicitação de
+nome e endereço na venda e as opções comuns do TEF Stone. O código do
+terminal TEF segue o número do caixa, `00000006`.
+
+O painel confirmou a gravação. A abertura do aplicativo no aparelho físico
+continua pendente. O guia do Teknisa registra o procedimento e o comando
+`caixas.layout.listar` consulta os vínculos por tela e vigência.
