@@ -2563,3 +2563,11 @@ terminal TEF segue o número do caixa, `00000006`.
 O painel confirmou a gravação. A abertura do aplicativo no aparelho físico
 continua pendente. O guia do Teknisa registra o procedimento e o comando
 `caixas.layout.listar` consulta os vínculos por tela e vigência.
+
+Na conferência de impressão, os 203 produtos vinculados à loja tinham
+destino de produção ativo. Havia 96 vínculos para Cozinha, 67 para Balcão
+e 40 para Bar.
+A impressão de cancelamentos estava ligada nos 203 vínculos. O POS 004
+usava o cadastro `00002 POS` da impressora interna Stone, via USB. Ativei
+a fonte expandida do cupom de produção no caixa `006` e confirmei a opção
+salva. Falta conferir a saída em papel no aparelho.
