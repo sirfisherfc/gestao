@@ -2571,3 +2571,27 @@ A impressão de cancelamentos estava ligada nos 203 vínculos. O POS 004
 usava o cadastro `00002 POS` da impressora interna Stone, via USB. Ativei
 a fonte expandida do cupom de produção no caixa `006` e confirmei a opção
 salva. Falta conferir a saída em papel no aparelho.
+
+## 2026-12-21 · Codex · Cajuína Select Gourmet
+
+Cadastrei a garrafa de 330 mL em Bebidas sem álcool por R$ 10,00.
+O site e o QR exibem a publicação 4, com 81 itens, em português e inglês.
+O Perfil da Empresa no Google passou de 83 para 84 itens e opções. A
+releitura confirmou os preços em centavos e os demais dados anteriores.
+
+No Teknisa Praia, produto `8.10.10.011.00` ativo em UN, preço conferido
+na tabela `001`, loja `0001`, impressão no Balcão e de cancelamento ligada.
+O botão Cajuína 330 mL aparece no grupo Bebidas, página 1, posição 17,
+nas telas Caixa `00001` e POS `00002`. A tela Totem está sem caixas
+associados.
+
+Com ICMS-ST na aquisição confirmado pelo proprietário, gravei e reli o
+CFOP 5405 e o CSOSN 500. A ficha usa NCM 20098990, CEST 17.010.00,
+origem nacional e CST 99 de PIS/Cofins, sem destaque na NFC-e. O seletor
+de Tipo da ficha fiscal oferece 01 a 10 e 99. Falta o Tipo 00 de
+mercadoria para revenda. A apresentação no caixa físico e a primeira
+NFC-e seguem por conferir.
+
+Os 48 testes do cardápio passaram. A migração `20261221160000` foi
+aplicada e registrada no portal. Publicação conferida com `gestao`
+`2bc4b99` e `site` `b4e2cbb`.
