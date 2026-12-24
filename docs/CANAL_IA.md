@@ -2595,3 +2595,15 @@ NFC-e seguem por conferir.
 Os 48 testes do cardápio passaram. A migração `20261221160000` foi
 aplicada e registrada no portal. Publicação conferida com `gestao`
 `2bc4b99` e `site` `b4e2cbb`.
+
+## 2026-12-23 · Codex · Placas de mesa do Réveillon 2027
+
+Preparei o PDF com 21 placas em 11 folhas A4. Cada placa traz a mesa, o
+nome da reserva ou do grupo e a quantidade de pessoas. A guia central
+marca o corte entre as duas áreas A5.
+
+Consultei o portal às 21h32 de Fortaleza pela rota somente leitura.
+O mapa tinha 19 reservas confirmadas e duas mesas bloqueadas com nome
+e lugares cadastrados. Conferi as medidas e comparei os nomes e as
+quantidades de todas as placas com o mapa. O PDF fica no workspace
+privado e o Git guarda apenas este registro.
