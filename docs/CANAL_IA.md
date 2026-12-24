@@ -2611,3 +2611,6 @@ privado e o Git guarda apenas este registro.
 Na revisão, ajustei as maiúsculas e minúsculas em cinco nomes. Comparei
 as 21 placas com a versão anterior e confirmei que todos os demais
 elementos visuais e a paginação foram preservados.
+
+Gerei também um PDF separado com a placa da mesa 20 na metade inferior
+de uma folha A4. Conferi a guia de corte e a metade superior vazia.
