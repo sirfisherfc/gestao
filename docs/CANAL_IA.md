@@ -2607,3 +2607,7 @@ O mapa tinha 19 reservas confirmadas e duas mesas bloqueadas com nome
 e lugares cadastrados. Conferi as medidas e comparei os nomes e as
 quantidades de todas as placas com o mapa. O PDF fica no workspace
 privado e o Git guarda apenas este registro.
+
+Na revisão, ajustei as maiúsculas e minúsculas em cinco nomes. Comparei
+as 21 placas com a versão anterior e confirmei que todos os demais
+elementos visuais e a paginação foram preservados.
