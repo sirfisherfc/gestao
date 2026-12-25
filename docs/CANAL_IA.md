@@ -2629,3 +2629,11 @@ e uma ilustração de Natal inspirada na Beira-Mar. Conferi o fechamento
 em 24 e 25 de dezembro, a volta às 9h do dia 26 e o PNG de 1080 × 1350 px.
 O arquivo está em `output/sir-fisher-feliz-natal-instagram.png` na raiz
 do workspace, pronto para o proprietário postar.
+
+## 2026-12-24 · Codex · Arte de Natal com foto do terraço
+
+Retomei o fundo creme e o destaque azul nas datas. Usei a fotografia
+do terraço feita pelo proprietário, na orientação original, com a luz
+do pôr do sol à esquerda. Conferi o aviso de fechamento em 24 e 25 e a
+volta dia 26, às 9h, em PNG de 1080 × 1350 px. A arte está em
+`output/sir-fisher-natal-foto-do-terraco.png` na raiz do workspace.
