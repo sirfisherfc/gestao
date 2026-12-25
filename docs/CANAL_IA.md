@@ -2621,3 +2621,11 @@ Preparei a arte vertical de 1080 × 1350 px com o aviso de fechamento em
 24 e 25 de dezembro e a volta no dia 26, às 9h. Conferi o texto, a marca
 e as medidas do PNG salvo em `output/sir-fisher-horario-de-natal-instagram.png`
 na raiz do workspace. O proprietário fica com a publicação no Instagram.
+
+## 2026-12-24 · Codex · Versão natalina da arte do Instagram
+
+Preparei a versão com uma saudação da equipe, a marca do Sir Fisher
+e uma ilustração de Natal inspirada na Beira-Mar. Conferi o fechamento
+em 24 e 25 de dezembro, a volta às 9h do dia 26 e o PNG de 1080 × 1350 px.
+O arquivo está em `output/sir-fisher-feliz-natal-instagram.png` na raiz
+do workspace, pronto para o proprietário postar.
