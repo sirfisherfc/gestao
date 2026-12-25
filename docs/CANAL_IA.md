@@ -2684,3 +2684,29 @@ Pendências, todas do proprietário:
 - A ficha do Selo Sebrae traça a rota para outro endereço (Av. Senador
   Virgílio Távora, 202). A correção é pedida ao Sebrae.
 - Definir o que a `/reveillon/` mostra depois da festa.
+
+## 2026-12-25 · Claude · 1º e 2 de janeiro por ordem de chegada
+
+O proprietário definiu que a casa abre em 1º e 2/01/2027 e atende só por
+ordem de chegada, sem reservas. As duas datas já estavam bloqueadas no
+portal. O horário publicado é o normal de sexta e sábado, das 9h às 23h,
+igual ao do Perfil da Empresa, que não precisou de mudança.
+
+- Site (`541fa7f`): home em português e inglês, `/conheca/`, regras de
+  reserva, FAQ do Réveillon, dados estruturados e `llms.txt`. Na abertura
+  das homes e da `/conheca/` o aviso aparece de 30/12 a 02/01.
+- Portal (`27342a5`): quem escolhe uma das datas lê a regra em português
+  e inglês, no lugar de "Nenhum horário disponível". A mensagem fica em
+  `special_date_notices`; o SQL está em `supabase/avisos-datas.sql`.
+
+Conferi as datas no site com o relógio simulado, de 25/12 a 03/01, e no
+portal publicado, sem enviar reserva.
+
+Pedi ao Google, no Search Console, a indexação de `/frutos-do-mar/`,
+`/sobre/` e `/en/menu/`. As três entraram na fila prioritária.
+
+Pendências:
+
+- Existe uma reserva confirmada para 1º/01, feita antes do bloqueio. O
+  proprietário decide se ela é mantida. Não alterei a reserva.
+- O atendente do Instagram, no Jotform, ainda não conhece a regra.
