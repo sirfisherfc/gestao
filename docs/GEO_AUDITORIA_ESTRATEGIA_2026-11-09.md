@@ -868,6 +868,9 @@ se funcionou.
   descrição por oito semanas e comparar a consulta "restaurante frutos do
   mar fortaleza" com o grupo comercial. O cardápio não tem lagosta nem
   caranguejada, então a formulação deve ser honesta.
+  Em 24/12/2026, o teste virou uma página própria, `/frutos-do-mar/`, e o
+  título da home ficou com "Restaurante na Beira-Mar de Fortaleza". Comparar
+  a partir de 18/02/2027.
 - **EX5, conhecimento sem busca:** a cada nova versão de modelo, perguntar
   sem busca o que ele sabe sobre o Sir Fisher. Mede o efeito lento do
   treinamento.

@@ -2637,3 +2637,50 @@ do terraço feita pelo proprietário, na orientação original, com a luz
 do pôr do sol à esquerda. Conferi o aviso de fechamento em 24 e 25 e a
 volta dia 26, às 9h, em PNG de 1080 × 1350 px. A arte está em
 `output/sir-fisher-natal-foto-do-terraco.png` na raiz do workspace.
+
+## 2026-12-25 · Claude · SEO do site público
+
+O proprietário pediu em 24/12 para melhorar o `www.sirfisher.com.br` o
+máximo possível, com foco em SEO. São 11 commits no `site`, de `1a3dddb`
+a `e8db54e`, todos publicados. O novo `AGENTS.md` do `site` lista o que
+cada script escreve, as verificações, os passos de uma página nova e as
+datas para revisar.
+
+O que mudou:
+
+- `/por-do-sol/` traz hoje, amanhã, nascer do sol e os 365 dias do ano,
+  calculados em `tools/sol/`. É a página com mais impressões no Google.
+- `/frutos-do-mar/` é nova. Pratos, fotos e preços vêm do cardápio por
+  `tools/cardapio/pratos.py`, que também escreve as páginas de fish and
+  chips. O script recusa preço que não exista no cardápio.
+- O rodapé é gerado, com links entre as páginas. O cardápio segue com o
+  rodapé próprio.
+- O cardápio em inglês fica só em `/en/menu/`. O endereço
+  `/cardapio/?lang=en` leva para lá e mantém os demais parâmetros.
+- O Selo Sebrae Diamante entrou na `/sobre/` e nas duas homes. Antes só
+  aparecia na `/conheca/`, que tem `noindex`.
+- O Réveillon consta como esgotado e o cartão da festa saiu da home em
+  português. O texto antigo está no commit `b4e2cbb` do `site`.
+- Texto com prazo usa `data-de` e `data-ate` e some sozinho.
+- 32 fotos AVIF caíram de 2.080 para 1.085 KiB, e os títulos deixaram de
+  mudar de linha enquanto a fonte carrega.
+
+Validações em 25/12: PageSpeed no celular com 100 em 16 páginas e 99 nos
+dois cardápios (antes do trabalho, as páginas medidas já davam 99 ou 100),
+CLS zero em todas; axe e teclado sem problemas; CSP e medição conferidas
+no navegador; testes de unidade e 177 do Deno aprovados.
+
+Base para comparar no Search Console, de 24/11 a 21/12: 597 cliques,
+126.606 impressões, CTR de 0,47% e posição média 6,8. O experimento EX4
+da auditoria GEO virou a página `/frutos-do-mar/`, publicada em 24/12.
+Comparar a partir de 18/02/2027.
+
+Pendências, todas do proprietário:
+
+- O portal bloqueia 01 e 02/01 e o Perfil da Empresa informa aberto em
+  01/01, das 9h às 23h. O site não publicou nada sobre essas datas.
+- No Search Console, pedir a indexação de `/frutos-do-mar/`, `/sobre/` e
+  `/en/menu/`.
+- A ficha do Selo Sebrae traça a rota para outro endereço (Av. Senador
+  Virgílio Távora, 202). A correção é pedida ao Sebrae.
+- Definir o que a `/reveillon/` mostra depois da festa.
