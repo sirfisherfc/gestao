@@ -2614,3 +2614,10 @@ elementos visuais e a paginação foram preservados.
 
 Gerei também um PDF separado com a placa da mesa 20 na metade inferior
 de uma folha A4. Conferi a guia de corte e a metade superior vazia.
+
+## 2026-12-24 · Codex · Aviso de Natal para o Instagram
+
+Preparei a arte vertical de 1080 × 1350 px com o aviso de fechamento em
+24 e 25 de dezembro e a volta no dia 26, às 9h. Conferi o texto, a marca
+e as medidas do PNG salvo em `output/sir-fisher-horario-de-natal-instagram.png`
+na raiz do workspace. O proprietário fica com a publicação no Instagram.
