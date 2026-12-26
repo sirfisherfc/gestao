@@ -2722,8 +2722,10 @@ A validação de SEO passou em 19 páginas, 17 no sitemap.
   site corretos. O painel rejeitou a primeira tentativa de reivindicar
   a ficha pelo identificador do local. Após o erro inicial de importação,
   a ficha da Beira-Mar apareceu no painel como sincronizada com o Google
-  e com publicação pendente. Conferi também o horário regular. As outras
-  duas fichas importadas aparecem marcadas como fechadas.
+  e com publicação pendente. O painel confirmou a verificação e informa
+  de 7 a 12 dias para publicar a versão importada. Conferi o horário
+  regular. As outras duas fichas importadas aparecem marcadas como
+  fechadas.
 - **Apple Business.** Criei a organização com o acesso de marca e
   localização da Conta Apple que o proprietário usou. Abri a reivindicação
   da ficha “Barra Sol - Sir Fisher”, do nº 3421, e preenchi “Sir Fisher”,
@@ -2735,9 +2737,12 @@ A validação de SEO passou em 19 páginas, 17 no sitemap.
   DNS de sirfisher.com.br, com TTL de 300 segundos. Conferi o valor nos
   resolvedores do Google e do Cloudflare e a Apple marcou o domínio como
   verificado. Atualizei o endereço da organização no painel conforme o
-  alvará vigente e preparei a licença com os CPFs ocultados. O navegador
-  pediu o anexo manual antes do envio à revisão. Depois da aprovação,
-  conferir telefone e horários no painel e no mapa público.
+  alvará vigente. O proprietário anexou a cópia com os CPFs ocultados.
+  Enviei a ficha em 25/12 e o painel confirmou **Em revisão**. A Apple
+  informa até cinco dias para a revisão da localização. Salvei e reli
+  os horários regulares (dom–qui 9h–22h15 e sex–sáb 9h–23h). O telefone
+  fica bloqueado enquanto a verificação está em revisão. Após a aprovação,
+  corrigir o telefone e pedir a revisão da ficha duplicada.
 - **Reclame AQUI.** Iniciei o fluxo gratuito com os dados oficiais.
   A plataforma exigiu validação pelo e-mail já vinculado ao CNPJ e
   biometria no celular. O cadastro público e a fila de reclamações
