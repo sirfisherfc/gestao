@@ -2751,3 +2751,16 @@ A validação de SEO passou em 19 páginas, 17 no sitemap.
 O estudo BrightLocal encontrou sites de empresas entre 58% das fontes
 exibidas em 800 buscas locais nos EUA. A amostra mede a composição das
 fontes. [Estudo BrightLocal](https://www.brightlocal.com/research/uncovering-chatgpt-search-sources/)
+
+## 2026-12-25 · Codex · Quality gates e arquivos da página Eventos
+
+Desde o commit `fa43a68`, `eventos.html` fixava uma versão manual de
+`eventos.js`. O contrato de front-end rejeitava a referência em toda
+execução de Quality gates. Removi o parâmetro do HTML. GitHub Pages e
+Cloudflare Pages agora geram os nomes de JS e CSS de Eventos pelo conteúdo,
+com o mesmo versionador usado em Vouchers.
+
+Os contratos locais de front-end, os testes de empacotamento e os 108
+testes Node que vinham depois da etapa com erro passaram. Conferi os
+nomes com hash e o conteúdo dos arquivos de Eventos e Vouchers no
+pacote local do Cloudflare Pages.

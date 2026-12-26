@@ -19,9 +19,9 @@ ativo. O procedimento exige a autorização de produção aplicável. Push para
 o GitHub atualiza o código. O comando de publicação atualiza o site no Pages.
 
 O pacote usa a lista oficial do workflow GitHub Pages e exclui documentação,
-SQL, ferramentas e arquivos locais. A compilação conserva as versões dos
-assets de vouchers e aplica `noindex`, política de referência e proteção
-de enquadramento ao painel. Teste `/caixa.html` e `/caixa`, retorno do login
+SQL, ferramentas e arquivos locais. A compilação versiona os arquivos de
+eventos e vouchers pelo conteúdo. O pacote aplica `noindex`, política de
+referência e proteção de enquadramento ao painel. Teste `/caixa.html` e `/caixa`, retorno do login
 Google, página autorizada de um perfil de teste e negação da mesma rota para
 perfil sem permissão. Confira `/`, `/status`, `/assets/auth.js` e 404 para
 arquivos privados. O Supabase já autoriza o callback local em `localhost:8000`

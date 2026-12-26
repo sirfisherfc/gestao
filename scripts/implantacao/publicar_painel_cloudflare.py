@@ -49,8 +49,10 @@ def preparar(revisao, destino):
         for file in entradas:
             zip_git.extract(file, destino)
 
-    subprocess.run([sys.executable, '-B', str(Path(__file__).with_name('versionar_assets_pages.py')),
-                    '--directory', str(destino), '--page', 'vouchers.html'], cwd=RAIZ, check=True)
+    versionador = Path(__file__).with_name('versionar_assets_pages.py')
+    for pagina in ('eventos.html', 'vouchers.html'):
+        subprocess.run([sys.executable, '-B', str(versionador), '--directory', str(destino),
+                        '--page', pagina], cwd=RAIZ, check=True)
     (destino / '404.html').write_bytes(
         '<!doctype html><html lang="pt-BR"><meta charset="utf-8">'
         '<title>Página não encontrada</title><h1>Página não encontrada</h1>'
