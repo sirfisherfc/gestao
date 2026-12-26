@@ -2813,3 +2813,24 @@ campanha Brasil gravada. O Analytics também registrou confirmações em
 sessões de Pesquisa local e Maps, Beira-Mar e Meireles e Reel Orla.
 O vínculo gravado na reserva e a origem da sessão têm coberturas
 diferentes. A conferência usou somente consultas de leitura.
+
+## 2026-12-26 · Codex · Gestão de tráfego até 17/01/2027
+
+Com a autorização do proprietário, reprogramei a campanha Brasil no
+ChatGPT Ads para 03 a 17/01, com o valor adicional aprovado. Conferi
+o gasto anterior, o novo teto acumulado e as datas dos dois anúncios.
+Ceará terminou em dezembro.
+
+No Google, conferi a entrega das duas campanhas de Pesquisa e apliquei
+quatro exclusões exatas de consultas por outros restaurantes. Reli as
+quatro na conta. A pausa de 31/12 e a retomada de 01/01 constam no
+planejamento de dezembro. A consulta atual mostra a programação semanal.
+Na Meta, conferi os anúncios Mesa e Vibe, com início em 04/01 e fim
+em 17/01. Os 14 testes locais de atribuição passaram.
+
+O acompanhamento na nuvem está programado para 11h e 19h de Fortaleza,
+de 27/12 a 17/01, com fechamento em 18/01 às 11h. As rotinas consultam
+os dados disponíveis e enviam alertas ao proprietário. O portal depende
+do acesso local. O plano com valores e links fica no PDF privado em
+output/pdf na raiz do workspace. Conferir as rotinas existentes antes
+de criar outro acompanhamento.
