@@ -2834,3 +2834,17 @@ os dados disponíveis e enviam alertas ao proprietário. O portal depende
 do acesso local. O plano com valores e links fica no PDF privado em
 output/pdf na raiz do workspace. Conferir as rotinas existentes antes
 de criar outro acompanhamento.
+
+## 2026-12-26 · Codex · Adesivo A3 do soldado
+
+Entreguei em `output/pdf/Cardapio-Entrada-A3/` na raiz o adesivo de uma
+face, o gabarito 1:1, a simulação e o editor local de preços. A relação
+de preços fica em folha avulsa. O adesivo usa quatro fotos da casa e 17
+itens da publicação 4, incluindo Original e Corona de 600 mL para 2027.
+Mantive o QR da campanha `cardapio_entrada` e as marcações do catálogo.
+
+Validei formato, preços, QR e edição sem internet. A foto permite estimar
+o contorno das mãos. Provar o molde na placa antes de cortar. O adesivo
+reserva 45 × 132 mm no alto à direita e 50 × 45 mm embaixo à esquerda.
+O Canva ainda depende do vínculo da conta. O original ficou intacto.
+Sem alteração de catálogo, estoque, site ou banco.
