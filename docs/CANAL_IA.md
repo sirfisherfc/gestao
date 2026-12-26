@@ -2848,3 +2848,17 @@ o contorno das mãos. Provar o molde na placa antes de cortar. O adesivo
 reserva 45 × 132 mm no alto à direita e 50 × 45 mm embaixo à esquerda.
 O Canva ainda depende do vínculo da conta. O original ficou intacto.
 Sem alteração de catálogo, estoque, site ou banco.
+
+## 2026-12-26 · Codex · Revisão do cardápio da entrada
+
+O Canva está conectado. Conferi a peça de outubro e preservei o original.
+Use a matriz “Sir Fisher Praia • A3 da entrada • Matriz com seis fotos”.
+A primeira importação, com o nome Marfim, ficou como teste de tipografia.
+A arte final tem seis fotos e 24 preços. O PDF para impressão, a prévia,
+o editor local e o gabarito ficam em
+`output/pdf/Cardapio-Entrada-A3/Edicao-Marfim/` na raiz.
+
+Conferi os valores com a publicação ativa e com o Canva, o QR, a página
+A3 e as áreas das luvas. Testei a edição local e a impressão no Chrome.
+Antes de cortar, conferir o gabarito na placa. Sem mudanças no catálogo,
+no banco ou nas páginas públicas.
