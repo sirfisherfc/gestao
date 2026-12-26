@@ -2710,3 +2710,39 @@ Pendências:
 - Existe uma reserva confirmada para 1º/01, feita antes do bloqueio. O
   proprietário decide se ela é mantida. Não alterei a reserva.
 - O atendente do Instagram, no Jotform, ainda não conhece a regra.
+
+## 2026-12-25 · Codex · Fichas do Sir Fisher no Apple Mapas, Bing e Reclame AQUI
+
+Conferi o site público e a ficha do Google. Os dois exibem **Sir Fisher**,
+Av. Beira Mar, 3421, Meireles, Fortaleza–CE, CEP 60165-121,
+(85) 98854-4274. O horário regular é dom–qui 9h–22h15 e sex–sáb 9h–23h.
+A validação de SEO passou em 19 páginas, 17 no sitemap.
+
+- **Bing Places.** O mapa público já exibe o nome, endereço, telefone e
+  site corretos. O painel rejeitou a primeira tentativa de reivindicar
+  a ficha pelo identificador do local. Após o erro inicial de importação,
+  a ficha da Beira-Mar apareceu no painel como sincronizada com o Google
+  e com publicação pendente. Conferi também o horário regular. As outras
+  duas fichas importadas aparecem marcadas como fechadas.
+- **Apple Business.** Criei a organização com o acesso de marca e
+  localização da Conta Apple que o proprietário usou. Abri a reivindicação
+  da ficha “Barra Sol - Sir Fisher”, do nº 3421, e preenchi “Sir Fisher”,
+  Meireles, CEP 60165-121, site oficial e o pino do site. A ficha antiga
+  exibe telefone desatualizado e tem o pino a cerca de 1,2 km do restaurante.
+  A segunda ficha tem o nome e pino atuais e exibe o nº 5. Pedir à Apple
+  que revise as duas fichas após a reivindicação.
+- **Verificação da Apple.** Adicionei o TXT exigido pela Apple à raiz do
+  DNS de sirfisher.com.br, com TTL de 300 segundos. Conferi o valor nos
+  resolvedores do Google e do Cloudflare e a Apple marcou o domínio como
+  verificado. Atualizei o endereço da organização no painel conforme o
+  alvará vigente e preparei a licença com os CPFs ocultados. O navegador
+  pediu o anexo manual antes do envio à revisão. Depois da aprovação,
+  conferir telefone e horários no painel e no mapa público.
+- **Reclame AQUI.** Iniciei o fluxo gratuito com os dados oficiais.
+  A plataforma exigiu validação pelo e-mail já vinculado ao CNPJ e
+  biometria no celular. O cadastro público e a fila de reclamações
+  permanecem sem confirmação.
+
+O estudo BrightLocal encontrou sites de empresas entre 58% das fontes
+exibidas em 800 buscas locais nos EUA. A amostra mede a composição das
+fontes. [Estudo BrightLocal](https://www.brightlocal.com/research/uncovering-chatgpt-search-sources/)
