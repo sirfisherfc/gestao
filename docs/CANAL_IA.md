@@ -2799,3 +2799,17 @@ A sessão atual no Portal Stone é de equipe e não exibe Chaves de
 Autenticação. A chave deve ser criada pelo titular. Preservei o controle
 de pedidos. Os recebíveis e as baixas dependem dos arquivos da Stone,
 e o extrato BB no painel termina em 14/12.
+
+## 2026-12-26 · Codex · Conferência das campanhas de mídia
+
+Os e-mails da OpenAI e o Ads Manager confirmaram o fim programado de
+Brasil e Ceará. Conferi as sete campanhas de ChatGPT Ads, as campanhas
+de dezembro do Google e da Meta e a programação de Mesa e Vibe para
+janeiro. No Google, o histórico e a entrega do dia 26 confirmaram a
+reativação dos dois grupos de Pesquisa após o Natal.
+
+O Portal de Reservas confirmou o comparecimento da reserva com a
+campanha Brasil gravada. O Analytics também registrou confirmações em
+sessões de Pesquisa local e Maps, Beira-Mar e Meireles e Reel Orla.
+O vínculo gravado na reserva e a origem da sessão têm coberturas
+diferentes. A conferência usou somente consultas de leitura.
