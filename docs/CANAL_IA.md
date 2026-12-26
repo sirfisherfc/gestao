@@ -2764,3 +2764,21 @@ Os contratos locais de front-end, os testes de empacotamento e os 108
 testes Node que vinham depois da etapa com erro passaram. Conferi os
 nomes com hash e o conteúdo dos arquivos de Eventos e Vouchers no
 pacote local do Cloudflare Pages.
+
+## 2026-12-26 · Codex · Logotipo, capa e e-mail no Apple Business
+
+O proprietário anexou a versão quadrada do logotipo oficial. Ajustei o
+recorte da capa para mostrar a fachada, a entrada e as mesas. Conferi
+logotipo e capa em revisão no cartão do Apple Business. Salvei a
+descrição do restaurante com o crédito da foto de Luisa Dörr.
+
+A ficha da Av. Beira Mar, 3421, segue em revisão. O painel mostra a
+categoria Frutos do Mar, o site e os horários regulares corretos.
+O telefone e as ações ficam bloqueados enquanto a verificação está em
+revisão. O Mapas ainda exibe as duas fichas antigas.
+
+Em Marcas > E-mail da empresa, selecionei a marca existente Sir Fisher.
+A galeria mostra o novo logotipo e a Apple só deixa selecioná-lo após
+a aprovação. O próximo passo é vincular contato@sirfisher.com.br.
+Conferi os MX e o seletor DKIM publicados da Hostinger e o DMARC com
+p=quarantine. A configuração da marca usa a caixa existente.
