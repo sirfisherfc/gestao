@@ -2782,3 +2782,20 @@ A galeria mostra o novo logotipo e a Apple só deixa selecioná-lo após
 a aprovação. O próximo passo é vincular contato@sirfisher.com.br.
 Conferi os MX e o seletor DKIM publicados da Hostinger e o DMARC com
 p=quarantine. A configuração da marca usa a caixa existente.
+
+## 2026-12-26 · Codex · Atualização das vendas da Stone até 25/12
+
+Validei o CSV oficial da Stone de 21 a 25/12 e comparei os
+identificadores, datas, valores brutos e status das vendas do dia 21
+com a carga existente. O importador incluiu 166 vendas e reconheceu
+81 que já estavam no banco. O dia 21 ficou com 100 vendas, com a
+última às 22h09. Os dias 22 e 23 receberam 79 e 68 vendas. O CSV
+mostra os dias 24 e 25 sem vendas, em linha com os feriados e as sangrias
+zeradas. Conferi as barras de 21 a 23 no painel publicado.
+
+A consulta de conciliação da Stone recebeu HTTP 401 em 10/12 e a
+rotina ainda aguarda uma chave que passe no teste de autenticação.
+A sessão atual no Portal Stone é de equipe e não exibe Chaves de
+Autenticação. A chave deve ser criada pelo titular. Preservei o controle
+de pedidos. Os recebíveis e as baixas dependem dos arquivos da Stone,
+e o extrato BB no painel termina em 14/12.
