@@ -2862,3 +2862,15 @@ Conferi os valores com a publicação ativa e com o Canva, o QR, a página
 A3 e as áreas das luvas. Testei a edição local e a impressão no Chrome.
 Antes de cortar, conferir o gabarito na placa. Sem mudanças no catálogo,
 no banco ou nas páginas públicas.
+
+## 2026-12-27 · Codex · Seleção de 32 opções para o soldado
+
+Para impressão, use o PDF em `output/pdf/Cardapio-Entrada-A3/Selecao-Sir-Fisher/`
+na raiz. O editor de preços, a simulação e o gabarito estão na mesma pasta.
+A nova matriz do Canva termina em “32 opções e seis fotos”. Aumentei o logo,
+reduzi os textos e deixei 11 petiscos, 4 pratos para dividir, 2 sobremesas
+e 9 bebidas além dos 6 destaques. A chamada “Mais opções” aponta para o QR.
+
+Conferi os 32 preços com o catálogo e o Canva, os ícones com as marcações
+publicadas, o QR, o editor e a página A3. Provar o recorte das luvas em
+papel antes do adesivo. No repositório, só este registro de entrega.
