@@ -1,5 +1,43 @@
 # Atendimento ativo no Jotform
 
+## Mesas esgotadas em 28/12/2026
+
+A noite de 31/12/2026 é o **Réveillon Sir 2027**. O portal confirmou
+19 mesas reservadas e duas bloqueadas. Todas as mesas oferecidas foram
+reservadas. A festa vai das 20h às 2h de 01/01/2027, em Fortaleza.
+
+> As mesas do Réveillon Sir 2027, em 31/12/2026, estão esgotadas.
+> Se uma mesa for liberada, ela aparecerá no mapa. Veja a programação
+> e o mapa em https://www.sirfisher.com.br/reveillon/
+
+Quem já reservou recebe as informações da festa. Para alterar uma
+reserva ou esclarecer um pagamento, use o atalho oficial do WhatsApp.
+Quem perguntar sobre desistências pode acompanhar o mapa. O atendimento
+não oferece fila nem aviso individual. As visitas comuns continuam pelo
+portal habitual.
+
+**Conferência no Jotform.** Revi nove fontes e atualizei seis, duas
+instruções, uma ação e duas respostas. Acrescentei três perguntas sobre
+desistência, consulta de quem reservou e próxima edição. Após recarregar
+o painel, conferi as nove fontes, dez instruções, 26 ações e 21 respostas.
+O perfil @sirfisherfc segue ativo no Direct, nos comentários e nas
+respostas aos Stories. A prévia do Instagram respondeu a 16 mensagens.
+A pergunta “Boa noite! Valores pra fazer as reservas ?” recebeu o aviso
+de esgotamento com a página da festa. A reserva de almoço para quatro
+pessoas recebeu o portal comum. O teste com o final incorreto do cartaz
+recebeu o atalho oficial. Nenhuma das 16 respostas incluiu telefone em
+dígitos. A prévia testa texto. O Jotform pode escolher outra regra
+quando houver imagem ou histórico.
+
+**Se houver liberação.** O mapa lê os estados das mesas. A resposta
+exata do Jotform e as legendas são textos fixos. Se a casa reabrir
+vendas, atualizar a ação, as respostas, as instruções e as fontes
+junto com os demais canais. Ao encerrar a festa, revisar a ação de
+resposta exata e manter a data de venda de outra edição em aberto.
+Ver o [guia da virada](REVEILLON_2027.md) para canais e métricas.
+Cópias para conferência ficam na pasta local ignorada
+`tmp/instagram-atendimento/2026-12-28/esgotado/`.
+
 ## Telefone do Réveillon em 28/12/2026
 
 O proprietário confirmou **(85) 98854-4274**. Nas respostas do agente,
@@ -29,8 +67,7 @@ ao salvar. A conferência do texto das nove fontes preservou os demais
 conteúdos. Os arquivos de recuperação ficam no diretório local ignorado
 `tmp/instagram-atendimento/2026-12-28/`, sem dados dos visitantes.
 
-Para preço da noite da virada, indique a cobrança por mesa e a página
-https://www.sirfisher.com.br/reveillon/ . Quando a pessoa pedir o telefone,
+Quando a pessoa pedir o telefone,
 mesmo citando o cartaz, forneça o atalho do WhatsApp. Para quem quiser
 discar e precisar consultar o número, indique “Fale conosco” no fim da
 página inicial. Na prévia do Instagram, teste também o texto de uma arte
@@ -46,11 +83,11 @@ receberam a página do evento. A seleção da resposta depende do Jotform.
 Se o erro voltar, confira a mídia e a legenda associadas à conversa.
 
 **Publicações e conversas.** Corrigi a legenda do carrossel e conferi
-a publicação no Instagram. A primeira linha agora informa o telefone e
-orienta a desconsiderar a segunda imagem. A Meta bloqueou a edição dessa
-imagem. O Story original ficou preservado e a arte corrigida está em
-`../output/instagram-atendimento/2026-12-28/`. Confirmar com o proprietário
-a substituição antes de mexer em publicações e métricas. As conversas
+a publicação no Instagram. A primeira linha agora informa o esgotamento
+e a segunda traz o telefone correto. A Meta bloqueou a edição da imagem.
+Na conferência das 22h22, o Story das 12h41 já estava fora da lista de
+Stories ativos. A peça publicada às 22h34 avisa que as mesas esgotaram.
+Não reutilizar a peça anterior com convite para reservar. As conversas
 afetadas de 04, 24 e 28/12 receberam a correção autorizada, verificada na
 caixa de entrada da Meta. A de 02/12 já tinha recebido a correção.
 A conversa de 28/12 foi assumida no Jotform. Conferir novas respostas
@@ -353,10 +390,9 @@ e o link ou perguntar apenas quantas pessoas. A palavra aniversário sozinha
 segue a reserva comum. Grupos confirmados de 11 a 29 seguem ao WhatsApp;
 de 30 a 100, à página https://www.sirfisher.com.br/eventos/ .
 
-Programação, mesas e reserva de Réveillon usam
-https://www.sirfisher.com.br/reveillon/ , que reúne instruções e acesso à
-pré-reserva. A consulta pelo cliente nessas páginas é o próximo passo para
-disponibilidade. WhatsApp fica para pedido de pessoa, exceção, negociação
+Para o Réveillon de 31/12/2026, informe que as mesas estão esgotadas.
+Use https://www.sirfisher.com.br/reveillon/ para programação e mapa.
+WhatsApp fica para pedido de pessoa, exceção, negociação
 ou problema que exija a equipe. Essas regras específicas prevalecem sobre
 o encaminhamento genérico por informação dinâmica ausente.
 

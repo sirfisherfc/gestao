@@ -2885,3 +2885,15 @@ Conferi o envio pelo Instagram e sete testes finais da prévia. Ver
 [operação do Jotform](instagram-atendimento/JOTFORM.md) para a conferência
 de artes com OCR, os limites e o atendimento manual de 28/12. O atalho
 do site foi publicado em 0fa9d2c. Sem mudança de banco.
+
+## 2026-12-28 · Codex · Réveillon Sir 2027 esgotado
+
+Publiquei as mudanças no site (d253935), no portal (e78b75f), nas
+legendas de 17/11 e 28/12, no Story das 22h34 e no post do Google.
+A segunda foto de 17/11 continua com contato incorreto. A legenda
+corrige o número. Não reutilizar a arte anterior. Conferi 16 respostas
+na prévia do Instagram. Mantive o atalho do WhatsApp. O mapa acompanha
+a ocupação. Ao reabrir vendas ou mudar a edição, revisar os textos fixos.
+Ver [guia da virada](instagram-atendimento/REVEILLON_2027.md),
+[Jotform](instagram-atendimento/JOTFORM.md) e CONHECIMENTO.md na mesma
+pasta. Sem migration ou mudança em reservas. Escalas segue separada.

@@ -1,0 +1,95 @@
+# Réveillon Sir 2027 | Depois da última mesa
+
+**Decisão de 28/12/2026.** Informar que as mesas da noite de 31/12/2026
+esgotaram e agradecer a quem reservou. Manter horários, regras e mapa à
+vista. Continuar a rotina do quiosque no Instagram e perguntar, de forma
+opcional, quantas pessoas viriam na próxima edição.
+
+## O que os outros eventos fazem
+
+| Evento | Prática observada |
+| --- | --- |
+| [Réveillon de Londres](https://www.london.gov.uk/events/londons-new-years-eve-2026) | A prefeitura anuncia o esgotamento, orienta quem vai à festa e informa onde consultar a revenda autorizada. |
+| [The Town, 6 de setembro de 2025](https://assets.thetown.com.br/imprensa/8ceff7e7-c5ba-47df-aa46-07e54e1bcf9d.pdf#page=1) | O festival anunciou o sábado esgotado e continuou divulgando o horário de abertura e as atrações daquele dia. |
+| [Ópera de Arame, Curitiba](https://operaarte.com.br/experiencias/reveillon/) | A página mantém a programação e abre uma lista com aviso por WhatsApp em caso de desistência. |
+| [Orchardleigh Estate](https://www.orchardleigh.net/christmas-and-new-year-2026) | O local distingue quem aguarda uma desistência de quem quer saber da próxima virada. |
+
+Esses casos mostram como os organizadores comunicam o esgotamento.
+O efeito em vendas futuras depende do público de cada evento. No Sir,
+quem espera uma liberação acompanha o mapa. Criar uma fila exigiria
+definir quem oferece a mesa, em que ordem e até quando a pessoa pode
+aceitar. A enquete serve apenas ao planejamento.
+
+## O que ficou publicado
+
+- A [página da festa](https://www.sirfisher.com.br/reveillon/) reúne
+  programação e condições de quem reservou. A reserva comum exige
+  a escolha de outro dia ou horário elegível.
+- No [mapa](https://reservas.sirfisher.com.br/reveillon#mapa), a faixa
+  vermelha só aparece com a confirmação de que todas as mesas oferecidas
+  foram reservadas. Em 28/12 havia 19 reservadas e duas bloqueadas. Ao
+  tocar na faixa ou ampliar o mapa, a pessoa consegue ler os números.
+- O [post de 28/12](https://www.instagram.com/p/Dhf_RvsIzGO/) convida
+  o público a comentar o tamanho do grupo. A [legenda de 17/11](https://www.instagram.com/p/Df2kLkMI9zA/)
+  também corrige o contato da segunda imagem. A Meta manteve a imagem
+  original. A [arte do novo Story](https://www.sirfisher.com.br/assets/img/reveillon-sir-2027-mesas-esgotadas.jpg)
+  mostra o endereço curto. O [Story](https://www.instagram.com/stories/sirfisherfc/4062502174889751899)
+  entrou no ar às 22h34 de Fortaleza, em 28/12, com duração de 24 horas.
+- O [post no Google](https://local.google.com/place?id=11176340545794629736&use=posts&lpsid=CIHM0ogKELGi-7vOnfjvCg)
+  agora oferece “Saiba mais”. O [atendimento no Instagram](JOTFORM.md)
+  encaminha consultas de preço e disponibilidade à página da festa
+  após informar o esgotamento.
+
+## Como acompanhar a procura
+
+No GA4 do Sir Fisher, observe as páginas da festa no site e no portal
+em conjunto. Uma pessoa pode passar pelas duas. Use o total de usuários
+do período inteiro e separe as visualizações, que contam repetições.
+
+| Período em 2026 | Usuários | Visualizações |
+| --- | ---: | ---: |
+| 14 a 20 de dezembro | 136 | 223 |
+| 21 a 27 de dezembro | 214 | 300 |
+| Variação | +57% | +35% |
+
+As sessões de busca orgânica passaram de 50 para 111. As de redes
+sociais orgânicas passaram de 53 para 80. Os cliques no antigo link
+do mapa passaram de 55 para 46. A posição e o texto do convite para
+consultar o mapa mudaram em 23/12. Os totais incluem pessoas que já
+reservaram. A comparação antecede a revisão de 28/12 e não mede
+seu efeito. O Google ainda pode atualizar os dias recentes.
+
+Para consultar o período seguinte, execute o relatório a partir da
+pasta `site` com o ambiente Python de Analytics. Use datas já decorridas
+e considere o tempo de processamento. O comando abaixo cobre o período da festa.
+
+```powershell
+python -X utf8 tools/analytics/reveillon_report.py --start 2026-12-29 --end 2027-01-01
+```
+
+- **Origem.** O endereço [sirfisher.com.br/virada](https://www.sirfisher.com.br/virada)
+  usa campanha `reveillon_sir_2027`, origem `instagram`, mídia `social` e
+  conteúdo `esgotado`. O endereço está escrito na arte do Story. A métrica
+  conta acessos pelo atalho, inclusive quando alguém o compartilha.
+- **Consulta do mapa.** Compare `click_reveillon_mapa` com
+  `click_reveillon_programacao` e `click_reveillon_regras`.
+  No portal, `reveillon_sold_out_view` registra uma exibição por
+  carregamento ao confirmar o esgotamento, quando a medição está ativa.
+  Quem já tem mesa também consulta o mapa.
+- **Próxima edição.** A pergunta opcional separa os grupos de 1 a 2,
+  3 a 4, 5 a 8 e 9 ou mais pessoas. Conte as respostas de cada grupo
+  e divida pelo total de respostas. A pergunta aparece para quem autorizou
+  publicidade, até o fim de 01/01/2027 em Fortaleza. Um cookie evita
+  repetição no navegador. A mesma pessoa pode responder em outro aparelho.
+  Registre as respostas do Instagram à parte, pois a pergunta no post
+  conta os acompanhantes e a do site conta o grupo inteiro.
+
+## Próximas comunicações sugeridas
+
+Até 30/12, siga com o conteúdo normal da casa. Em 31/12, dê prioridade
+ao horário de chegada, à localização e ao mapa para quem reservou. Na
+primeira publicação após a festa, agradeça e use imagens reais autorizadas.
+Revise os textos fixos antes de uma reabertura ou de anunciar outra edição.
+A faixa do portal acompanha a ocupação. Instagram, Google e as respostas
+exatas do Jotform precisam de edição. No site, os avisos com prazo e a
+enquete saem em 02/01. Os textos fixos têm revisão indicada no projeto.

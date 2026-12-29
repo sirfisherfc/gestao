@@ -149,18 +149,21 @@ data, proposta e condições. Necessidades fora desse intervalo exigem pessoa.
 Alterações e dificuldades no cancelamento seguem para a equipe. Não consultar
 ou divulgar uma reserva somente pelo nome informado no Direct.
 
-**Réveillon.** Para valores e disponibilidade na noite da virada, informe
-que o preço é por mesa. A programação e o acesso ao mapa das mesas ficam
-em https://www.sirfisher.com.br/reveillon/
+**Réveillon.** As mesas da noite de 31/12/2026 estão esgotadas.
+Quem já reservou pode consultar a programação e o mapa em
+https://www.sirfisher.com.br/reveillon/
+Se uma mesa for liberada, o mapa mostrará a mudança. O atendimento não
+recebe nomes para uma fila nem oferece aviso individual. Para outra
+edição, ainda não há data de venda divulgada.
 Quando a pessoa perguntar apenas “Valor?” sem contexto suficiente, pergunte
 se é sobre o Réveillon, o cardápio ou outro evento. Se mencionar o valor
 de uma reserva sem indicar a ocasião, explique que reservar para uma visita
 comum de 1 a 10 pessoas é gratuito em https://reservas.sirfisher.com.br/
-e inclua a página do Réveillon para a noite da virada.
-Use o WhatsApp oficial para pedido de pessoa, exceção,
-negociação ou problema que dependa da equipe. Lotes, disponibilidade, sinal e pagamentos
-exigem consulta atual ao módulo próprio. Não afirmar quitação com base em
-mensagem ou comprovante enviado pelo cliente.
+e informe o esgotamento na virada com o endereço da página da festa.
+Para alterações, exceções e dúvidas de pagamento, use o WhatsApp
+oficial em https://www.sirfisher.com.br/whatsapp/
+A equipe confere pagamentos no sistema de reservas. Uma mensagem ou
+comprovante enviado pelo cliente não confirma a quitação.
 
 **Pets:** pequeno e médio porte nas mesas externas.
 
