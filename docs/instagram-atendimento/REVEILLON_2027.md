@@ -1,4 +1,16 @@
-# Réveillon Sir 2027 | Depois da última mesa
+# Réveillon Sir 2027 | Disponibilidade e comunicação
+
+**Atualização de 29/12/2026.** A página da festa, as páginas iniciais
+em português e inglês, Reservas, Eventos e Como chegar consultam o mesmo
+mapa do portal. Após uma venda ou liberação, os avisos mudam na próxima
+consulta. As páginas consultam ao abrir, ao voltar à aba e a cada 20
+segundos com a aba visível. As prévias dos links indicam onde conferir
+o mapa. A etiqueta de campanha do Story identifica a publicação original.
+
+Para responder sobre lugares, encaminhe a pessoa à
+[página da festa](https://www.sirfisher.com.br/reveillon/).
+Instagram, Google e Jotform mantêm o texto da última publicação ou
+configuração. A mudança no site não edita esses canais.
 
 **Decisão de 28/12/2026.** Informar que as mesas da noite de 31/12/2026
 esgotaram e agradecer a quem reservou. Manter horários, regras e mapa à
@@ -20,7 +32,7 @@ quem espera uma liberação acompanha o mapa. Criar uma fila exigiria
 definir quem oferece a mesa, em que ordem e até quando a pessoa pode
 aceitar. A enquete serve apenas ao planejamento.
 
-## O que ficou publicado
+## Publicações de 28/12
 
 - A [página da festa](https://www.sirfisher.com.br/reveillon/) reúne
   programação e condições de quem reservou. A reserva comum exige

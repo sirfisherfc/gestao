@@ -1,5 +1,12 @@
 # Atendimento ativo no Jotform
 
+## Consulta do mapa a partir de 29/12/2026
+
+O site e o portal acompanham a liberação de mesas. Ao revisar o
+atendimento, indique https://www.sirfisher.com.br/reveillon/ para
+a pessoa conferir o mapa. O texto de 28/12 abaixo registra a configuração
+conferida naquela data. A atualização do site não alterou o Jotform.
+
 ## Mesas esgotadas em 28/12/2026
 
 A noite de 31/12/2026 é o **Réveillon Sir 2027**. O portal confirmou
@@ -390,8 +397,8 @@ e o link ou perguntar apenas quantas pessoas. A palavra aniversário sozinha
 segue a reserva comum. Grupos confirmados de 11 a 29 seguem ao WhatsApp;
 de 30 a 100, à página https://www.sirfisher.com.br/eventos/ .
 
-Para o Réveillon de 31/12/2026, informe que as mesas estão esgotadas.
-Use https://www.sirfisher.com.br/reveillon/ para programação e mapa.
+Para o Réveillon de 31/12/2026, indique a página da festa para consultar
+as mesas e a programação em https://www.sirfisher.com.br/reveillon/ .
 WhatsApp fica para pedido de pessoa, exceção, negociação
 ou problema que exija a equipe. Essas regras específicas prevalecem sobre
 o encaminhamento genérico por informação dinâmica ausente.

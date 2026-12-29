@@ -2951,3 +2951,17 @@ prévias de links, nas legendas de 17/11 e 28/12, no Story das 22h34 de
 de 28/12 confirmam respostas fixas. Ver o guia REVEILLON_2027.md em
 docs/instagram-atendimento/. Só conferência e este registro. Nenhuma
 mudança nas vendas, no banco ou na comunicação com clientes.
+
+## 2026-12-29 · Codex · Site e portal acompanham a disponibilidade do Réveillon
+
+Publiquei o site em bfe7d66 e o portal em d25ec8f. As seis páginas,
+o simulador de Eventos e o aviso da reserva comum leem o mapa. A consulta
+se repete após 20 segundos com a aba visível e ao voltar à página. O portal
+esclarece o prazo original de 20/12 e indica o WhatsApp para confirmar o
+pagamento. Mantive os valores e os prazos. Sem migration ou nova reserva.
+
+Testei liberação, venda, negociação, falha de rede e recuperação em simulação.
+SEO, acessibilidade, scripts, medição e publicação passaram. Às 15h58, conferi
+a B16 para dois no site e no portal. Atualizei os guias de atendimento em
+docs/instagram-atendimento/. Instagram, Google e Jotform ainda dependem de
+edição própria. A mudança do site não altera mensagens nesses serviços.
