@@ -2923,3 +2923,16 @@ O extrato de 28/12 ainda aguardava a próxima sincronização da origem.
 
 O único arquivo versionado nesta entrega é este registro. Os pedidos
 e recibos ficaram privados. A agenda e a chave permanecem as mesmas.
+
+## 2026-12-29 · Codex · Conferência do Rende Fácil na conciliação contábil
+
+Conferi o extrato do BB disponível até 14/12. O Caixa registra a outra
+ponta de cada aplicação e resgate em private.movimento_saldo_conta.
+A conciliação procura pares apenas em fato_financeiro e pode sugerir
+um estorno com outro movimento de mesmo valor. As consultas da página
+também deixaram de considerar decisões ativas após a versão 20260818020000.
+
+Na simulação, separar as transferências com as duas pontas no Caixa e
+respeitar as decisões salvas zerou o saldo de conferência de novembro.
+Restou um par da Stone para análise. Preservar o histórico e revisar
+com o proprietário o estorno de outubro. Conferência feita em leitura.
