@@ -2,10 +2,11 @@
 
 ## Consulta do mapa a partir de 29/12/2026
 
-O site e o portal acompanham a liberação de mesas. Ao revisar o
-atendimento, indique https://www.sirfisher.com.br/reveillon/ para
-a pessoa conferir o mapa. O texto de 28/12 abaixo registra a configuração
-conferida naquela data. A atualização do site não alterou o Jotform.
+A equipe controla a venda da última mesa pelo painel. O site indica
+onde conferir a disponibilidade. Ao revisar o atendimento, encaminhe
+a pessoa a https://www.sirfisher.com.br/reveillon/ para abrir o mapa.
+O texto de 28/12 abaixo registra a configuração conferida naquela data.
+A atualização do site não alterou o Jotform.
 
 ## Mesas esgotadas em 28/12/2026
 

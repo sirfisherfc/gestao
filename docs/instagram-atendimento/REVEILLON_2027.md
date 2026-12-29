@@ -1,11 +1,16 @@
 # Réveillon Sir 2027 | Disponibilidade e comunicação
 
-**Atualização de 29/12/2026.** A página da festa, as páginas iniciais
-em português e inglês, Reservas, Eventos e Como chegar consultam o mesmo
-mapa do portal. Após uma venda ou liberação, os avisos mudam na próxima
-consulta. As páginas consultam ao abrir, ao voltar à aba e a cada 20
-segundos com a aba visível. As prévias dos links indicam onde conferir
-o mapa. A etiqueta de campanha do Story identifica a publicação original.
+**Controle manual desde a tarde de 29/12/2026.** O proprietário
+preferiu controlar a venda da última mesa pelo painel. O site destaca
+o bistrô para duas pessoas e encaminha ao mapa. A consulta das mesas
+ocorre no mapa. A página inicial e as demais páginas do site ficam
+sem consulta de ocupação.
+
+Quando a equipe encerrar a oferta, conferir a situação no mapa e
+revisar a chamada nas páginas iniciais em português e inglês e em
+/reveillon/. O bloqueio no painel impede uma nova pré-reserva da
+mesa e mantém o texto do site como estava. A etiqueta de campanha
+do Story identifica a publicação original.
 
 Para responder sobre lugares, encaminhe a pessoa à
 [página da festa](https://www.sirfisher.com.br/reveillon/).

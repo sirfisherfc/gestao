@@ -2965,3 +2965,16 @@ SEO, acessibilidade, scripts, medição e publicação passaram. Às 15h58, conf
 a B16 para dois no site e no portal. Atualizei os guias de atendimento em
 docs/instagram-atendimento/. Instagram, Google e Jotform ainda dependem de
 edição própria. A mudança do site não altera mensagens nesses serviços.
+
+## 2026-12-29 · Codex · Venda manual do último bistrô
+
+O proprietário optou pelo controle manual da B16, livre para duas pessoas
+na consulta das 18h09. O site (021cb1f) encaminha ao mapa sem consultar
+mesas. O portal (38f1dff) mantém a validação no mapa e permite atualizar
+pelo botão. Retiramos as consultas de 20 em 20 segundos. As mudanças de
+mesa continuam chegando ao mapa pela conexão em tempo real.
+
+Testes de navegação, acessibilidade, medição e ausência de consultas no
+site passaram. Atualizei os guias REVEILLON_2027.md e JOTFORM.md.
+Para encerrar a oferta, confira o estado da mesa e revise a chamada
+no site. Mantive o banco, os prazos e os canais externos como estavam.
