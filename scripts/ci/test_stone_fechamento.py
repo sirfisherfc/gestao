@@ -82,6 +82,7 @@ class Teste(unittest.TestCase):
                 @classmethod
                 def now(cls, tz=None): return cls(dia.year, dia.month, dia.day, hora, minuto, tzinfo=tz)
             controle = MagicMock()
+            controle.bloqueio.return_value = None
             fila = MagicMock()
             fila.documentos.return_value = ['doc']
             fila.dias_prontos_nao_processados.return_value = set()
@@ -96,6 +97,37 @@ class Teste(unittest.TestCase):
         self.assertEqual(rodar(22, 33, cache=True), [(DIA, False)])
         # Dia antigo pendente continua podendo ser pedido de madrugada.
         self.assertEqual(rodar(0, 41, dia=DIA+timedelta(days=2)), [(DIA, True), (DIA+timedelta(days=1), False)])
+
+    def test_coleta_prioriza_dias_seguintes_sem_pular_nem_descartar_lacunas(self):
+        dias=f.dias_esperados(DIA+timedelta(days=6))
+        self.assertEqual(r.ordem_de_coleta(dias,set()),dias)
+        completos={(dias[2],'vendas',''),(dias[4],'extrato',''),(dias[0],'vendas','')}
+        self.assertEqual(r.ordem_de_coleta(dias,completos),dias[3:]+dias[:3])
+        self.assertEqual(r.ordem_de_coleta(dias[:3],completos),dias[:3])
+
+    def test_bloqueio_barra_sucesso_mesmo_se_atraso_for_aviso(self):
+        for codigo in (401,403,429):
+            with self.subTest(codigo=codigo), self.assertRaisesRegex(ErroOperacional,f'HTTP {codigo}'):
+                r.conferir_bloqueio(('xml',DIA,codigo))
+        r.conferir_bloqueio(None)
+
+    def test_rodada_por_data_avisa_atraso_alheio_e_falha_no_proprio(self):
+        resumo={'dias':[{'dia':DIA,'atrasado':True}]}
+        with redirect_stdout(StringIO()) as saida:
+            r.conferir_atrasos(resumo,dia=DIA+timedelta(days=1))
+        self.assertIn('AVISO:',saida.getvalue())
+        with self.assertRaises(ErroOperacional):
+            r.conferir_atrasos(resumo,dia=DIA)
+
+    def test_xml_recuperado_preserva_registro_da_recusa(self):
+        with tempfile.TemporaryDirectory() as tmp,patch.object(r.xml,'PASTA_PADRAO',Path(tmp)):
+            controle=MagicMock()
+            controle.obter.return_value=('resolvido',XML.decode())
+            with patch.object(r.xml,'baixar_dia') as baixar:
+                r.garantir_xml(controle,None,'123',DIA,consultar=False)
+                self.assertEqual((Path(tmp)/'123'/f'{DIA}.xml').read_bytes(),XML)
+                controle.concluir.assert_not_called()
+                baixar.assert_not_called()
 
     def test_http_400_tem_diagnostico_sem_liberar_repeticao(self):
         controle = object.__new__(r.Controle)

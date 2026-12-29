@@ -105,6 +105,32 @@ O proprietário autorizou a correção e uma única nova consulta de 16/11: HTTP
 baixas aplicadas pelo cache. Recibo privado em
 `tmp/stone-recuperacao-2026-11-23/`. Nenhum pedido Pix novo.
 
+### Retomada das vendas e atualização da Visão Geral (29/12/2026)
+
+Em 11/12 a Stone recusou o XML de 10/12 com HTTP 401. O controle privado
+preservou o pedido e suspendeu a coleta. O GitHub continuou executando as
+rodadas e registrou o atraso como aviso. Em 29/12, com autorização para
+uma única nova consulta, a mesma chave recebeu HTTP 200. Conferi a unidade,
+a data, as vendas com o CSV existente e a simulação de recebíveis antes de
+guardar o XML e resolver a recusa. O GitHub recebeu cartão e Pix de 26 a
+28/12. A causa do primeiro 401 continua desconhecida.
+
+A coleta agora começa nos dias que seguem a última etapa de vendas concluída
+e percorre essas datas em ordem. Depois confere as lacunas mais antigas.
+Essa prioridade preserva o orçamento de pedidos de cada rodada. A verificação
+de saúde continua contando as pendências desde o primeiro dia esperado.
+Em uma execução manual com `--dia`, atrasos de outras datas geram um aviso.
+Um bloqueio de acesso ou de limite de consultas gera erro na aquisição mesmo
+com `--atraso-como-aviso`. O processamento de arquivos já recebidos continua.
+Reutilizar o XML guardado preserva o registro da recuperação.
+
+A Visão Geral indica até qual dia o gráfico inclui as vendas. O corte usa
+as vendas Stone, as sangrias e o último dia encerrado. O rodapé mostra o
+horário da última carga de qualquer fonte. A aba visível consulta a carga
+e as vendas do mês a cada dois minutos e ao voltar para a página. Se algum
+dado mudar, atualiza os indicadores sem trocar o mês escolhido. Assim a
+tela também percebe o recálculo que termina depois da gravação da carga.
+
 ### Agenda publicada e limites
 
 | Horário de Fortaleza | Operação |
@@ -116,7 +142,7 @@ baixas aplicadas pelo cache. Recibo privado em
 
 Cada rodada de aquisição permite **no máximo um XML e um pedido Pix novos**.
 A reserva persistida antecede a rede; timeout, erro ou rodada paralela não
-liberam repetição. Dias nunca iniciados entram em ordem, com o mesmo orçamento.
+liberam repetição. Os dias seguintes à última venda conferida têm prioridade.
 401/403, 429, 5xx e resultado incerto têm mensagens distintas no fechamento.
 Não apagar reservas nem usar novo dia/stonecode para testar uma recusa.
 

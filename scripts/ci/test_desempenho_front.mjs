@@ -298,6 +298,58 @@ test('sem vendas por dia o card de meta nao inventa realizado',async()=>{
   assert.equal(f.pedidos.length,2,'falha nao deveria ficar em cache');
 });
 
+test('Visão Geral atualiza o mês selecionado após o recálculo, mesmo sem nova carga',async()=>{
+  let dia=23,erro=false;
+  const pedidos=[];
+  const sb={from(tabela){
+    const b={select:()=>b,eq:()=>b,order:()=>b,limit:()=>b,then(ok,fail){
+      pedidos.push(tabela);
+      const dados={
+        app_painel_resumo_mensal:[{ano_mes:'2026-11',faturamento:5},{ano_mes:'2026-12',faturamento:8}],
+        app_painel_ultima_carga:[{ultima:'2026-12-29T11:00:00Z'}],
+        app_painel_diario:[{dia:'2026-11-23',venda_dia:1000},{dia:'2026-11-24',venda_dia:dia>23?0:null},
+          {dia:'2026-11-25',venda_dia:dia>24?2000:null}]
+      };
+      const problema=erro&&tabela==='app_painel_diario';
+      return Promise.resolve({data:problema?null:dados[tabela]||[],error:problema?Error('offline'):null}).then(ok,fail);
+    }};
+    return b;
+  }};
+  const c=contextoPagina(sb);
+  const el=id=>c.document.getElementById(id);
+  const conferir=()=>vm.runInContext('conferirAtualizacao()',c);
+  vm.runInContext(scriptDaPagina('index.html'),c);
+  el('mesSel').value='2026-11';
+  await vm.runInContext('main()',c);
+  await tick();
+  assert.match(el('corteVendas').textContent,/23\/11/);
+  pedidos.length=0;
+  c.document.hidden=true;
+  await conferir();
+  assert.equal(pedidos.length,0);
+  c.document.hidden=false;
+  await Promise.all([conferir(),conferir()]);
+  assert.equal(pedidos.filter(t=>t==='app_painel_diario').length,1);
+  assert.equal(pedidos.includes('app_painel_resumo_mensal'),false);
+  dia=24;
+  await conferir();
+  assert.match(el('corteVendas').textContent,/24\/11/,'dia com venda zero faz parte do período');
+  assert.match(el('bullet').innerHTML,/class="bf-val">1K</);
+  dia=25;erro=true;
+  await conferir();
+  assert.equal(el('avisoAtualizacao').hidden,false);
+  assert.match(el('corteVendas').textContent,/24\/11/);
+  erro=false;
+  pedidos.length=0;
+  await conferir();
+  assert.equal(el('avisoAtualizacao').hidden,true);
+  assert.equal(el('mesSel').value,'2026-11');
+  assert.match(el('corteVendas').textContent,/25\/11/);
+  assert.match(el('bullet').innerHTML,/class="bf-val">3K</);
+  assert.equal(pedidos.filter(t=>t==='app_painel_diario').length,1);
+  assert.equal(pedidos.filter(t=>t==='app_painel_resumo_mensal').length,1);
+});
+
 test('gerente pede o mes corrente e o rodape junto com o resumo e reaproveita a consulta',async()=>{
   const f=clienteFalso('app_gerente_resumo_mensal');
   const c=contextoPagina(f.sb);

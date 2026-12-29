@@ -2897,3 +2897,17 @@ a ocupação. Ao reabrir vendas ou mudar a edição, revisar os textos fixos.
 Ver [guia da virada](instagram-atendimento/REVEILLON_2027.md),
 [Jotform](instagram-atendimento/JOTFORM.md) e CONHECIMENTO.md na mesma
 pasta. Sem migration ou mudança em reservas. Escalas segue separada.
+
+## 2026-12-29 · Codex · Coleta Stone e Visão Geral
+
+Em 11/12 a Stone recusou o XML de 10/12 (401). Em 29/12 a mesma
+chave funcionou na consulta única autorizada e no GitHub. Mantive a
+chave. Conferi as barras de 26 a 28/12 em produção. Os dias 24 e 25
+ficaram sem movimento. Os arquivos de 08/12, antes com erro 500,
+passaram nas simulações após a recuperação autorizada.
+
+A rotina prioriza as vendas seguintes à última data concluída e avisa
+sobre as lacunas anteriores. Um bloqueio da API gera falha na coleta.
+A Visão Geral confere o mês exibido a cada dois minutos com a aba visível
+e ao voltar à página. Ver docs/INTEGRACAO_API_BANCOS.md. Acompanhar as
+pendências de conciliação por data no Status. Sem mudança de schema.

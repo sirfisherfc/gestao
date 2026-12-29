@@ -27,6 +27,14 @@ def arquivo_liberado(dia, agora):
     return agora >= datetime.combine(dia + timedelta(days=1), HORA_LIBERACAO, pix.FUSO_LOCAL)
 
 
+def ordem_de_coleta(dias, completos):
+    """Avança o painel em ordem de data antes de retomar lacunas mais antigas."""
+    ultima = max((dia for dia, etapa, _ in completos if etapa == 'vendas'), default=None)
+    if ultima is None:
+        return dias
+    return [d for d in dias if d > ultima] + [d for d in dias if d <= ultima]
+
+
 class Controle:
     def __init__(self):
         import psycopg2
@@ -39,6 +47,12 @@ class Controle:
         with self.conn, self.conn.cursor() as cur:
             cur.execute("select estado, conteudo from private.stone_api_controle where tipo=%s and identificador=%s and dia=%s",
                         (tipo, identificador, dia))
+            return cur.fetchone()
+
+    def bloqueio(self):
+        with self.conn, self.conn.cursor() as cur:
+            cur.execute("select tipo,dia,resposta_http from private.stone_api_controle "
+                        "where estado='erro' and resposta_http in (401,403,429) order by atualizado_em desc limit 1")
             return cur.fetchone()
 
     def reservar(self, tipo, identificador, dia):
@@ -109,7 +123,7 @@ def garantir_xml(controle, chave, codigo, dia, *, consultar=True):
                               erro="falha ao receber XML; nenhuma repetição automática")
             raise
     xml.conferir_cabecalho(xml.resumir_xml(dados), codigo, dia)
-    if not cache or cache[0] not in ('erro','reservado','aceito'):
+    if not cache:
         controle.concluir("xml", codigo, dia, "recebido", conteudo=dados.decode("utf-8-sig"), http=200)
     salvar_atomico(destino, dados)
 
@@ -161,7 +175,7 @@ def processar_dia(dia, codigos, documento, controle, fila, fechamento, *, consul
             novo = not cache and not local.is_file()
             if pode and novo:
                 orcamento['xml'] -= 1
-            garantir_xml(controle,variavel('STONE_CONCILIACAO_API_KEY') if pode and novo else None,codigo,dia,consultar=pode)
+            garantir_xml(controle,variavel('STONE_CONCILIACAO_API_KEY') if pode and novo else None,codigo,dia,consultar=pode and novo)
             prontos.append(codigo)
         except ImportacaoErro:
             for etapa in ('recebiveis','baixas'):
@@ -223,12 +237,20 @@ def processar_dia(dia, codigos, documento, controle, fila, fechamento, *, consul
             fechamento.marcar(dia,'painel',estado='erro',mensagem='Dados preservados; atualização do painel será retomada na próxima rodada.')
 
 
-def conferir_atrasos(resumo, *, apenas_aviso=False):
+def conferir_bloqueio(bloqueio):
+    if bloqueio:
+        tipo, dia, http = bloqueio
+        motivo = 'limite de consultas' if http == 429 else 'acesso recusado'
+        raise ErroOperacional(f'Stone interrompeu a coleta de {tipo.upper()} de {dia} por {motivo} '
+                              f'(HTTP {http}). Confira o fechamento no Status antes de retomar.')
+
+
+def conferir_atrasos(resumo, *, apenas_aviso=False, dia=None):
     atrasados = [str(d['dia']) for d in resumo['dias'] if d['atrasado']]
     if not atrasados:
         return
     mensagem = 'Fechamento atrasado em ' + ', '.join(atrasados) + '; conferir etapas no Status.'
-    if apenas_aviso:
+    if apenas_aviso or (dia is not None and str(dia) not in atrasados):
         print('AVISO: ' + mensagem + ' A verificação diária mantém o alerta de falha.')
     else:
         raise ErroOperacional(mensagem)
@@ -279,6 +301,8 @@ def fluxo():
         orcamento = {'xml':1,'pix':1}
         completos = {(r['dia'],r['etapa'],r['identificador']) for r in fechamento.registros() if r['estado']=='concluido'}
         pix_novos = fila.dias_prontos_nao_processados(documento)
+        if not op.somente_cache and not op.dia:
+            dias = ordem_de_coleta(dias, completos)
         for dia in dias:
             etapas = [('vendas',''),('painel','')]+[(e,c) for c in codigos for e in ('recebiveis','baixas')]
             if dia in pix_novos and (dia,'vendas','') in completos:
@@ -289,13 +313,17 @@ def fluxo():
             processar_dia(dia,codigos,documento,controle,fila,fechamento,
                           consultar=not op.somente_cache and arquivo_liberado(dia,agora),
                           orcamento=orcamento,aguardar=op.aguardar,recuperar_downloads=op.recuperar_downloads)
+        # Um bloqueio da API exige intervenção mesmo com --atraso-como-aviso.
+        # A fila privada e os arquivos recebidos continuam disponíveis.
+        if not op.somente_cache:
+            conferir_bloqueio(controle.bloqueio())
         print('STONE_ROTINA_OK rodada concluída; confira fechamento e pendências no Status.')
     finally:
         fechamento.fechar()
         controle.fechar()
         fila.fechar()
     resumo = imprimir_saude(codigos)
-    conferir_atrasos(resumo, apenas_aviso=op.atraso_como_aviso)
+    conferir_atrasos(resumo, apenas_aviso=op.atraso_como_aviso, dia=op.dia)
 
 
 if __name__ == "__main__":

@@ -67,6 +67,7 @@
       <a href="rotinas.html" class="routines">Rotinas</a>
     </nav>
   </header>
+  <div id="avisoAtualizacao" class="load-status warn" role="status" hidden></div>
   <main id="main"><div class="loading">Carregando indicadores…</div></main>
   <footer id="rodape" style="display:none">
     <span id="rodapeAtt"></span>
@@ -146,7 +147,7 @@ function montarSeletorPeriodo(anoMesList,selecionado){
   mesSel.onchange=function(){renderMes(mesSel.value);};
 }
 
-async function main(){
+async function main(atualizacao=null){
   try{
     // Detalhes e apoio não dependem do resumo: saem junto com ele, em vez de
     // esperar em fila. O resumo continua desenhado assim que chega.
@@ -165,22 +166,33 @@ async function main(){
     ]);
     const r=await sb.from('app_painel_resumo_mensal').select('*').order('mes',{ascending:true});
     if(r.error)throw r.error;
-    ROWS=r.data||[];
-
-    const opts=ROWS.filter(x=>Number(x.faturamento)>0);
+    const opts=(r.data||[]).filter(x=>Number(x.faturamento)>0);
     if(!opts.length)throw new Error('Sem dados de faturamento.');
-    montarSeletorPeriodo(opts.map(x=>x.ano_mes), opts[opts.length-1].ano_mes);
-    LOAD_STAGE='detalhes';
-    renderMes(document.getElementById('mesSel').value);
+    // Na atualização em segundo plano preserva a tela até o novo conjunto chegar.
+    if(atualizacao)await Promise.all([detalhesReq,apoioReq]);
+    const selecionado=document.getElementById('mesSel').value;
+    ROWS=r.data;
+    LOAD_WARNINGS.clear();
+    DIARIO_REQUESTS.clear();
+    if(atualizacao)DIARIO_REQUESTS.set(atualizacao.mes,Promise.resolve(atualizacao.diario));
+    montarSeletorPeriodo(opts.map(x=>x.ano_mes),selecionado||opts[opts.length-1].ano_mes);
+    if(!atualizacao){
+      LOAD_STAGE='detalhes';
+      rerenderCurrent();
+    }
 
     const detalhes=await detalhesReq;
+    DRE_ROWS=[];DESP_FIXA=[];DESP_DIRETA=[];
     DETAIL_OK.dre=applyResult(detalhes[0],'DRE',data=>{DRE_ROWS=data;});
     DETAIL_OK.fixa=applyResult(detalhes[1],'projeção de despesa fixa',data=>{DESP_FIXA=data;});
     DETAIL_OK.direta=applyResult(detalhes[2],'projeção de despesa direta',data=>{DESP_DIRETA=data;});
-    LOAD_STAGE='apoio';
-    rerenderCurrent();
+    if(!atualizacao){
+      LOAD_STAGE='apoio';
+      rerenderCurrent();
+    }
 
     const apoio=await apoioReq;
+    COMP=[];SALDO={};MC={};SALDO_REAL=null;ULTIMA=null;CARGAS=[];
     applyResult(apoio[0],'composição das despesas',data=>{COMP=data;});
     applyResult(apoio[1],'saldo projetado',data=>{data.forEach(x=>SALDO[x.ano_mes]={v:Number(x.saldo_fim),s:x.situacao});});
     applyResult(apoio[2],'saldo atual',data=>{SALDO_REAL=data[0]||null;});
@@ -190,7 +202,10 @@ async function main(){
     LOAD_STAGE='concluido';
     rerenderCurrent();
     renderFooter();
-  }catch(e){document.getElementById('main').innerHTML='<div class="erro">Não foi possível carregar os dados: '+esc(e.message||e)+'</div>';}
+  }catch(e){
+    if(atualizacao)throw e;
+    document.getElementById('main').innerHTML='<div class="erro">Não foi possível carregar os dados: '+esc(e.message||e)+'</div>';
+  }
 }
 
 function applyResult(result,label,assign){
@@ -214,9 +229,9 @@ function loadStatus(){
 function renderFooter(){
   if(ULTIMA){
     const d=new Date(ULTIMA);
-    document.getElementById('rodapeAtt').textContent='Atualizado em '+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+    document.getElementById('rodapeAtt').textContent='Última carga em '+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
   }else{
-    document.getElementById('rodapeAtt').textContent='Atualizado: —';
+    document.getElementById('rodapeAtt').textContent='Horário da última carga indisponível';
   }
   const lista=document.getElementById('cargasLista');
   lista.innerHTML=CARGAS.length
@@ -294,7 +309,7 @@ function renderMes(anoMes){
     <div class="section-title">Vendas do mês</div>
     <div class="card">
       <h3>Vendas por dia × meta diária</h3>
-      <div class="hint">Barra: vendido no dia · linha: meta proporcional do dia</div>
+      <div class="hint"><span id="corteVendas"></span>As barras mostram as vendas e a linha indica a meta diária.</div>
       <div class="chart-wrap h-day"><canvas id="dia"></canvas></div>
     </div>
 
@@ -313,15 +328,45 @@ function renderMes(anoMes){
 
 // Vendas por dia do mes: uma unica consulta serve o grafico de barras e o
 // realizado do card de meta, para os dois seguirem o mesmo corte de vendas.
+async function consultarDiario(anoMes){
+  return sb.from('app_painel_diario').select('dia,venda_dia,meta_dia').eq('mes',anoMes+'-01').order('dia',{ascending:true});
+}
+
 function diarioDoMes(anoMes){
   let request=DIARIO_REQUESTS.get(anoMes);
   if(!request){
-    request=Promise.resolve(sb.from('app_painel_diario').select('dia,venda_dia,meta_dia').eq('mes',anoMes+'-01').order('dia',{ascending:true}))
+    request=consultarDiario(anoMes)
       .catch(error=>({data:null,error}))
       .then(res=>{if(res.error&&DIARIO_REQUESTS.get(anoMes)===request)DIARIO_REQUESTS.delete(anoMes);return res;});
     DIARIO_REQUESTS.set(anoMes,request);
   }
   return request;
+}
+
+let conferindo=false;
+async function conferirAtualizacao(){
+  if(document.hidden||conferindo)return;
+  conferindo=true;
+  const aviso=document.getElementById('avisoAtualizacao');
+  try{
+    const mes=document.getElementById('mesSel').value;
+    if(!mes||LOAD_STAGE!=='concluido'){await main();return;}
+    // A carga pode ser registrada antes do recálculo das vendas. Conferir
+    // também as barras permite detectar o fim do recálculo e novas sangrias.
+    const [anterior,diario,carga]=await Promise.all([
+      DIARIO_REQUESTS.get(mes),consultarDiario(mes),sb.from('app_painel_ultima_carga').select('ultima')
+    ]);
+    if(document.hidden||mes!==document.getElementById('mesSel').value)return;
+    if(diario.error||carga.error||!diario.data?.length)throw new Error('Consulta de atualização indisponível.');
+    if(LOAD_WARNINGS.size||!anterior||anterior.error||(carga.data?.[0]?.ultima??null)!==ULTIMA||
+       JSON.stringify(anterior.data)!==JSON.stringify(diario.data)){
+      await main({mes,diario});
+    }
+    aviso.hidden=true;
+  }catch(_){
+    aviso.textContent='Não foi possível atualizar agora. Os dados anteriores continuam na tela. Vamos tentar novamente em até dois minutos.';
+    aviso.hidden=false;
+  }finally{conferindo=false;}
 }
 
 // O realizado do card e a soma das barras de "Vendas por dia": so entram os
@@ -387,6 +432,10 @@ async function drawDia(anoMes,renderVersion){
   if(!canvas)return;
   if(error){canvas.parentElement.innerHTML='<div class="hint">Não foi possível carregar as vendas do dia.</div>';return;}
   const d=data||[];
+  const ultimo=d.filter(r=>r.venda_dia!=null).at(-1);
+  document.getElementById('corteVendas').textContent=ultimo
+    ? 'Vendas até '+ultimo.dia.slice(5).split('-').reverse().join('/')+'. '
+    : 'Aguardando vendas e sangrias deste mês. ';
   const labels=d.map(r=>r.dia.split('-')[2]);
   const venda=d.map(r=>r.venda_dia==null?null:Number(r.venda_dia));
   const meta=d.map(r=>r.meta_dia==null?null:Number(r.meta_dia));
@@ -440,8 +489,12 @@ cargasBox.addEventListener('click',e=>{if(e.target===cargasBox)cargasBox.style.d
 (async()=>{
   const ctx=await SirFisherAuth.requireRole(sb,{loginPage:true});
   if(!ctx)return;
-  if(ctx.role==='admin'||ctx.role==='socio')main();
-  else window.location.replace('gerente.html');
+  if(ctx.role!=='admin'&&ctx.role!=='socio'){window.location.replace('gerente.html');return;}
+  await main();
+  window.setInterval(conferirAtualizacao,120000);
+  document.addEventListener('visibilitychange',conferirAtualizacao);
+  window.addEventListener('online',conferirAtualizacao);
+  window.addEventListener('pageshow',e=>{if(e.persisted)conferirAtualizacao();});
 })();
 </script>
 </body>
