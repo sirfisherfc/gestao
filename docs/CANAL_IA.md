@@ -2911,3 +2911,15 @@ sobre as lacunas anteriores. Um bloqueio da API gera falha na coleta.
 A Visão Geral confere o mês exibido a cada dois minutos com a aba visível
 e ao voltar à página. Ver docs/INTEGRACAO_API_BANCOS.md. Acompanhar as
 pendências de conciliação por data no Status. Sem mudança de schema.
+
+## 2026-12-29 · Codex · Conciliação Stone de 11 a 25/12
+
+Recuperei um XML e um Pix por dia pelo controle de pedidos da Gestão.
+Os arquivos confirmaram as vendas já registradas e os dois dias sem
+movimento em 24 e 25/12. Conferi as parcelas e as baixas com a Stone
+e atualizei o painel. As cinco etapas dos 15 dias ficaram concluídas.
+A verificação de saúde apontou fechamento até 27/12 e nenhum atraso.
+O extrato de 28/12 ainda aguardava a próxima sincronização da origem.
+
+O único arquivo versionado nesta entrega é este registro. Os pedidos
+e recibos ficaram privados. A agenda e a chave permanecem as mesmas.
