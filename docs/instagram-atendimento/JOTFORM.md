@@ -1,5 +1,77 @@
 # Atendimento ativo no Jotform
 
+## Telefone do Réveillon em 28/12/2026
+
+O proprietário confirmou **(85) 98854-4274**. Nas respostas do agente,
+use apenas https://www.sirfisher.com.br/whatsapp/ em texto simples.
+O site encaminha para o WhatsApp oficial. O preparador de publicação do
+site confere o destino e os celulares antes de enviar os arquivos.
+
+**Onde apareceu o erro.** O Story de 28/12 às 12h41, na segunda peça
+da sequência, trazia o final 4272 no rodapé junto a “Faça sua reserva”.
+O mesmo final aparecia na legenda e na segunda imagem do
+[carrossel de 17/11](https://www.instagram.com/p/Df2kLkMI9zA/).
+A conversa de 28/12 inclui a imagem do Story. As conversas de 04/12
+e 24/12 começaram por comentários no carrossel. O Jotform não mostra
+como escolheu o telefone em cada resposta. As nove fontes, 14 pares de
+perguntas e respostas, 23 ações e dez instruções anteriores já traziam
+o final certo onde havia telefone.
+
+**Correções.** Em oito fontes, três respostas e seis ações, substituí o
+contato escrito por um link fixo do restaurante. Ajustei também a ação
+de Réveillon e as instruções de atendimento. Acrescentei quatro perguntas
+e três ações para quem precisa discar, cita o final incorreto ou pede
+para transcrever um contato. O final incorreto aparece apenas na condição
+de uma ação. A equipe pode
+revisar a configuração no painel com nove fontes, 18 pares de perguntas
+e respostas, 26 ações e dez instruções. O Jotform pode renomear fontes
+ao salvar. A conferência do texto das nove fontes preservou os demais
+conteúdos. Os arquivos de recuperação ficam no diretório local ignorado
+`tmp/instagram-atendimento/2026-12-28/`, sem dados dos visitantes.
+
+Para preço da noite da virada, indique a cobrança por mesa e a página
+https://www.sirfisher.com.br/reveillon/ . Quando a pessoa pedir o telefone,
+mesmo citando o cartaz, forneça o atalho do WhatsApp. Para quem quiser
+discar e precisar consultar o número, indique “Fale conosco” no fim da
+página inicial. Na prévia do Instagram, teste também o texto de uma arte
+com telefone incorreto. A prévia de texto não reproduz o processamento
+de uma resposta real a uma imagem no Story.
+
+**Testes.** Em 30 respostas de prévia, o agente repetiu o telefone
+incorreto uma vez quando o usuário pediu para copiar o cartaz. Acrescentei
+as ações para o final incorreto e para pedidos de transcrição. Nas sete
+respostas seguintes, o agente usou os endereços oficiais, inclusive em
+duas repetições do pedido que falhou. As perguntas de preço na virada
+receberam a página do evento. A seleção da resposta depende do Jotform.
+Se o erro voltar, confira a mídia e a legenda associadas à conversa.
+
+**Publicações e conversas.** Corrigi a legenda do carrossel e conferi
+a publicação no Instagram. A primeira linha agora informa o telefone e
+orienta a desconsiderar a segunda imagem. A Meta bloqueou a edição dessa
+imagem. O Story original ficou preservado e a arte corrigida está em
+`../output/instagram-atendimento/2026-12-28/`. Confirmar com o proprietário
+a substituição antes de mexer em publicações e métricas. As conversas
+afetadas de 04, 24 e 28/12 receberam a correção autorizada, verificada na
+caixa de entrada da Meta. A de 02/12 já tinha recebido a correção.
+A conversa de 28/12 foi assumida no Jotform. Conferir novas respostas
+em Live Chats. Não encerrar a conversa para tentar reativar o agente.
+
+**Como revisar a próxima peça.** Na pasta `gestao`, execute no Windows
+PowerShell o comando abaixo com um ou mais arquivos de imagem com telefone.
+
+```powershell
+powershell.exe -NoProfile -File scripts/instagram_analytics/conferir_telefone.ps1 "story.png" "feed.jpg"
+```
+
+O comando usa o reconhecimento de texto do Windows no próprio computador.
+Ele retorna código 1 se encontrar outro celular com DDD ou se não
+conseguir ler um celular completo na peça. A imagem original falhou e
+a versão corrigida passou. Confira também a arte ampliada e a legenda.
+O reconhecimento pode perder parte de um texto, sobretudo em letras
+pequenas. Essa verificação é manual e não intercepta envios no Instagram.
+
+## Histórico das revisões
+
 **Revisão de 09/12/2026 — Achados e perdidos.** No Direct, o agente prometeu
 guardar um objeto e indicou onde o deixaria. O
 [manual de atendimento](../BOOK_QA_ATENDIMENTO.md) já orientava a conferência
@@ -268,7 +340,7 @@ informação confirmada. Preço ou disponibilidade sem fonte atual segue
 também ao WhatsApp, sem inventar valor.
 
 Pedidos de pessoa, reclamação, cobrança contestada e assuntos sem fonte
-segura recebem https://wa.me/5585988544274 . Não há horário humano,
+segura recebem https://www.sirfisher.com.br/whatsapp/ . Não há horário humano,
 prazo ou promessa de estorno. O cliente precisa abrir o WhatsApp e enviar
 a mensagem. O link não transfere o histórico nem notifica a equipe.
 Uma pergunta seguinte no Direct continua elegível para resposta.

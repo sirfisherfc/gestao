@@ -2874,3 +2874,14 @@ e 9 bebidas além dos 6 destaques. A chamada “Mais opções” aponta para o Q
 Conferi os 32 preços com o catálogo e o Canva, os ícones com as marcações
 publicadas, o QR, o editor e a página A3. Provar o recorte das luvas em
 papel antes do adesivo. No repositório, só este registro de entrega.
+
+## 2026-12-28 · Codex · WhatsApp do Sir Fisher no Instagram
+
+Use https://www.sirfisher.com.br/whatsapp/ nas respostas do Jotform.
+Corrigi o contato na legenda do carrossel de 17/11 e nos atendimentos
+autorizados. A segunda foto e o Story das 12h41 têm o telefone antigo.
+Use a versão corrigida em output/instagram-atendimento/2026-12-28 na raiz.
+Conferi o envio pelo Instagram e sete testes finais da prévia. Ver
+[operação do Jotform](instagram-atendimento/JOTFORM.md) para a conferência
+de artes com OCR, os limites e o atendimento manual de 28/12. O atalho
+do site foi publicado em 0fa9d2c. Sem mudança de banco.

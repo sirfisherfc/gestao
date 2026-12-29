@@ -105,6 +105,16 @@ Este arquivo é a fonte canônica das instruções operacionais para qualquer IA
 
 ## Atendimento Instagram: modelo, WhatsApp e spam
 
+- O WhatsApp do restaurante é (85) 98854-4274, confirmado em 28/12/2026.
+  No Jotform use https://www.sirfisher.com.br/whatsapp/ em texto simples.
+  O site encaminha ao contato. Mantenha os dígitos fora das respostas,
+  inclusive ao corrigir um contato vindo de uma imagem ou do histórico.
+- Antes de reutilizar arte que traga telefone, confira a imagem exportada
+  com `powershell.exe -NoProfile -File scripts/instagram_analytics/conferir_telefone.ps1 "arte.png"`
+  no Windows e leia o rodapé ampliado. Em caso de divergência, corrija
+  a matriz e confira de novo. Veja o caso de 28/12 em
+  `docs/instagram-atendimento/JOTFORM.md`.
+
 Estado atual desde 02/11/2026: o Direct de `@sirfisherfc` usa o Jotform,
 com respostas ativas. O piloto próprio Supabase/Gemini está pausado e a
 preparação OpenAI API segue sem ativação para clientes. Consultar primeiro
