@@ -2936,3 +2936,18 @@ Na simulação, separar as transferências com as duas pontas no Caixa e
 respeitar as decisões salvas zerou o saldo de conferência de novembro.
 Restou um par da Stone para análise. Preservar o histórico e revisar
 com o proprietário o estorno de outubro. Conferência feita em leitura.
+
+## 2026-12-29 · Codex · Avisos após a liberação do bistrô B16
+
+Às 15h36 de Fortaleza, o mapa público mostrou apenas a B16 livre.
+A simulação para duas pessoas passou. O portal comum também indicou
+a disponibilidade em português e inglês. O resumo e a pergunta sobre
+pagamento ainda indicavam 20/12 para o saldo de uma nova reserva.
+
+Seis páginas do site ainda anunciavam esgotamento, incluindo a inicial
+nos dois idiomas e /reveillon/. O aviso também ficou no llms.txt, nas
+prévias de links, nas legendas de 17/11 e 28/12, no Story das 22h34 de
+28/12 e no post do Google. O Jotform exigiu login. A cópia e os testes
+de 28/12 confirmam respostas fixas. Ver o guia REVEILLON_2027.md em
+docs/instagram-atendimento/. Só conferência e este registro. Nenhuma
+mudança nas vendas, no banco ou na comunicação com clientes.
