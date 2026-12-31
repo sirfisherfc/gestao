@@ -2978,3 +2978,12 @@ Testes de navegação, acessibilidade, medição e ausência de consultas no
 site passaram. Atualizei os guias REVEILLON_2027.md e JOTFORM.md.
 Para encerrar a oferta, confira o estado da mesa e revise a chamada
 no site. Mantive o banco, os prazos e os canais externos como estavam.
+
+## 2026-12-31 · Codex · Boas-vindas na virada de 2027
+
+O cartaz de uma noite fica em `output/pdf/Reveillon-2027-Sir-Fisher/`
+na raiz, junto com a prévia e a simulação no soldado. O QR aponta para
+`https://www.sirfisher.com.br/cardapio/`. Conferi a página A3, as áreas
+das luvas, o endereço e a leitura digital em 16 escalas. Testar no papel
+antes de fixar. O cardápio permanente segue intacto. No repositório,
+só este registro de entrega.
