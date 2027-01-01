@@ -247,6 +247,12 @@ no repositório.
 - Tipo: view / tabela de exceções
 - Uso: `classificar_excecoes.html`
 - Propósito: lista fornecedores não categorizados para classificação manual.
+- Quando a chave é o nome “Desconhecido”, `fato_financeiro` ignora a regra
+  por nome para evitar que fornecedores diferentes recebam a mesma categoria.
+  Se a Stone devolveu o pagamento, abra **Conciliação contábil** no mês
+  do lançamento e filtre por **Estornos**. Confira a conta, as datas e os
+  valores dos dois movimentos antes de usar **Confirmar estorno**. O par
+  permanece no extrato e fica fora da DRE.
 - Colunas importantes:
   - `contraparte_nome`
   - `contraparte_doc`

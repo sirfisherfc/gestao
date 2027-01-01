@@ -3031,3 +3031,11 @@ o percentual configurado. Os valores definidos pelo proprietário continuam
 com prioridade. Atualizei o guia do schema. Testei 25 meses no PostgreSQL
 local e conferi dezembro e janeiro no painel publicado. O teto geral,
 os lançamentos financeiros e as permissões continuam iguais.
+
+## 2027-01-01 · Codex · Pagamento devolvido pela Stone
+
+Confirmei o estorno na Conciliação contábil do painel publicado. Conferi
+no banco que os dois movimentos somam zero e ficaram fora da DRE. Recarreguei
+a fila e verifiquei que a pendência saiu. Registrei em `docs/supabase_schema.md`
+como tratar devoluções quando a contraparte aparece como “Desconhecido”.
+A correção já está em vigor e dispensou migração e alteração de código.
