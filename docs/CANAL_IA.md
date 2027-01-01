@@ -3039,3 +3039,11 @@ no banco que os dois movimentos somam zero e ficaram fora da DRE. Recarreguei
 a fila e verifiquei que a pendência saiu. Registrei em `docs/supabase_schema.md`
 como tratar devoluções quando a contraparte aparece como “Desconhecido”.
 A correção já está em vigor e dispensou migração e alteração de código.
+
+## 2027-01-01 · Codex · Vaga de Auxiliar de Cozinha
+
+Publiquei a vaga em `/vagas/auxiliar-de-cozinha/` no site (commit `9a1316a`).
+Conferi a página no celular e o link de candidatura por e-mail. Enviei a vaga
+ao IDT/Sine e ao Empregue.me. Aguardar o retorno para evitar duplicação.
+Ao encerrar, retirar a página e os links do site e pedir a baixa nos portais.
+Em `gestao`, alterei apenas este registro. Não houve migração.
