@@ -2997,3 +2997,12 @@ O arquivo restringe a edição pela interface. Banco e papéis preservados.
 Google, duas legendas e atendimento no Jotform atualizados. O carrossel
 de novembro continua fixado. Veja o [plano e a conferência dos canais](instagram-atendimento/REVEILLON_2027.md).
 As alterações locais de escalas ficaram separadas.
+
+## 2027-01-01 · Codex · Conferência dos CSVs do BB
+
+Reproduzi as duas recusas em modo de leitura no portal. Janeiro traz
+só a abertura. Em dezembro, o BB preencheu o campo Detalhes de um
+débito já registrado. O painel usa esse campo para reconhecer repetições.
+Na simulação com o campo vazio como antes, o saldo fechou e sobraram
+quatro movimentos novos. A importação aguarda ajuste na identificação
+de duplicatas. Apenas este registro mudou. Sem gravação no banco.
