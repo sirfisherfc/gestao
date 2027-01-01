@@ -3022,3 +3022,12 @@ Ativei a My Business Place Actions API no projeto aprovado do Sir Fisher.
 O console confirmou a ativação. Duas consultas com o OAuth atual retornaram
 um link de reserva da casa, idêntico ao atributo da ficha. Mantive o endereço
 e as credenciais. Registrei a consulta em [Rotina do Perfil Google](ROTINA_PERFIL_GOOGLE.md).
+
+## 2027-01-01 · Codex · Bonificação do gerente em dezembro de 2026
+
+A migration `20270101184230` foi aplicada e registrada no portal. A view
+`app_gerente_saldo_variacao` calcula dezembro de 2026 sem teto e mantém
+o percentual configurado. Os valores definidos pelo proprietário continuam
+com prioridade. Atualizei o guia do schema. Testei 25 meses no PostgreSQL
+local e conferi dezembro e janeiro no painel publicado. O teto geral,
+os lançamentos financeiros e as permissões continuam iguais.

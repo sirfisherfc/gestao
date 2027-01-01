@@ -507,14 +507,19 @@ no repositório.
   Meses fechados usam o último snapshot histórico; o mês aberto usa o saldo
   projetado.
 - Segurança: mantém o padrão das views `app_*` e não expõe os saldos
-  absolutos. A bonificação permite inferir a variação em reais ao dividi-la
-  por 2%, risco aceito para atender ao card solicitado.
+  absolutos. A base de bonificação e o ajuste aparecem na view protegida.
 - Colunas:
   - `ano_mes`
   - `variacao_perc`
-  - `previsao_bonificacao`:
-    `mínimo(máximo(saldo_fim − saldo_anterior, 0) × 0,02, R$ 600,00)`;
-    queda do caixa resulta em `R$ 0,00` e o valor nunca supera `R$ 600,00`.
+  - `ajuste_nao_operacional` soma os valores das categorias neutras.
+  - `base_bonificacao` é a variação dos saldos líquidos de espécie menos
+    o ajuste das categorias neutras.
+  - `previsao_bonificacao` usa o valor mensal definido pelo proprietário
+    quando houver. Nos demais casos, exige saldo anterior, aplica o percentual
+    configurado (padrão de 2%) sobre a base positiva e arredonda em centavos.
+    Base zero ou negativa resulta em zero. O teto configurado (padrão de
+    R$ 600,00) vale para todos os meses exceto **dezembro de 2026**.
+    A migration `20270101184230` mantém o recálculo desse mês sem o teto.
 
 ### painel_resumo_mensal
 - Tipo: painel / view agregada
