@@ -3015,3 +3015,10 @@ ganhou uma mensagem específica. Atualizei o guia da importação e o schema.
 Testei a paridade no PostgreSQL local, inclusive documentos repetidos.
 Na conferência em produção, dezembro fechou com quatro movimentos novos.
 O usuário ainda precisa confirmar a importação. Histórico preservado.
+
+## 2027-01-01 · Codex · Link de reservas no Google
+
+Ativei a My Business Place Actions API no projeto aprovado do Sir Fisher.
+O console confirmou a ativação. Duas consultas com o OAuth atual retornaram
+um link de reserva da casa, idêntico ao atributo da ficha. Mantive o endereço
+e as credenciais. Registrei a consulta em [Rotina do Perfil Google](ROTINA_PERFIL_GOOGLE.md).

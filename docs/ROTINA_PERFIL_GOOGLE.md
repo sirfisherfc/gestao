@@ -273,8 +273,36 @@ exibe botão na ficha. Até 17/11/2026 nenhuma sessão ou reserva veio de
 `gbp_booking`, e a Pesquisa e o Maps não mostravam "Reservar". Em 17/11/2026
 o mesmo link foi cadastrado no painel de proprietário, em Agendamentos →
 "Links para suas ferramentas de agendamento on-line", que é a origem do
-botão visível. A Place Actions API está desativada no projeto do OAuth, então
-essa tela é o caminho de edição. A métrica "Agendamentos" do Desempenho conta
+botão visível.
+
+Em 01/01/2027, ativamos a My Business Place Actions API no projeto aprovado
+do Perfil da Empresa. A consulta que retornava `403 SERVICE_DISABLED` passou
+a listar um link `DINING_RESERVATION` da própria casa (`MERCHANT`), com o
+mesmo endereço e parâmetros de `url_reservations`. Conferimos a leitura
+com o OAuth existente e preservamos o link público.
+
+Para repetir a conferência na raiz do workspace, use o PowerShell abaixo.
+O comando [lista os links de ação da ficha](https://developers.google.com/my-business/reference/placeactions/rest/v1/locations.placeActionLinks/list)
+e compara os de reserva com o atributo. Se houver diferença, confira o
+destino de “Encontrar mesa” no Maps e a tela de Agendamentos antes de editar.
+
+```powershell
+@'
+import sys
+sys.path.insert(0, "gestao/scripts/gbp")
+import gbp
+url = f"https://mybusinessplaceactions.googleapis.com/v1/{gbp.LOCAL}/placeActionLinks"
+links, _ = gbp.paginado(url, "placeActionLinks")
+reservas = [item for item in links if item.get("placeActionType") == "DINING_RESERVATION"]
+atributos = {v["uri"] for a in gbp.ler_atributos()
+             if a["name"].split("/")[-1] == "url_reservations" for v in a.get("uriValues", [])}
+print("Links de reserva:", len(reservas))
+for item in reservas:
+    print(item.get("providerType"), "igual ao atributo:", item.get("uri") in atributos)
+'@ | python -X utf8 -
+```
+
+A métrica "Agendamentos" do Desempenho conta
 só reservas feitas dentro do Google por parceiros integrados e continua em 0
 com link próprio; medir pelo portal (`google_maps`/`gbp_booking`). O destino do "Cardápio" (`url_menu`) usa o
 cardápio próprio com a atribuição do Perfil da Empresa:
