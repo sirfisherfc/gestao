@@ -1,5 +1,60 @@
 # Réveillon Sir 2027 | Disponibilidade e comunicação
 
+## Encerramento em 01/01/2027
+
+A festa terminou às 2h de Fortaleza. A [galeria da virada](https://www.sirfisher.com.br/reveillon/)
+reúne quatro fotos e o vídeo dos fogos, sem som. O endereço curto
+`/virada` leva à galeria e deixou de identificar a campanha antiga.
+O cardápio habitual e os códigos QR continuam válidos.
+
+### Plano de execução e conferência
+
+1. Conferir o fim das vendas na consulta pública e preservar o histórico
+   de reservas, pagamentos e recebimentos. O administrador encontra
+   a edição em **Eventos anteriores**. A portaria registra recebimentos.
+   Para contar presenças, seria preciso outro registro.
+2. Retirar os convites de compra das páginas em português e inglês e
+   do portal. Conferir links antigos, navegação, simulador e prévias de
+   compartilhamento. Os avisos de atendimento por ordem de chegada em
+   1º e 2/01 vencem na passagem para 03/01 em Fortaleza.
+3. Revisar com uma segunda pessoa ou IA. Testar no celular e no computador,
+   inclusive na data de corte. Publicar a galeria antes do portal para que
+   a foto dos fogos carregue no novo endereço.
+4. Atualizar o post do Perfil da Empresa e as respostas do Instagram no
+   [Jotform](JOTFORM.md). Conferir bio, destaques e legendas do perfil.
+   Em links compartilhados anteriormente, a prévia pode levar tempo para mudar.
+
+### Conferência dos canais em 01/01/2027
+
+O [post do Google](https://local.google.com/place?id=11176340545794629736&use=posts&lpsid=CIHM0ogKELGi-7vOnfjvCg)
+está ativo com o convite para a galeria. Os horários da ficha para 1º e
+2 de janeiro são das 9h às 23h. O endereço de reservas da ficha aponta
+para o portal comum. A consulta separada do serviço de agendamentos
+retornou 403.
+
+Conferi as duas legendas públicas do Instagram depois da edição. O
+[post de 28/12](https://www.instagram.com/p/Dhf_RvsIzGO/) agradece a
+quem veio e indica a galeria. O [carrossel de 17/11](https://www.instagram.com/p/Df2kLkMI9zA/)
+avisa que a festa acabou e corrige o contato da segunda imagem. A arte
+original permanece no post fixado. A sessão do Meta Business Suite permite
+editar a legenda e não apresentou comando para desafixar. A bio aponta para
+o site principal. Os quatro destaques visíveis são A Casa, Visite, Sabores
+e Drinks.
+
+### Como preparar outra edição
+
+Enquanto a casa não confirmar outra festa, mantenha a galeria. Se houver
+confirmação, siga o guia em `site/AGENTS.md` para divulgar o interesse pelo
+WhatsApp a partir de setembro. Só abra as vendas com data e preços aprovados
+e a configuração do portal conferida em `reservas/docs/reveillon.md`.
+Confira o mesmo ano, identificador e fuso nos dois projetos. Conserve a edição
+de 2027 com seus registros. Revise também as respostas de atendimento e os
+links nos canais externos a cada mudança de fase.
+
+## Histórico da campanha encerrada
+
+As orientações abaixo registram a operação de dezembro de 2026.
+
 **Controle manual desde a tarde de 29/12/2026.** O proprietário
 preferiu controlar a venda da última mesa pelo painel. O site destaca
 o bistrô para duas pessoas e encaminha ao mapa. A consulta das mesas

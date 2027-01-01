@@ -329,8 +329,7 @@ um dado indispensável, pergunte só por ele e adiante o que estiver confirmado.
 ### Ambiente
 
 **Tem música ao vivo?**
-> A programação depende da data. No Réveillon de 31/12/2026, a página oficial
-> informa DJ e cantor ao vivo. Para outro dia, a equipe confere a programação.
+> A programação depende da data. Para qual dia você pretende vir?
 > *(A resposta sobre dias comuns foi confirmada em 28/09/2026. A antiga
 > justificativa de proibição na Beira-Mar não tem fonte oficial nesta base.)*
 
@@ -374,9 +373,11 @@ um dado indispensável, pergunte só por ele e adiante o que estiver confirmado.
 > pouco antes do pedido. Se quiser, entregamos as alianças na mesa.
 
 **Réveillon.**
-> As informações do Réveillon estão em www.sirfisher.com.br/reveillon/.
-> A página leva à consulta e à pré-reserva de mesas. Para dúvidas sobre a
-> proposta e o pagamento, fale no WhatsApp (85) 98854-4274.
+> O Réveillon Sir 2027 já aconteceu. Ainda não há anúncio da próxima edição.
+> Veja como foi a festa em https://www.sirfisher.com.br/reveillon/
+>
+> Para tratar de uma reserva ou de um pagamento daquela noite, fale com a
+> equipe em https://www.sirfisher.com.br/whatsapp/
 
 ### Outros
 

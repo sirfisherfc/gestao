@@ -1,5 +1,27 @@
 # Atendimento ativo no Jotform
 
+## Após a virada de 2027
+
+Em 01/01/2027, no agente Sir Fisher vinculado ao Instagram `@sirfisherfc`,
+revisei as nove fontes e alterei seis. Atualizei três das dez instruções de
+conversa, duas ações existentes e cinco das 21 respostas. Confira os textos
+em [Conhecimento](CONHECIMENTO.md). As orientações de dezembro abaixo
+documentam o atendimento anterior.
+
+Para perguntas sobre a festa, informe que a edição terminou. O endereço
+https://www.sirfisher.com.br/reveillon/ mostra fotos e vídeo. A equipe
+cuida de pagamentos e reservas anteriores pelo WhatsApp oficial. A casa
+ainda não anunciou a próxima edição. A pergunta de preço sem contexto
+pede que a pessoa identifique o item do cardápio ou o evento.
+
+Na prévia do Instagram, o agente sugeriu o portal para 02/01/2027 mesmo
+com a exceção registrada nas fontes. Acrescentei uma ação específica
+para visitas em 1º e 2/01/2027, totalizando 27 ações. O novo teste de
+02/01 informou atendimento das 9h às 23h, por ordem de chegada, sem reserva.
+O teste de 10/01 indicou o portal comum. A exceção usa o ano de 2027 e
+só se aplica àquelas duas datas. Confira as condições antes de outro ano.
+Os testes usaram sessões da prévia, sem envio a clientes.
+
 ## Consulta do mapa a partir de 29/12/2026
 
 A equipe controla a venda da última mesa pelo painel. O site indica

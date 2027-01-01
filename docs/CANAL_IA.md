@@ -2987,3 +2987,13 @@ na raiz, junto com a prévia e a simulação no soldado. O QR aponta para
 das luvas, o endereço e a leitura digital em 16 escalas. Testar no papel
 antes de fixar. O cardápio permanente segue intacto. No repositório,
 só este registro de entrega.
+
+## 2027-01-01 · Codex · Encerramento do Réveillon Sir 2027
+
+Site `d674cd7` e reservas `b9e6305` publicados. Conferi em produção a
+galeria com vídeo, o atalho, as páginas em português e inglês, o portal
+antigo e Eventos anteriores no painel. Função event-quote v82 ativa.
+O arquivo restringe a edição pela interface. Banco e papéis preservados.
+Google, duas legendas e atendimento no Jotform atualizados. O carrossel
+de novembro continua fixado. Veja o [plano e a conferência dos canais](instagram-atendimento/REVEILLON_2027.md).
+As alterações locais de escalas ficaram separadas.
