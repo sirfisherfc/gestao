@@ -713,7 +713,15 @@ no repositório.
   `fato_financeiro`, mas deixam de ser descartadas antes de comprovar a
   integridade do arquivo; ausência, valor inválido ou diferença rejeitam a
   carga inteira nos caminhos web e Python.
-- Na importação web, `private.parse_bb` ainda reconstrói o saldo BB pela mesma
+- Desde a migration `20270101174141_bb_detalhes_reexportacao.sql`, o painel
+  e a gravação por Python usam `private.parse_bb` para reconhecer uma
+  reexportação em que o BB preencheu o campo Detalhes. A função reaproveita
+  a chave existente quando só uma versão tem detalhes e há um único par na
+  conta BB ativa com a mesma data, lançamento, documento numérico diferente
+  de zero e valor com sinal. O histórico permanece como foi importado.
+  Se o arquivo só contém o saldo anterior, a mensagem orienta baixar
+  outro extrato quando houver movimentos.
+- Antes de gravar, `private.parse_bb` ainda reconstrói o saldo BB pela mesma
   âncora usada no painel, soma somente os hashes novos do arquivo e compara o
   resultado ao `S A L D O` do extrato. A carga é rejeitada antes do `INSERT` se
   o arquivo fechar internamente, mas divergir do saldo que o painel exibiria.

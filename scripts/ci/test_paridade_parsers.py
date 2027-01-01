@@ -40,6 +40,7 @@ IMPORT_DIR = ROOT / "scripts" / "importacao"
 MIGRATIONS_DIR = ROOT / "supabase" / "migrations"
 SETUP_FIXTURE = ROOT / "scripts" / "ci" / "fixtures" / "paridade_parsers_setup.sql"
 PARSER_FIX_MIGRATION = "20260906040000_parsers_web_paridade_python_pg15.sql"
+BB_DETAILS_MIGRATION = "20270101174141_bb_detalhes_reexportacao.sql"
 DISPOSABLE_ENV = "PARSER_PARITY_DISPOSABLE"
 DISPOSABLE_DATABASE = re.compile(r"^sirfisher_[a-z0-9_]*_test$")
 FUNCTION_NAME = re.compile(r"^private\.parse_[a-z_]+$")
@@ -88,7 +89,7 @@ def _assert_no_newer_parser_definition() -> None:
         "create or replace function private.parse_bs_cash",
     )
     for path in sorted(MIGRATIONS_DIR.glob("*.sql")):
-        if path.name <= PARSER_FIX_MIGRATION:
+        if path.name <= PARSER_FIX_MIGRATION or path.name == BB_DETAILS_MIGRATION:
             continue
         sql = path.read_text(encoding="utf-8-sig").lower()
         if any(token in sql for token in tracked):
@@ -152,6 +153,8 @@ def _bootstrap_statements() -> list[str]:
         bb_bs_parsers,
         bb_current_parser,
         parity_fix_body,
+        _sql_between(_read_migration(BB_DETAILS_MIGRATION),
+                     "create or replace function private.parse_bb", "commit;", BB_DETAILS_MIGRATION),
     ]
 
 
@@ -867,6 +870,59 @@ def test_bb(conn, directory: Path, module) -> None:
     print("  [OK] BB: linhas, saldos ignorados, datas, valores, hashes e rejeicoes")
 
 
+def test_bb_reexportacao(conn, directory: Path, module) -> None:
+    """Exercita o histórico somente no banco local, com rollback ao final."""
+    _assert_disposable_target(conn)
+    abertura = {"Data": "01/01/2000", "Lançamento": "Saldo Anterior", "Valor": "100,00 C"}
+    debito = {"Data": "02/01/2000", "Lançamento": "Débito", "N° documento": "123",
+              "Valor": "10,00 D", "Detalhes": "Complemento"}
+    credito = {"Data": "03/01/2000", "Lançamento": "Crédito", "N° documento": "456",
+               "Valor": "5,00 C"}
+    fim = {"Data": "03/01/2000", "Lançamento": "S A L D O", "Valor": "95,00 C"}
+    extrato = [abertura, debito, credito, fim]
+
+    def analisar(rows):
+        return _sql_parse(conn, "private.parse_bb", rows)
+
+    with conn.cursor() as cur:
+        cur.execute("begin")
+        try:
+            cur.execute("insert into public.fonte_financeira values ('bb', true, 1)")
+            cur.execute("insert into public.saldo_inicial values ('bb', 100, '2000-01-01')")
+            cur.execute("insert into public.raw_bb values "
+                        "(1, '2000-01-02', 'Débito', '123', null, -10, 'anterior')")
+            path, payload = _write_csv_fixture(
+                directory, "bb-reexportado", module, extrato, delimiter=",", encoding="latin-1"
+            )
+            registros, _, _ = _python_parse(module, path)
+            python = module.conferir_no_painel(cur, registros)
+            previa = analisar(payload)
+            chaves = [r["dedup_hash"] for r in previa if not r["ignorar"]]
+            assert not any(r["motivo"] for r in previa)
+            assert chaves == [r["dedup_hash"] for r in python]
+            assert chaves[0] == "anterior" and chaves[1] != "anterior"
+            assert "apenas o saldo anterior" in analisar([abertura])[0]["motivo"]
+
+            for doc in ("", "000", "124"):
+                alterado = {**debito, "N° documento": doc}
+                cur.execute("update public.raw_bb set n_documento=%s", (doc or None,))
+                teste = debito if doc == "124" else alterado
+                assert "reconstruído" in analisar([abertura, teste, credito, fim])[0]["motivo"]
+            cur.execute("update public.raw_bb set n_documento='123', detalhes='Outra descrição'")
+            assert "reconstruído" in analisar(extrato)[0]["motivo"]
+            sem_detalhes = {**debito, "Detalhes": ""}
+            assert analisar([abertura, sem_detalhes, credito, fim])[1]["dedup_hash"] == "anterior"
+            cur.execute("update public.raw_bb set detalhes=null")
+            duplo = analisar([abertura, debito, sem_detalhes, {**fim, "Valor": "80,00 C"}])
+            assert all(r["dedup_hash"] != "anterior" for r in duplo)
+            cur.execute("insert into public.raw_bb values "
+                        "(1, '2000-01-02', 'Débito', '123', 'Outro', -10, 'segundo')")
+            assert analisar(extrato)[1]["dedup_hash"] not in {"anterior", "segundo"}
+        finally:
+            cur.execute("rollback")
+    print("  [OK] BB: reexportação, saldo, documentos ambíguos e extrato sem movimentos")
+
+
 def test_bs_cash(conn, directory: Path, module) -> None:
     valid = [
         {
@@ -948,6 +1004,8 @@ def main() -> None:
             test_stone_vendas(conn, directory, modules["stone_vendas"])
             test_stone_recebiveis(conn, directory, modules["stone_recebiveis"])
             test_bb(conn, directory, modules["bb"])
+            if os.environ.get(DISPOSABLE_ENV) == "1":
+                test_bb_reexportacao(conn, directory, modules["bb"])
             test_bs_cash(conn, directory, modules["bs_cash"])
     finally:
         conn.close()

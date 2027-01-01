@@ -283,6 +283,7 @@ def importar_registros(
     page_size: int = 500,
     fonte_chave: str | None = None,
     conta_obrigatoria: bool = True,
+    preparar_registros: Callable | None = None,
 ) -> ResultadoImportacao:
     _validar_sql_estatico(tabela, colunas, conflito)
     if not registros:
@@ -310,6 +311,8 @@ def importar_registros(
             conta_obrigatoria=conta_obrigatoria,
         )
 
+        if preparar_registros is not None:
+            registros = preparar_registros(cur, registros)
         valores = [list(montar_linha(registro, conta_id)) for registro in registros]
         sql = (
             f"insert into {tabela} ({', '.join(colunas)}) values %s "

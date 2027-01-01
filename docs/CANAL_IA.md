@@ -3006,3 +3006,12 @@ débito já registrado. O painel usa esse campo para reconhecer repetições.
 Na simulação com o campo vazio como antes, o saldo fechou e sobraram
 quatro movimentos novos. A importação aguarda ajuste na identificação
 de duplicatas. Apenas este registro mudou. Sem gravação no banco.
+
+## 2027-01-01 · Codex · Reexportação do BB com detalhes preenchidos
+
+Apliquei a migration `20270101174141` no portal. O painel e a gravação
+por Python usam a mesma conferência. O extrato com apenas o saldo anterior
+ganhou uma mensagem específica. Atualizei o guia da importação e o schema.
+Testei a paridade no PostgreSQL local, inclusive documentos repetidos.
+Na conferência em produção, dezembro fechou com quatro movimentos novos.
+O usuário ainda precisa confirmar a importação. Histórico preservado.

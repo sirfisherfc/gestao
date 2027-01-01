@@ -2,11 +2,13 @@
 """Importa extrato do Banco do Brasil com validação antes da transação."""
 
 import hashlib
+import json
 import sys
 from collections import Counter
 
 from importacao_core import (
     Rejeicao,
+    ValidacaoErro,
     abrir_csv_validado,
     adicionar_rejeicao,
     atualizar_painel,
@@ -46,8 +48,16 @@ def parse_valor_bb(valor_raw):
     return sinal * abs(numero) if numero else 0.0
 
 
+class ExtratoBB(list):
+    """Guarda também as linhas de saldo para a conferência na transação."""
+
+    def __init__(self):
+        super().__init__()
+        self.linhas_csv = []
+
+
 def ler_csv(caminho, opcoes):
-    registros = []
+    registros = ExtratoBB()
     rejeicoes: list[Rejeicao] = []
     saldos_anteriores = []
     saldos_finais = []
@@ -61,6 +71,7 @@ def ler_csv(caminho, opcoes):
         cabecalhos_obrigatorios=CABECALHOS,
     ) as reader:
         for row in reader:
+            registros.linhas_csv.append(row)
             total += 1
             lancamento = campo(row, "Lançamento")
             if lancamento in LINHAS_NAO_TRANSACAO:
@@ -117,7 +128,11 @@ def ler_csv(caminho, opcoes):
             })
 
     motivos_saldo = []
-    if len(saldos_anteriores) != 1 or len(saldos_finais) != 1:
+    if total == 1 and saldos_anteriores and saldos_anteriores[0] is not None:
+        motivos_saldo.append(
+            "o extrato traz apenas o saldo anterior. Baixe outro CSV quando houver movimentações."
+        )
+    elif len(saldos_anteriores) != 1 or len(saldos_finais) != 1:
         motivos_saldo.append(
             "extrato deve conter exatamente um Saldo Anterior e um S A L D O"
         )
@@ -155,6 +170,24 @@ def resumo(registros, ignoradas):
     )
 
 
+def conferir_no_painel(cur, registros):
+    # Usa o mesmo extrato e o mesmo histórico da prévia web. A chave
+    # de uma reexportação pode depender de detalhes já salvos no painel.
+    cur.execute(
+        "select ignorar, motivo, dedup_hash from private.parse_bb(%s::jsonb) order by linha",
+        (json.dumps(registros.linhas_csv),),
+    )
+    hashes = []
+    for ignorar, motivo, chave in cur.fetchall():
+        if motivo:
+            raise ValidacaoErro(motivo)
+        if not ignorar:
+            hashes.append(chave)
+    if len(hashes) != len(registros):
+        raise ValidacaoErro("A quantidade de movimentos do BB diverge da prévia do painel.")
+    return [dict(item, dedup_hash=chave) for item, chave in zip(registros, hashes)]
+
+
 def gravar(registros, periodo):
     return importar_registros(
         registros=registros,
@@ -167,6 +200,7 @@ def gravar(registros, periodo):
         fonte_log="Extrato BB",
         periodo=periodo,
         fonte_chave="bb",
+        preparar_registros=conferir_no_painel,
     )
 
 

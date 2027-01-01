@@ -25,7 +25,17 @@ create table if not exists public.saldo_inicial (
 );
 
 create table if not exists public.raw_bb (
+  conta_id integer,
   data date,
+  lancamento text,
+  n_documento text,
+  detalhes text,
   valor numeric,
-  dedup_hash text
+  dedup_hash text unique
+);
+
+create table if not exists public.fonte_financeira (
+  chave text,
+  ativa boolean,
+  conta_id integer
 );

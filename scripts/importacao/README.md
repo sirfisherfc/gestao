@@ -22,7 +22,13 @@
 > A mesma migration tornou obrigatória a reconciliação interna do arquivo:
 > `Saldo Anterior + movimentos = S A L D O`. Se faltar uma das duas linhas ou
 > a conta não fechar, nenhuma linha é gravada.
-> Na importação web, o saldo final também é comparado ao saldo BB que o painel
+> Desde a migration `20270101174141`, o painel e o Python consultam
+> `private.parse_bb` antes de gravar. Se o BB preencher Detalhes depois,
+> a função reconhece a chave anterior quando a data, o lançamento, o valor
+> e o documento numérico diferente de zero identificam um único par na
+> conta ativa. Uma das versões precisa ter Detalhes vazio. O modo
+> `--dry-run` do Python continua local e valida apenas o arquivo.
+> Na gravação, o saldo final também é comparado ao saldo BB que o painel
 > terá após incorporar somente as linhas realmente novas. Essa segunda prova
 > vale para períodos posteriores ao saldo-base cadastrado no sistema.
 
