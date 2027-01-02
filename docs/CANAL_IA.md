@@ -3081,3 +3081,13 @@ autorizado. A assistente virtual confirmou que a equipe avisará no WhatsApp
 quando voltar. A transferência e a retirada do acesso antigo seguem
 pendentes. Retomar o mesmo atendimento conforme o
 [handoff da seleção](HANDOFF_RECRUTAMENTO.md). Só documentação, sem migração.
+
+## 2027-01-02 · Codex · Vaga no Engenha
+
+Publiquei a vaga 402347 com custo zero. Conferi salário, benefícios e o
+botão de candidatura sem login. Validei os 34 canais e os 114 endereços
+da planilha local. O Outlook recebeu os dois avisos no Lixo Eletrônico.
+Movi ambos para a entrada e salvei o remetente verificado nos contatos.
+A inclusão direta na lista de confiáveis aguarda o login do restaurante.
+Detalhes no [handoff da seleção](HANDOFF_RECRUTAMENTO.md). Só documentação,
+sem migração.

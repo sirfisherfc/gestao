@@ -51,6 +51,7 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Canal | Conferência e próxima ação |
 | --- | --- |
 | Sir Fisher | Página geral e página da função publicadas. Manter o rodapé. |
+| [Engenha 402347](https://engenha.com/vagas/402347/auxiliar-de-cozinha) | Publicada e conferida sem login. A candidatura fica no portal. Conferir o painel e a entrega dos avisos conforme a seção Engenha. |
 | Huork 178512 | Salvei o link da vaga com origem `huork` no campo de candidatura externa. O painel confirmou nova análise. A candidatura agora segue para o site. |
 | VagasJobs 216209 | Salvei e reli a URL da vaga e a do perfil com origem `vagasjobs`. O portal confirmou a edição. Conferir os dois destinos após análise. |
 | Doit 98294 | A prévia em revisão exibe a URL com origem `doit` como texto. Preservar a candidatura pelo e-mail informado. Conferir a versão pública. |
@@ -60,9 +61,41 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
-Os 34 canais incluem 4 publicações conferidas, 11 envios em análise,
-4 rascunhos, 9 bloqueios e 6 descartes. Os quatro modelos sociais da aba
+Os 34 canais incluem 5 publicações conferidas, 11 envios em análise,
+4 rascunhos, 8 bloqueios e 6 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Engenha
+
+Em 02/01/2027 publiquei a vaga 402347 a R$ 0. Na consulta sem login,
+conferi os R$ 1.800 mais bonificação, a escala 5x2, os sete benefícios
+e a entrada por Google ou e-mail ao clicar em Candidatar-se. O telefone
+do restaurante fica no cadastro por autorização específica do proprietário.
+O número não apareceu na página pública. Falta verificar a exibição para
+candidatos conectados.
+
+O portal recusou a URL na descrição. Salvei e reli o site no perfil com
+`utm_source=engenha`, `utm_medium=referral` e `utm_campaign=recrutamento`.
+Retirei `utm_content` desse campo para respeitar o limite de 100 caracteres.
+Abri o destino e conferi a campanha e o link Trabalhe conosco. A exibição
+do link do perfil para candidatos ainda precisa de confirmação.
+
+O Engenha exige um domínio próprio e envia as candidaturas ao e-mail de
+login. O proprietário autorizou a caixa institucional para esse fim.
+O Outlook do restaurante ficou como contato da seleção. Os dois avisos
+de cadastro chegaram ao Outlook em 11 segundos cada, no Lixo Eletrônico.
+Conferi o remetente e a autenticação de ambos e movi as mensagens para
+a Caixa de Entrada. Salvei o único remetente verificado nos contatos do
+Outlook do restaurante e conferi a inclusão. A Microsoft pediu a chave
+de acesso no navegador. Após o login, incluir apenas esse endereço na
+[lista de remetentes confiáveis](https://support.microsoft.com/pt-br/outlook/safe-senders-in-outlook-com)
+e conferir o resultado. Acompanhar a vaga no painel e conferir a primeira
+candidatura real nas duas caixas. O registro local traz os endereços.
+
+Os [termos empresariais](https://engenha.com/empresas/termos-de-uso) preveem
+anúncio e consulta de currículos gratuitos. O painel indicou 90 dias até
+a expiração. Conferir os alertas de renovação a partir de 22/01/2027
+e encerrar o anúncio quando a seleção terminar.
 
 ## Catho, troca de administrador em andamento
 
