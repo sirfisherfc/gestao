@@ -180,6 +180,18 @@ ao serviço atual as promessas de mascaramento ou retenção do piloto.
   Ausência de dados retorna indisponível e ausência de regra retorna valor
   pendente. Evitar interpretar campo zero como acordo com a equipe.
 
+## Recrutamento
+
+- Antes de anunciar, conferir [o registro da seleção](docs/HANDOFF_RECRUTAMENTO.md)
+  e a situação nos painéis. Atualizar o anúncio existente quando possível.
+- Em canais gratuitos que aceitem links externos, usar o site institucional
+  no perfil, a página específica na candidatura e `/vagas/` na divulgação
+  geral. Marcar a origem conforme `site/tools/analytics/README.md`, seção
+  Recrutamento. Manter os links internos do site sem parâmetros.
+- Conferir o endereço público após aprovação. Distinguir link salvo, clique
+  para abrir o e-mail e currículo recebido. Registrar o resultado no handoff
+  sem dados de candidatos ou links privados.
+
 ## Front-end
 
 - Manter compatibilidade com hospedagem estática no GitHub Pages.

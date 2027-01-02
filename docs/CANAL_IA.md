@@ -3062,3 +3062,14 @@ Testei a edição com dados fictícios, a impressão A4 e o uso no celular.
 A vaga pública informa 1h de intervalo. Conferir esse ponto ao definir o
 turno da contratação. Ao encerrar a vaga, manter a página geral `/vagas/`
 e o link do rodapé, publicados no site em `a376247`.
+
+## 2027-01-02 · Codex · Origem das visitas de recrutamento
+
+Registrei o padrão em `AGENTS.md` e a rodada em
+[Recrutamento](HANDOFF_RECRUTAMENTO.md). Publiquei `site@da12965` e
+conferi no domínio oficial a visualização e o clique para abrir o e-mail.
+Validei os 114 destinos da planilha local e do arquivo de links.
+Huork e VagasJobs salvaram as URLs identificadas. Conferir as páginas
+após aprovação, a descrição no Doit e o perfil do ContratadoAKI. Aguardar
+as respostas do Radar de Empregos e do Vagas na Região. As páginas de vagas
+continuam sem publicidade. Em gestão, só documentação, sem migração.

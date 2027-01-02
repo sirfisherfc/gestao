@@ -1,0 +1,95 @@
+# Recrutamento do Sir Fisher
+
+Atualização de 02/01/2027, Fortaleza. O orçamento de divulgação é R$ 0.
+O controle local da rodada está em `outputs/recrutamento-2140944f/` na raiz
+do workspace. Consultar `Recrutamento-e-links.xlsx`, abas Canais e Links,
+e copiar os endereços de `Links-para-copiar.txt`.
+
+## Antes da próxima divulgação
+
+1. Conferir o painel de cada portal. Atualizar o cadastro existente e
+   preservar candidaturas. Verificar se parceiros já replicaram a vaga.
+2. Usar a conta do restaurante. O telefone fica restrito ao cadastro
+   privado. Conferir a gratuidade do anúncio e do acesso aos candidatos.
+   Dispensar crédito, promoção, teste com renovação e destaque pago.
+3. Onde o portal permitir, preencher o site do perfil, o endereço da
+   candidatura ou a página geral conforme o destino abaixo. Manter o
+   fluxo interno se o portal exigir. Preservar o salário visível.
+4. Registrar separadamente o que o painel salvou e o que um candidato
+   consegue acessar. Depois de aprovado, abrir a página pública e verificar
+   se há um link clicável, se os parâmetros chegaram ao destino e se
+   o botão de e-mail abre a candidatura certa. Não enviar currículo de teste.
+
+| Uso | Destino | `utm_content` |
+| --- | --- | --- |
+| Perfil da empresa | https://www.sirfisher.com.br/ | `perfil` |
+| Divulgação geral | https://www.sirfisher.com.br/vagas/ | `vagas` |
+| Candidatura atual | https://www.sirfisher.com.br/vagas/auxiliar-de-cozinha/ | `auxiliar_de_cozinha` |
+
+Usar `utm_source` com o identificador do canal, `utm_medium=referral`
+para portais, `social` para redes e `email` para divulgação por e-mail.
+A campanha é `utm_campaign=recrutamento`. Nunca colocar dados de pessoas
+nos parâmetros. Em páginas internas, sitemap e endereço canônico, manter
+o caminho limpo. Antes de divulgar outra função ou usar novo portal,
+atualizar a lista permitida em `site/assets/js/vagas-analytics.js` e testar
+conforme `site/tools/analytics/README.md`, seção Recrutamento.
+
+## Situação da rodada
+
+Há uma vaga CLT de Auxiliar de Cozinha no Meireles. As demais funções
+recebem currículos para seleções futuras. A oferta divulgada tem fixo
+de R$ 1.800 e bonificação, escala 5x2 com duas folgas consecutivas e
+uma hora de intervalo. A experiência é opcional. Conferir o piso da
+unidade com a contabilidade e o intervalo efetivo ao definir o turno.
+
+Benefícios confirmados para esta vaga incluem vale-alimentação e 13º do
+vale sem desconto, vale-transporte, plano odontológico, desconto de 30%
+no consumo no Sir Fisher, vale-presente de aniversário e plano de carreira.
+Não anunciar vale-refeição. Preservar o registro digital pelo Ponto
+Colaborador, banco de horas e adicional noturno quando aplicável.
+
+| Canal | Conferência e próxima ação |
+| --- | --- |
+| Sir Fisher | Página geral e página da função publicadas. Manter o rodapé. |
+| Huork 178512 | Salvei o link da vaga com origem `huork` no campo de candidatura externa. O painel confirmou nova análise. A candidatura agora segue para o site. |
+| VagasJobs 216209 | Salvei e reli a URL da vaga e a do perfil com origem `vagasjobs`. O portal confirmou a edição. Conferir os dois destinos após análise. |
+| Doit 98294 | A prévia em revisão exibe a URL com origem `doit` como texto. Preservar a candidatura pelo e-mail informado. Conferir a versão pública. |
+| ContratadoAKI | O perfil salvou a URL institucional com origem `contratadoaki` na seção Sobre. A visibilidade pública do perfil ainda requer confirmação. O portal remove URLs da vaga. Preservar a candidatura interna e as atividades corrigidas. |
+| Radar de Empregos e Vagas na Região 86 | Ambos receberam pedidos de ajuste pelos formulários de contato. Até confirmação, considerar as URLs originais sem parâmetros. Verificar os botões após aprovação. Acompanhar o pedido 86 pelo cofre do Windows do PC de cadastro. |
+| Indeed e Catho | Manter a candidatura interna gratuita. O Indeed exige habilitação para o envio externo. Na Catho, o perfil depende do administrador. |
+| Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
+| Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
+
+Os 34 canais incluem 4 publicações conferidas, 11 envios em análise,
+4 rascunhos, 9 bloqueios e 6 descartes. Os quatro modelos sociais da aba
+Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Como medir
+
+A medição começou nas duas páginas de recrutamento em 02/01/2027 com
+`site@da12965`. A ausência de dados anteriores nessas páginas não permite
+inferir quantas visitas ocorreram. Os testes de produção interceptaram
+as requisições. Eles não devem ser somados ao tráfego real.
+
+- No GA4, filtrar a campanha da sessão por `recrutamento`. Comparar a
+  origem e a mídia da sessão. Separar os caminhos iniciados por `/vagas/`
+  das visitas à página inicial. Conferir também as referências sem UTM.
+- `page_view` registra a visualização e `clique_curriculo` a tentativa
+  de abrir o e-mail. Contar os currículos pela caixa de entrada e pelos
+  portais, conferindo duplicados. Não atribuir uma candidatura a um portal
+  por suposição. As páginas de recrutamento não carregam pixels de anúncios.
+- No Search Console, consultar Links externos por página e por domínio.
+  O relatório traz uma amostra. Registrar apenas links verificados.
+  A referência vista em 01/01 foi de 120 links externos no domínio, sem
+  página de recrutamento entre as páginas vinculadas exibidas.
+- Consultar o Lixo Eletrônico. Já houve aviso de candidatura ali.
+  O Outlook restringiu envios após uma sequência de mensagens. A causa
+  específica ficou sem confirmação. Priorizar formulários, evitar disparos
+  em sequência e revisar os rascunhos antes de qualquer novo envio.
+
+## Encerramento
+
+Pedir baixa nos portais e conferir o resultado. Retirar o anúncio da função,
+o JobPosting, a opção da vaga aberta e as referências no sitemap e no
+`llms.txt`. Preservar a página geral, o envio espontâneo e os links do
+rodapé. Atualizar a planilha e este registro.
