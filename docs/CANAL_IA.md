@@ -3100,3 +3100,11 @@ sem login, incluindo o destino do botão de e-mail. Aguardar aprovação
 para conferir a busca em Fortaleza. Atualizei o [handoff](HANDOFF_RECRUTAMENTO.md)
 e validei os 34 canais e 114 endereços da planilha local. Só documentação,
 sem migração.
+
+## 2027-01-02 · Codex · Unifor, Anuncy e Portal de Vagas
+
+Enviei a vaga à Unifor e conferi a mensagem em Enviados. O Anuncy ainda
+mostra a vaga em análise. O Portal de Vagas precisa confirmar a gratuidade
+antes do envio da vaga. Registrei as pendências no
+[handoff](HANDOFF_RECRUTAMENTO.md) e validei os 34 canais e 114 links
+da planilha local. Só documentação, sem migração.

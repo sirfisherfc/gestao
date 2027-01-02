@@ -51,6 +51,8 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Canal | Conferência e próxima ação |
 | --- | --- |
 | Sir Fisher | Página geral e página da função publicadas. Manter o rodapé. |
+| [Unifor Carreiras](https://unifor.br/carreiras/empresas) | Enviei a vaga completa à central em 02/01 às 00h58. Aguardar a confirmação da divulgação gratuita com o salário visível. |
+| [Portal de Vagas](https://portaldevagas.com/empresas/) | Consulta enviada em 01/01 às 22h40. Aguardar confirmação de custo zero para anunciar e receber candidaturas, contato direto e salário visível. |
 | [Anuncy 1133286](https://anuncy.com/anuncio/971117-202701012256-auxiliar-de-cozinha-no-sir-fisher-em-meireles-fortaleza-ce) | Reenviei o mesmo anúncio grátis. A prévia abre sem login e o botão Enviar e-mail aponta para a seleção. Conferir a busca em Fortaleza após a aprovação. |
 | [Engenha 402347](https://engenha.com/vagas/402347/auxiliar-de-cozinha) | Publicada e conferida sem login. A candidatura fica no portal. Conferir o painel e a entrega dos avisos conforme a seção Engenha. |
 | Huork 178512 | Salvei o link da vaga com origem `huork` no campo de candidatura externa. O painel confirmou nova análise. A candidatura agora segue para o site. |
@@ -62,9 +64,24 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
-Os 34 canais incluem 5 publicações conferidas, 12 envios em análise,
-4 rascunhos, 7 bloqueios e 6 descartes. Os quatro modelos sociais da aba
+Os 34 canais incluem 5 publicações conferidas, 13 envios em análise,
+4 rascunhos, 6 bloqueios e 6 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Unifor e Portal de Vagas
+
+Conferi a cópia do anúncio enviado à Unifor no Outlook do restaurante.
+Testei o link de origem `unifor` e o destino do botão de candidatura.
+O cadastro da universidade exige CPF do responsável e telefone comercial.
+Pedi orientação à central sobre a validação e o sigilo dos dados.
+Se a universidade exigir cadastro, reservar a identificação pessoal
+ao responsável. Confirmar a publicação antes de contar a vaga como ativa.
+
+No Portal de Vagas, enviei apenas a consulta. A página para empresas
+não informa o preço. O [atendimento](https://portaldevagas.com/contato/)
+indica prazo médio de até dois dias úteis. Conferir a resposta em 05/01,
+inclusive no Lixo Eletrônico. Se necessário, retomar o mesmo e-mail.
+A planilha local contém os links das duas mensagens na aba Canais.
 
 ## Anuncy
 
