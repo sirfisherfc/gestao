@@ -3126,3 +3126,12 @@ divulgação do Conekta X, a regularização do Infochance e as respostas já
 solicitadas. Na Catho, a vaga está em verificação e a troca de administrador
 continua pendente. Site publicado em `f1d7d3d`. Neste projeto, apenas
 documentação, sem migração ou mudança na aplicação.
+
+## 2027-01-02 · Codex · Cadastro no Infojobs
+
+Atualizei o [handoff](HANDOFF_RECRUTAMENTO.md) e o controle local.
+O Infojobs verifica a empresa. O painel voltou à validação após duas
+tentativas de concluir a vaga. A busca pública não mostrou o anúncio.
+O proprietário preferiu aguardar sem acionar o suporte. Conferir o painel
+antes de reenviar. Validei os 37 canais e 123 links na planilha.
+A mudança no repositório é documental, sem migração ou implantação.

@@ -72,7 +72,7 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
 Os 37 canais incluem 9 publicações conferidas, 12 envios em análise,
-2 rascunhos, 10 bloqueios e 4 descartes. Os quatro modelos sociais da aba
+1 rascunho, 11 bloqueios e 4 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
 
 O proprietário autorizou o telefone comercial também no Arroba,
@@ -87,10 +87,20 @@ Sine Municipal, Senac, Unifametro, Empregue.me, Abrasel, Arroba ou Visagio.
 
 ## Canais que dependem da equipe
 
-- [Infojobs](https://www.infojobs.com.br/anunciar-vaga-de-emprego-gratis.aspx).
-  A equipe autorizada pode usar `Infojobs-para-copiar.txt` na pasta local
-  da seleção. Verificar se já há uma cópia da vaga. Publicar manualmente
-  com o salário visível, custo zero e candidatura interna. Conferir os
+- [Infojobs](https://www.infojobs.com.br/Companies/Vacancy/List.aspx).
+  Em 02/01 confirmei o Plano Livre e a validação do e-mail e do celular.
+  A empresa está em [verificação](https://supportcenter.infojobs.com.br/hc/pt-br/articles/41245591622801-Como-fa%C3%A7o-para-cadastrar-minha-empresa-no-site).
+  O portal salvou o perfil com o link institucional marcado com
+  `utm_source=infojobs`. Conferir se o link aparece no perfil público.
+  O formulário da vaga exigiu escolaridade. Selecionei ensino fundamental,
+  o menor nível disponível. Mantive o salário visível e os sete benefícios.
+  Nas duas tentativas de concluir, o painel voltou à validação já feita,
+  sem protocolo. A busca pública por Sir Fisher não mostrou a vaga.
+  O proprietário preferiu aguardar a validação sem acionar o suporte.
+  Antes de qualquer reenvio, conferir se o painel registrou a vaga
+  e se há duplicidade. Usar `Infojobs-para-copiar.txt` apenas se necessário.
+  O plano permite três anúncios por mês e contato com os primeiros 15
+  inscritos por vaga. Consultar os
   [limites gratuitos](https://supportcenter.infojobs.com.br/hc/pt-br/articles/41245646772241-O-Infojobs-%C3%A9-gratuito-para-empresas)
   e os [termos para empresas](https://www.infojobs.com.br/legal/aviso-legal-para-empresas__15726.aspx).
 - Grupos locais. Usar `Grupos-para-copiar.txt` onde a moderação permitir
