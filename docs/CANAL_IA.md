@@ -3073,3 +3073,11 @@ Huork e VagasJobs salvaram as URLs identificadas. Conferir as páginas
 após aprovação, a descrição no Doit e o perfil do ContratadoAKI. Aguardar
 as respostas do Radar de Empregos e do Vagas na Região. As páginas de vagas
 continuam sem publicidade. Em gestão, só documentação, sem migração.
+
+## 2027-01-02 · Codex · Administração da Catho
+
+Conferi o bloqueio no painel e pedi a regularização à Catho pelo canal
+autorizado. A assistente virtual confirmou que a equipe avisará no WhatsApp
+quando voltar. A transferência e a retirada do acesso antigo seguem
+pendentes. Retomar o mesmo atendimento conforme o
+[handoff da seleção](HANDOFF_RECRUTAMENTO.md). Só documentação, sem migração.

@@ -56,13 +56,36 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Doit 98294 | A prévia em revisão exibe a URL com origem `doit` como texto. Preservar a candidatura pelo e-mail informado. Conferir a versão pública. |
 | ContratadoAKI | O perfil salvou a URL institucional com origem `contratadoaki` na seção Sobre. A visibilidade pública do perfil ainda requer confirmação. O portal remove URLs da vaga. Preservar a candidatura interna e as atividades corrigidas. |
 | Radar de Empregos e Vagas na Região 86 | Ambos receberam pedidos de ajuste pelos formulários de contato. Até confirmação, considerar as URLs originais sem parâmetros. Verificar os botões após aprovação. Acompanhar o pedido 86 pelo cofre do Windows do PC de cadastro. |
-| Indeed e Catho | Manter a candidatura interna gratuita. O Indeed exige habilitação para o envio externo. Na Catho, o perfil depende do administrador. |
+| Indeed e Catho | Manter a candidatura interna gratuita. O Indeed exige habilitação para o envio externo. Na Catho, acompanhar a transferência da administração conforme o registro abaixo. |
 | Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
 Os 34 canais incluem 4 publicações conferidas, 11 envios em análise,
 4 rascunhos, 9 bloqueios e 6 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Catho, troca de administrador em andamento
+
+Em 02/01/2027 o painel mostrava o perfil da empresa em inspeção. A opção
+Gestão de usuários retornou à página inicial. O antigo administrador saiu da
+empresa. O proprietário autorizou o contato pelo WhatsApp conectado.
+
+Às 00h20, solicitei pelo [atendimento oficial da Catho](https://www.catho.com.br/ajuda/telefones-catho/)
+a transferência para o perfil corporativo, a retirada do acesso anterior
+e a preservação da vaga 39916765 e das quatro candidaturas. Às 00h22,
+após escolher Aguardar consultor, a assistente virtual confirmou que
+avisará na mesma conversa quando o atendimento voltar. Sem protocolo
+numérico ou confirmação de alteração até esse momento.
+
+1. Retomar a mesma conversa quando a Catho responder. O próximo período
+   previsto começa em 04/01/2027 às 9h. Pedir o protocolo e o canal seguro
+   de validação da empresa. Deixar a apresentação de documentos pessoais
+   e a validação de identidade com o representante legal.
+2. Confirmar no painel que o perfil corporativo administra a conta e que
+   a empresa retirou o acesso anterior, inclusive aos currículos. Até lá,
+   considerar possível o acesso antigo. Não pedir liberação ao ex-gerente.
+3. Conferir a vaga existente, a preservação das candidaturas e o andamento
+   da verificação. Registrar a conclusão sem dados pessoais ou códigos.
 
 ## Como medir
 
