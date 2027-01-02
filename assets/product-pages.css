@@ -179,6 +179,8 @@ header{background:var(--header);color:#fff;position:sticky;top:0;z-index:10}
 @media(max-width:430px){.recurring-main{grid-template-columns:4px minmax(0,1fr) 58px 12px;padding:6px 8px}.recurring-average{display:none}.recurring-detail{padding-left:8px;padding-right:8px}.recurring-controls{grid-template-columns:1fr}.recurring-controls .pay-date{grid-column:auto}.recurring-controls .button{width:100%}.recurring-form .wide,.recurring-form .field{width:100%;min-width:0;flex:auto}.recurring-form .small{width:74px}.recurring-chart-panel{padding-left:8px;padding-right:8px}.recurring-legend{display:none}}
 
 /* ---------------------------------------------------------------- escalas */
+.scale-intro{display:flex;align-items:center;gap:12px}
+.scale-intro h2{margin:0}
 .scale-tabs{display:flex;gap:8px;margin-bottom:14px}
 .scale-tab{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:8px 18px;font:inherit;font-size:12.5px;font-weight:500;color:var(--muted);cursor:pointer}
 .scale-tab.active{border-color:#7a5230;color:#7a5230;background:#fbf6f1;font-weight:700}
@@ -258,16 +260,15 @@ header{background:var(--header);color:#fff;position:sticky;top:0;z-index:10}
 .scale-grid tr.fora-jornada td{background:#fdf7f6}
 .scale-grid tr.fora-jornada .pessoa-horas{color:var(--red);font-weight:700}
 .scale-grid th.pessoa .pessoa-desvio{display:inline-block;margin:5px 0 0 6px;padding:2px 8px;border-radius:99px;background:var(--red);color:#fff;font-size:11px;font-weight:700}
-.jornada-aviso{margin:0 0 12px;padding:10px 12px;border-radius:8px;border-left:4px solid var(--red);background:#fdf0f0;color:#8f2420;font-size:13px}
-.panel-head:has(.jornada-sel){flex-wrap:wrap}.panel-head:has(.jornada-sel)>div:first-child{flex:1 1 300px}
-.jornada-aviso.ok{border-left-color:#4f9a78;background:#eef6f1;color:#2b5f47}
 .tab-fora{display:inline-block;min-width:18px;margin-left:5px;padding:1px 5px;border-radius:99px;background:var(--red);color:#fff;font-size:11px;font-weight:700;text-align:center}
+.turno-cel{min-width:126px}
 .turno-cel.folga{background:#f4f5f6}
 /* Edicao recusada: sem marca na celula, o toast some e fica a impressao de
    que gravou. */
 .turno-cel.nao-salvo{background:#fdf0f0;box-shadow:inset 0 0 0 2px var(--red)}
 .turno-folga{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--muted);margin-bottom:4px}
 .turno-campos{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.turno-campos[hidden]{display:none}
 .turno-campos input{font:inherit;font-size:10.5px;padding:3px 4px;border:1px solid var(--border);border-radius:5px;width:100%;font-variant-numeric:tabular-nums}
 /* O botao de relogio do input[type=time] come metade da largura util da
    celula. Escondido, o campo continua editavel por digitacao e, no celular,
@@ -313,23 +314,39 @@ header{background:var(--header);color:#fff;position:sticky;top:0;z-index:10}
 .cartaz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
 .cartaz-head h3{font-size:15px}
 .cartaz-head span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
-.cartaz-grid{border-collapse:separate;border-spacing:3px;width:100%;min-width:640px}
-.cartaz-grid thead th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:2px 0 6px;text-align:center}
-.cartaz-grid tbody th{text-align:left;padding:9px 11px;background:#f4f6f7;border-radius:8px;font-size:12.5px;font-weight:700;min-width:132px;line-height:1.25}
-.cartaz-grid tbody th.chefe{background:#e6f1f6;box-shadow:inset 3px 0 0 var(--teal)}
-.cartaz-grid tbody th span{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:2px}
-.cartaz-grid td{text-align:center;padding:8px 4px;background:#fbfcfc;border:1px solid var(--border);border-radius:8px;font-variant-numeric:tabular-nums;line-height:1.3}
-.cartaz-grid td b{display:block;font-size:13px;font-weight:700}
-.cartaz-grid td i{display:block;font-size:12px;font-style:normal;color:#4a5a63}
-.cartaz-grid td u{display:block;font-size:9.5px;text-decoration:none;color:var(--muted);margin-top:2px}
-.cartaz-grid td.cz-folga{background:#f4f5f6;color:var(--muted);font-style:italic;font-size:11.5px}
-.cartaz-grid tfoot th{background:none;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:right;padding-right:10px;min-width:0}
-.cartaz-grid tfoot td{background:none;border:0;font-size:12px;font-weight:700;color:var(--muted);padding-top:4px}
+.cartaz-scroll-hint{display:none}
+.cartaz-grid{border-collapse:separate;border-spacing:0;width:100%;min-width:800px}
+.cartaz-grid th,.cartaz-grid td{padding:9px 6px;border-bottom:1px solid var(--border);line-height:1.3}
+.cartaz-grid th:first-child{padding-left:10px;text-align:left;background:var(--card)}
+.cartaz-grid thead th{background:#f4f6f7;font-size:11px;color:var(--muted);font-weight:700;text-align:center}
+.cartaz-grid thead th:first-child{background:#f4f6f7}
+.cartaz-grid tbody th{font-size:12.5px;font-weight:700;min-width:126px;overflow-wrap:anywhere}
+.cartaz-grid tbody th.chefe{color:#0f6f6f}
+.cartaz-grid tbody th span,.cartaz-grid td>span{display:block;font-size:11px;font-weight:400;color:var(--muted);margin-top:2px}
+.cartaz-grid td{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cartaz-grid td strong{font-size:12.5px;font-weight:700}
+.cartaz-grid td.cz-folga{background:#f7f8f9;color:var(--muted);font-size:11.5px}
+.cartaz-grid tfoot th,.cartaz-grid tfoot td{font-size:11px;font-weight:700;color:var(--muted);border-bottom:0}
+@media screen and (max-width:860px){
+  .cartaz-scroll-hint{display:block;margin:0 0 8px;font-size:11px;color:var(--muted)}
+  .cartaz-grid th:first-child{position:sticky;left:0;border-right:1px solid var(--border)}
+  .cartaz-grid tbody th{width:128px;max-width:128px}
+  .scale-editor .scale-grid th:first-child{position:sticky;left:0;z-index:1;background:var(--card);min-width:128px;width:128px;max-width:128px;white-space:normal}
+  .scale-editor .scale-grid .fora-jornada th.pessoa{background:#fdf0f0}
+  .scale-editor .scale-scroll{scroll-padding-inline-start:128px}
+}
 @media print{
-  header,.tabs,.scale-tabs,.summary-grid,.scale-worst,#cartaz .button,
+  header,.tabs,.scale-intro,.scale-tabs,.summary-grid,.scale-worst,#cartaz .button,
   .panel:not(.cartaz),.scale-config,.toast{display:none!important}
   .app,.cartaz{margin:0;padding:0;border:0;box-shadow:none}
-  .cartaz-grid{min-width:0}
+  .cartaz-grid{min-width:0;table-layout:fixed}
+  .cartaz-grid th:first-child{width:19%}
+  .cartaz-grid tr{break-inside:avoid}
+  .cartaz-grid td .pausa-horas{display:block}
+  .cartaz-grid td{padding:6px 3px}
+  .cartaz-grid td strong{font-size:11px}
+  .cartaz-grid tbody th{min-width:0}
+  .cartaz-grid td span,.cartaz-grid tfoot th{font-size:9px}
   body{background:#fff}
 }
 

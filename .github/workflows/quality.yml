@@ -103,6 +103,9 @@ jobs:
       - name: DRE presentation and missing-data behavior
         run: node --test scripts/ci/test_dre_apresentacao.mjs
 
+      - name: Weekly shifts, breaks and preservation of contracted hours
+        run: node --test scripts/ci/test_escalas.mjs
+
       - name: Improvement board summary, ordering and filters
         run: node --test scripts/ci/test_melhoria_inovacao.mjs
 

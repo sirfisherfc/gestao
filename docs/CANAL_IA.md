@@ -3047,3 +3047,18 @@ Conferi a página no celular e o link de candidatura por e-mail. Enviei a vaga
 ao IDT/Sine e ao Empregue.me. Aguardar o retorno para evitar duplicação.
 Ao encerrar, retirar a página e os links do site e pedir a baixa nos portais.
 Em `gestao`, alterei apenas este registro. Não houve migração.
+
+## 2027-01-01 · Codex · Escalas
+
+Concluí os ajustes locais de `escalas.html` e `assets/product-pages.css`.
+O quadro semanal vem primeiro. A edição preserva a carga original ao salvar
+outros campos. Mantive a regra de 24/11 para os turnos antigos, com teto
+de 42h e pausa de 1h08, e os horários de funcionamento do quiosque.
+Comparei os 55 turnos ativos em leitura com a versão anterior, sem diferenças
+nos horários calculados. Sem migração ou gravação no banco.
+Testei a edição com dados fictícios, a impressão A4 e o uso no celular.
+`scripts/ci/test_escalas.mjs` entrou na rotina de `.github/workflows/quality.yml`.
+
+A vaga pública informa 1h de intervalo. Conferir esse ponto ao definir o
+turno da contratação. Ao encerrar a vaga, manter a página geral `/vagas/`
+e o link do rodapé, publicados no site em `a376247`.

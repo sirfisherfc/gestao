@@ -42,58 +42,47 @@ const FUNCOES={gerente_salao:'Gerente de salão',garcom:'Garçom',lider_cozinha:
 const HORA_INI=7,HORA_FIM=26;
 const PASSO=5;   // resolucao da amostragem, em minutos
 
-// Teto da jornada semanal por data de vigencia. O cadastro continua guardando
-// a jornada de cada pessoa; vale o menor dos dois, entao quem tem contrato
-// abaixo do teto nao muda e quem esta em 44h cai sozinho para 42h na data.
-// A reducao de 2h sai de tres partes de 8min por dia: entrada mais tarde,
-// intervalo maior e saida mais cedo: 24min x 5 dias (decisao do proprietario, 24/11/2026).
-const JORNADAS=[{desde:'',horas:44,intervalo:60,atraso:0,antecipa:0},{desde:'2026-12-16',horas:42,intervalo:68,atraso:8,antecipa:8}];
-function jornadaVigente(){
-  const hoje=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Fortaleza'});
-  return JORNADAS.filter(j=>j.desde<=hoje).pop();
-}
-// A escala e um modelo semanal, sem data: so existe uma gravada. Escolher a
-// proxima jornada e simulacao, sem edicao, senao preparar dezembro mudaria o
-// turno de amanha. null segue o calendario.
-let JORNADA_SEL=null;
-function jornada(){return JORNADA_SEL||jornadaVigente();}
-function simulando(){return jornada().desde!==jornadaVigente().desde;}
-// Turno gravado com intervalo menor que o da jornada em uso ainda e o antigo:
-// conta com entrada, intervalo e saida novos, sem regravar celula por celula.
-// Gravar o turno salva o intervalo novo e, com isso, ele nao desloca de novo.
+const JORNADA_SEMANAL=42;
+const INTERVALO_MIN=68;
+const AJUSTE_TURNO_MIN=8;
+// Os turnos anteriores com pausa de 1h usam a redução de 24min por dia
+// acordada em 24/11. Depois de salvo com a nova pausa, o turno conserva os horários digitados.
 function ajustaTurno(t){
   if(t.folga||t.entrada_min==null)return{...t,horas_trabalhadas:0};
-  const j=jornada();
   let ent=t.entrada_min,sai=t.saida_min,i0=t.intervalo_inicio_min,i1=t.intervalo_fim_min;
-  if(i0!=null&&i1-i0<j.intervalo){
+  if(i0!=null&&i1-i0===60){
     const margem=cfg('margem_intervalo_min',90);
-    const antesOk=i0-ent>=margem,depoisOk=sai-i1>=margem;
-    ent+=j.atraso;
-    sai-=j.antecipa;
-    // Mantem o horario do intervalo; so move o necessario para nao encostar na
-    // ponta um intervalo que antes respeitava a margem.
-    if(antesOk)i0=Math.max(i0,ent+margem);
-    if(depoisOk)i0=Math.min(i0,sai-margem-j.intervalo);
-    i1=i0+j.intervalo;
+    const entrada=ent+AJUSTE_TURNO_MIN,saida=sai-AJUSTE_TURNO_MIN;
+    // Preserve a margem quando havia espaço e mantenha a pausa dentro do turno.
+    const inicio=Math.max(entrada+(i0-ent>=margem?margem:1),i0);
+    const pausa=Math.min(inicio,saida-INTERVALO_MIN-(sai-i1>=margem?margem:1));
+    if(entrada<1440&&pausa>entrada&&pausa+INTERVALO_MIN<saida){
+      ent=entrada;sai=saida;i0=pausa;i1=pausa+INTERVALO_MIN;
+    }
   }
   return{...t,entrada_min:ent,saida_min:sai,intervalo_inicio_min:i0,intervalo_fim_min:i1,
     horas_trabalhadas:(sai-ent-(i0==null?0:i1-i0))/60};
 }
-function cargaDe(p){return Math.min(Number(p.carga_semanal_horas),jornada().horas);}
+function cargaDe(p){return Math.min(Number(p.carga_semanal_horas),JORNADA_SEMANAL);}
+// A tela limita o cálculo a 42h. Salvar outro campo não deve reescrever
+// a jornada original dos cadastros anteriores à redução.
+function cargaParaSalvar(p,horasInformadas){
+  return p&&horasInformadas===cargaDe(p)?Number(p.carga_semanal_horas):horasInformadas;
+}
 function desvioMin(p){return Math.round(Number(p.horas_semana||0)*60)-Math.round(cargaDe(p)*60);}
 function foraDaJornada(equipe){return pessoas().filter(p=>p.equipe===equipe&&p.ativo&&desvioMin(p)!==0);}
 function duracao(min){const m=Math.abs(min);return m<60?`${m}min`:horas(m/60);}
-function textoDesvio(p){const d=desvioMin(p);return d<0?`faltam ${duracao(d)}`:`passa ${duracao(d)}`;}
+function textoDesvio(p){
+  const desvio=desvioMin(p);
+  return `${duracao(desvio)} ${desvio<0?'abaixo':'acima'} de ${horas(cargaDe(p))}`;
+}
 
 let AUTH=null,TURNOS=[],DEMANDA=[],FUNC=[],CFG={},EQUIPE_ATIVA='salao',VISTA='curva',LOAD_SEQ=0;
 
 function toast(msg,erro=false){const el=document.getElementById('toast');el.textContent=msg;el.className='toast show'+(erro?' err':'');setTimeout(()=>el.classList.remove('show'),2800);}
 function hhmm(min){if(min==null||min==='')return '';const m=Math.round(Number(min));return `${String(Math.floor(m/60)%24).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;}
 function paraMin(txt){if(!txt)return null;const [h,m]=String(txt).split(':').map(Number);if(!Number.isFinite(h)||!Number.isFinite(m))return null;return h*60+m;}
-// Arredonda em MINUTOS e so depois separa hora e minuto. Arredondar a fracao
-// primeiro imprimia "43h60": horas_trabalhadas e numeric(6,3), entao cinco dias
-// somados perdem ate 0,0025h e 44h vira 43,9975 — cuja fracao arredonda para
-// 60min. O mesmo motivo fazia o banco de horas zerado sair como "-0h".
+// Arredonda em minutos antes de separar horas e minutos para evitar "41h60" e "-0h".
 function horas(v){
   const n=Number(v||0);
   let m=Math.round(Math.abs(n)*60);
@@ -291,19 +280,26 @@ function resumo(equipe){
 /* ---------------------------------------------------------------- render */
 function render(){
   const main=document.getElementById('main');
+  const editor=main.querySelector('.scale-editor');
+  const deslocamento=editor?.querySelector('.scale-scroll').scrollLeft||0;
   const alertasLista=alertas();
   const erros=alertasLista.filter(a=>a.nivel==='erro').length;
   main.innerHTML=`
-    <div class="page-intro"><div><h2>Escalas</h2><p>A jornada de cada pessoa contra a curva de movimento real da casa. A demanda vem do faturamento dos últimos 12 meses, deslocada ${cfg('defasagem_venda_pagamento_min',45)} min para o horário em que o pedido acontece — não o do pagamento.</p></div><div class="actions"><button id="recarregar" class="button secondary">Atualizar</button></div></div>
-    <div class="scale-tabs">${Object.entries(EQUIPES).map(([k,v])=>`<button class="scale-tab${k===EQUIPE_ATIVA?' active':''}" data-equipe="${k}">${v}${foraDaJornada(k).length?` <span class="tab-fora" role="img" aria-label="${foraDaJornada(k).length} fora da jornada" title="Pessoas fora da jornada">${foraDaJornada(k).length}</span>`:''}</button>`).join('')}</div>
-    ${blocoResumo()}
+    <div class="page-intro scale-intro"><h2>Escalas</h2><button id="recarregar" class="button secondary">Atualizar</button></div>
+    <div class="scale-tabs" role="group" aria-label="Equipe">${Object.entries(EQUIPES).map(([k,v])=>{
+      const ativa=k===EQUIPE_ATIVA,fora=foraDaJornada(k).length;
+      return `<button class="scale-tab${ativa?' active':''}" data-equipe="${k}" aria-pressed="${ativa}" aria-label="${v}${fora?`, ${fora} fora da jornada`:''}">${v}${fora?` <span class="tab-fora" aria-hidden="true" title="Pessoas fora da jornada">${fora}</span>`:''}</button>`;
+    }).join('')}</div>
     ${blocoCartaz()}
+    ${blocoEscala(editor?.open)}
+    ${blocoResumo()}
     ${blocoMapa()}
-    ${blocoEscala()}
     ${blocoAlertas(alertasLista,erros)}
     ${blocoFuncionamento()}
     ${blocoCadastro()}`;
   bind();
+  const grade=main.querySelector('.scale-editor[open] .scale-scroll');
+  if(grade)grade.scrollLeft=deslocamento;
 }
 
 function blocoResumo(){
@@ -326,26 +322,27 @@ function blocoCartaz(){
     for(let d=1;d<=7;d++){
       const t=p.dias[d]||{folga:true};
       cels.push(t.folga
-        ?'<td class="cz-folga">folga</td>'
-        :`<td><b>${hhmm(t.entrada_min)}</b><i>${hhmm(t.saida_min)}</i>${
-            t.intervalo_inicio_min!=null?`<u>int ${hhmm(t.intervalo_inicio_min)}</u>`:''}</td>`);
+        ?'<td class="cz-folga">Folga</td>'
+        :`<td><strong>${hhmm(t.entrada_min)}–${hhmm(t.saida_min)}</strong>${
+            t.intervalo_inicio_min!=null?`<span>Pausa <span class="pausa-horas">${hhmm(t.intervalo_inicio_min)}–${hhmm(t.intervalo_fim_min)}</span></span>`:''}</td>`);
     }
     const chefe=p.funcao==='gerente_salao'||p.funcao==='lider_cozinha';
-    return `<tr><th${chefe?' class="chefe"':''}>${esc(p.nome)}<span>${
+    return `<tr><th scope="row"${chefe?' class="chefe"':''}>${esc(p.nome)}<span>${
       esc(FUNCOES[p.funcao]||p.funcao)}</span></th>${cels.join('')}</tr>`;
   }).join('');
   const porDia=[];
   for(let d=1;d<=7;d++)porDia.push(lista.filter(p=>!(p.dias[d]||{folga:true}).folga).length);
   return `<section class="panel cartaz" id="cartaz">
     <div class="cartaz-head">
-      <div><h3>Escala da semana — ${EQUIPES[EQUIPE_ATIVA]}${simulando()?` (a partir de ${dataCurta(jornada().desde)})`:''}</h3>
-      <span>Entrada e saída · o horário menor é o início do intervalo de ${horas(jornada().intervalo/60)}</span></div>
+      <div><h3>Escala da semana — ${EQUIPES[EQUIPE_ATIVA]}</h3>
+      <span>Até ${JORNADA_SEMANAL}h semanais · Pausa padrão de ${horas(INTERVALO_MIN/60)}</span></div>
       <button id="imprimir" class="button secondary">Imprimir</button>
     </div>
-    <div class="scroll"><table class="cartaz-grid">
-      <thead><tr><th></th>${DIAS.slice(1).map(d=>`<th>${d}</th>`).join('')}</tr></thead>
+    <p class="cartaz-scroll-hint">Deslize para ver os outros dias.</p>
+    <div class="scale-scroll" role="region" aria-label="Escala da semana" tabindex="0"><table class="cartaz-grid">
+      <thead><tr><th scope="col">Pessoa</th>${DIAS.slice(1).map(d=>`<th scope="col">${d}</th>`).join('')}</tr></thead>
       <tbody>${linhas}</tbody>
-      <tfoot><tr><th>na casa</th>${porDia.map(n=>`<td>${n}</td>`).join('')}</tr></tfoot>
+      <tfoot><tr><th scope="row">Pessoas escaladas</th>${porDia.map(n=>`<td>${n}</td>`).join('')}</tr></tfoot>
     </table></div>
   </section>`;
 }
@@ -453,7 +450,7 @@ function blocoMapa(){
   const cap=cfg('capacidade_vendas_hora_pessoa',3.97);
   return `<section class="panel">
     <div class="panel-head">
-      <div><h3>Cobertura contra o movimento</h3><div class="hint">A demanda está convertida em gente: ${cap.toFixed(1)} vendas por hora é o que uma pessoa dá conta. Os sete dias usam a mesma escala.</div></div>
+      <div><h3>Cobertura contra o movimento</h3><div class="hint">Estimativa baseada nas vendas dos últimos 12 meses, com ajuste de ${cfg('defasagem_venda_pagamento_min',45)} min entre pedido e pagamento. Referência de ${cap.toFixed(1)} vendas por hora por pessoa.</div></div>
       <div class="scale-views">${[['curva','Gráfico'],['tabela','Tabela']].map(([k,v])=>
         `<button class="scale-view${k===VISTA?' active':''}" data-vista="${k}">${v}</button>`).join('')}</div>
     </div>
@@ -464,52 +461,32 @@ function blocoMapa(){
   </section>`;
 }
 
-function dataCurta(iso){const[,m,d]=iso.split('-');return `${d}/${m}`;}
-// So aparece enquanto existir jornada futura; depois da virada nao ha escolha.
-function blocoJornada(){
-  const vig=jornadaVigente();
-  const opcoes=JORNADAS.slice(JORNADAS.indexOf(vig));
-  if(opcoes.length<2)return '';
-  return `<div class="scale-views jornada-sel" role="group" aria-label="Jornada usada na conferência">${opcoes.map(j=>{
-    const ativa=j===jornada();
-    return `<button class="scale-view${ativa?' active':''}" data-jornada="${j.horas}" aria-pressed="${ativa}">${j.horas}h ${j===vig?'(hoje)':`(a partir de ${dataCurta(j.desde)})`}</button>`;
-  }).join('')}</div>`;
-}
-function avisoJornada(){
-  const fora=foraDaJornada(EQUIPE_ATIVA),j=jornada();
-  const previa=simulando()?`<br>Simulação de ${dataCurta(j.desde)}: ${j.horas}h, intervalo de ${horas(j.intervalo/60)}${j.atraso?`, entrada ${j.atraso}min mais tarde`:''}${j.antecipa?` e saída ${j.antecipa}min mais cedo`:''} sobre os horários atuais. Para editar, volte para a jornada de hoje.`:'';
-  if(!fora.length)return `<div class="jornada-aviso ok">✓ Todos cumprem a jornada semanal.${previa}</div>`;
-  return `<div class="jornada-aviso"><strong>⚠ ${fora.length===1?'1 pessoa fora':`${fora.length} pessoas fora`} da jornada semanal:</strong> ${
-    fora.map(p=>`${esc(p.nome)} (${textoDesvio(p)})`).join(', ')}.${previa}</div>`;
-}
-
-function blocoEscala(){
+function blocoEscala(aberto){
   const lista=pessoas().filter(p=>p.equipe===EQUIPE_ATIVA);
   if(!lista.length)return '<section class="panel"><div class="empty">Nenhuma pessoa cadastrada nesta equipe.</div></section>';
-  const trava=simulando()?' disabled':'';
   const linhas=lista.map(p=>{
     const cels=[];
     for(let d=1;d<=7;d++){
       const t=p.dias[d]||{folga:true};
       cels.push(`<td class="turno-cel${t.folga?' folga':''}" data-func="${p.funcionario_id}" data-dia="${d}">
-        <label class="turno-folga"><input type="checkbox" class="chk-folga"${t.folga?' checked':''}${trava}> folga</label>
+        <label class="turno-folga"><input type="checkbox" class="chk-folga"${t.folga?' checked':''} aria-label="Folga ${DIAS[d]} de ${esc(p.nome)}"> Folga</label>
         <div class="turno-campos"${t.folga?' hidden':''}>
-          <input type="time" class="in-entrada"${trava} value="${hhmm(t.entrada_min)}" step="60" aria-label="Entrada ${DIAS[d]}">
-          <input type="time" class="in-saida"${trava} value="${hhmm(t.saida_min)}" step="60" aria-label="Saída ${DIAS[d]}">
-          <label class="turno-int"><span>int</span>
-            <input type="time" class="in-int-ini"${trava} value="${hhmm(t.intervalo_inicio_min)}" step="60" aria-label="Início do intervalo ${DIAS[d]}">
+          <input type="time" class="in-entrada" value="${hhmm(t.entrada_min)}" step="60" aria-label="Entrada ${DIAS[d]}">
+          <input type="time" class="in-saida" value="${hhmm(t.saida_min)}" step="60" aria-label="Saída ${DIAS[d]}">
+          <label class="turno-int"><span>Pausa</span>
+            <input type="time" class="in-int-ini" value="${hhmm(t.intervalo_inicio_min)}" step="60" aria-label="Início do intervalo ${DIAS[d]}">
           </label>
         </div>
       </td>`);
     }
     const fora=p.ativo&&desvioMin(p)!==0;
-    return `<tr${fora?' class="fora-jornada"':''}><th class="pessoa"><input class="in-nome" data-func="${p.funcionario_id}" value="${esc(p.nome)}" maxlength="120" autocomplete="off" spellcheck="false" title="Clique para trocar o nome" aria-label="Nome de ${esc(p.nome)}"><span>${esc(FUNCOES[p.funcao]||p.funcao)} · ${esc(p.regime)}</span><span class="pessoa-horas">${horas(p.horas_semana)} / ${horas(cargaDe(p))}</span>${fora?`<span class="pessoa-desvio">${textoDesvio(p)}</span>`:''}</th>${cels.join('')}</tr>`;
+    return `<tr${fora?' class="fora-jornada"':''}><th scope="row" class="pessoa"><input class="in-nome" data-func="${p.funcionario_id}" value="${esc(p.nome)}" maxlength="120" autocomplete="off" spellcheck="false" title="Clique para trocar o nome" aria-label="Nome de ${esc(p.nome)}"><span>${esc(FUNCOES[p.funcao]||p.funcao)} · ${esc(p.regime)}</span><span class="pessoa-horas">${horas(p.horas_semana)} na semana</span>${fora?`<span class="pessoa-desvio">${textoDesvio(p)}</span>`:''}</th>${cels.join('')}</tr>`;
   }).join('');
-  return `<section class="panel">
-    <div class="panel-head"><div><h3>Escala semanal — ${EQUIPES[EQUIPE_ATIVA]}</h3><div class="hint">Entrada, saída e o intervalo de ${horas(jornada().intervalo/60)}. A diferença para a jornada contratual vira banco de horas. Trocou a pessoa? Clique no nome e digite o novo: os horários continuam.</div></div>${blocoJornada()}</div>
-    ${avisoJornada()}
-    <div class="scale-scroll"><table class="scale-grid"><thead><tr><th></th>${DIAS.slice(1).map(d=>`<th>${d}</th>`).join('')}</tr></thead><tbody>${linhas}</tbody></table></div>
-  </section>`;
+  return `<details class="panel scale-config scale-editor"${aberto?' open':''}>
+    <summary>Editar horários</summary>
+    <p class="hint">Informe a entrada, a saída e o início da pausa. A pausa dura ${horas(INTERVALO_MIN/60)}. A página salva cada alteração automaticamente.</p>
+    <div class="scale-scroll" role="region" aria-label="Edição dos horários" tabindex="0"><table class="scale-grid"><thead><tr><th scope="col">Pessoa</th>${DIAS.slice(1).map(d=>`<th scope="col">${d}</th>`).join('')}</tr></thead><tbody>${linhas}</tbody></table></div>
+  </details>`;
 }
 
 function blocoAlertas(lista,erros){
@@ -537,12 +514,13 @@ function blocoFuncionamento(){
 function blocoCadastro(){
   const lista=pessoas();
   return `<details class="panel scale-config"><summary>Equipe</summary>
+    <p class="hint">A jornada exibida considera até ${JORNADA_SEMANAL}h semanais. Salvar outros dados preserva a carga original do cadastro.</p>
     <div class="scale-people">${lista.map(p=>`<form class="scale-person" data-id="${p.funcionario_id}">
       <input name="nome" class="field" value="${esc(p.nome)}" required maxlength="120">
       <select name="equipe" class="field">${Object.entries(EQUIPES).map(([k,v])=>`<option value="${k}"${k===p.equipe?' selected':''}>${v}</option>`).join('')}</select>
       <select name="funcao" class="field">${Object.entries(FUNCOES).map(([k,v])=>`<option value="${k}"${k===p.funcao?' selected':''}>${v}</option>`).join('')}</select>
       <select name="regime" class="field"><option value="5x2"${p.regime==='5x2'?' selected':''}>5x2</option><option value="6x1"${p.regime==='6x1'?' selected':''}>6x1</option></select>
-      <input name="carga" class="field small" type="number" min="20" max="44" step="0.5" value="${Number(p.carga_semanal_horas)}" title="Jornada semanal">
+      <input name="carga" class="field small" type="number" min="20" max="${JORNADA_SEMANAL}" step="0.5" value="${cargaDe(p)}" aria-label="Jornada semanal em horas" title="Jornada semanal em horas" required>
       <label class="active-check"><input name="autonomia" type="checkbox"${p.autonomia_fechamento?' checked':''}> fecha sozinho</label>
       <label class="active-check"><input name="ativo" type="checkbox"${p.ativo?' checked':''}> ativo</label>
       <div class="scale-acoes">
@@ -555,7 +533,7 @@ function blocoCadastro(){
       <select name="equipe" class="field">${Object.entries(EQUIPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
       <select name="funcao" class="field">${Object.entries(FUNCOES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
       <select name="regime" class="field"><option value="5x2">5x2</option><option value="6x1">6x1</option></select>
-      <input name="carga" class="field small" type="number" min="20" max="44" step="0.5" value="44">
+      <input name="carga" class="field small" type="number" min="20" max="${JORNADA_SEMANAL}" step="0.5" value="${JORNADA_SEMANAL}" aria-label="Jornada semanal em horas" title="Jornada semanal em horas" required>
       <label class="active-check"><input name="autonomia" type="checkbox"> fecha sozinho</label>
       <div class="scale-acoes"><button class="button" type="submit">Adicionar</button></div>
     </form>
@@ -609,7 +587,6 @@ function bind(){
   document.getElementById('recarregar').addEventListener('click',load);
   document.getElementById('imprimir')?.addEventListener('click',()=>window.print());
   document.querySelectorAll('.scale-tab').forEach(b=>b.addEventListener('click',()=>{EQUIPE_ATIVA=b.dataset.equipe;render();}));
-  document.querySelectorAll('.scale-view[data-jornada]').forEach(b=>b.addEventListener('click',()=>{JORNADA_SEL=JORNADAS.find(j=>j.horas===Number(b.dataset.jornada));_pessoas=null;_serie=null;render();}));
   document.querySelectorAll('.scale-view[data-vista]').forEach(b=>b.addEventListener('click',()=>{VISTA=b.dataset.vista;render();}));
   bindCurva();
   document.querySelectorAll('.turno-cel').forEach(cel=>{
@@ -634,19 +611,15 @@ function bind(){
 
 /* ---------------------------------------------------------------- escrita */
 async function salvarTurno(cel){
-  if(simulando())return;
   const folga=cel.querySelector('.chk-folga').checked;
   const ent=paraMin(cel.querySelector('.in-entrada').value);
   let sai=paraMin(cel.querySelector('.in-saida').value);
   let i0=paraMin(cel.querySelector('.in-int-ini').value);
-  // O fim do intervalo nao e digitado: e sempre a entrada dele + o intervalo
-  // da jornada vigente (nunca abaixo da 1h do art. 71 da CLT). Digitar os dois abria espaco para gravar
-  // intervalo de duracao errada.
-  const pausa=jornadaVigente().intervalo;
-  let i1=i0==null?null:i0+pausa;
+  // O fim é calculado a partir do início da pausa.
+  let i1=null;
   cel.classList.remove('nao-salvo');
   if(!folga){
-    if(ent==null||sai==null){toast('Informe entrada e saída.',true);return;}
+    if(ent==null||sai==null){cel.classList.add('nao-salvo');toast('Informe entrada e saída para salvar o turno.',true);return;}
     // Saida antes da entrada significa fechamento depois da meia-noite. So que
     // e tambem o que se ve NO MEIO de uma edicao: mudou a entrada e a saida
     // ainda e a antiga. Somar 24h nos dois casos mandava ao banco jornadas de
@@ -660,7 +633,7 @@ async function salvarTurno(cel){
     }
     if(i0!=null){
       if(i0<=ent)i0+=1440;
-      i1=i0+pausa;
+      i1=i0+INTERVALO_MIN;
       if(i1>=sai){
         cel.classList.add('nao-salvo');
         toast(`Não salvei: o intervalo das ${hhmm(i0)} às ${hhmm(i1)} não cabe entre ${hhmm(ent)} e ${hhmm(sai)}.`,true);
@@ -702,7 +675,7 @@ async function salvarPessoa(event,id){
   const atual=id==null?null:pessoas().find(p=>p.funcionario_id===id);
   const{error}=await sb.rpc('salvar_escala_funcionario',{
     p_id:id,p_nome:f.get('nome'),p_equipe:f.get('equipe'),p_funcao:f.get('funcao'),
-    p_regime:f.get('regime'),p_carga:Number(f.get('carga')),
+    p_regime:f.get('regime'),p_carga:cargaParaSalvar(atual,Number(f.get('carga'))),
     p_autonomia:f.get('autonomia')==='on',p_ativo:id==null?true:f.get('ativo')==='on',p_ordem:atual?atual.ordem:100});
   if(error){toast('Não salvou: '+error.message,true);return;}
   toast(id==null?'Pessoa adicionada.':'Cadastro atualizado.');
