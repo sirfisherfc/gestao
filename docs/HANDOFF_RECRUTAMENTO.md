@@ -51,6 +51,7 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Canal | Conferência e próxima ação |
 | --- | --- |
 | Sir Fisher | Página geral e página da função publicadas. Manter o rodapé. |
+| [Empregue.me](https://empregue.me/vaga/auxiliar-de-cozinha-fortaleza-ce-f3a9d6) | Publicação confirmada até 02/03/2027. Verifiquei o salário e o destino do e-mail. Pedi os 30% e o link complementar em 02/01 às 01h04. Conferir a resposta na mesma conversa e ignorar o rascunho antigo. |
 | [Unifor Carreiras](https://unifor.br/carreiras/empresas) | Enviei a vaga completa à central em 02/01 às 00h58. Aguardar a confirmação da divulgação gratuita com o salário visível. |
 | [Portal de Vagas](https://portaldevagas.com/empresas/) | Consulta enviada em 01/01 às 22h40. Aguardar confirmação de custo zero para anunciar e receber candidaturas, contato direto e salário visível. |
 | [Anuncy 1133286](https://anuncy.com/anuncio/971117-202701012256-auxiliar-de-cozinha-no-sir-fisher-em-meireles-fortaleza-ce) | Reenviei o mesmo anúncio grátis. A prévia abre sem login e o botão Enviar e-mail aponta para a seleção. Conferir a busca em Fortaleza após a aprovação. |
@@ -64,9 +65,27 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
-Os 34 canais incluem 5 publicações conferidas, 13 envios em análise,
-4 rascunhos, 6 bloqueios e 6 descartes. Os quatro modelos sociais da aba
+Os 34 canais incluem 6 publicações conferidas, 12 envios em análise,
+5 rascunhos, 7 bloqueios e 4 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Canais que dependem da equipe
+
+- [Infojobs](https://www.infojobs.com.br/anunciar-vaga-de-emprego-gratis.aspx).
+  A equipe autorizada pode usar `Infojobs-para-copiar.txt` na pasta local
+  da seleção. Verificar se já há uma cópia da vaga. Publicar manualmente
+  com o salário visível, custo zero e candidatura interna. Conferir os
+  [limites gratuitos](https://supportcenter.infojobs.com.br/hc/pt-br/articles/41245646772241-O-Infojobs-%C3%A9-gratuito-para-empresas)
+  e os [termos para empresas](https://www.infojobs.com.br/legal/aviso-legal-para-empresas__15726.aspx).
+- Grupos locais. Usar `Grupos-para-copiar.txt` onde a moderação permitir
+  a divulgação gratuita. Registrar grupo e data para evitar repetições.
+- Abrasel Ceará. Confirmar a associação atual e o canal de vagas local.
+  A página de [planos](https://www.abraselvagas.com.br/planos) é da
+  seção do RJ. A cobertura do Ceará ainda precisa de confirmação.
+- Curriculum. O acesso voltou a mostrar a tela de login. Conferir a liberação
+  do cadastro da empresa. Na Unifametro, acompanhar o pedido 4989.
+  Concluir verificações pessoais nos próprios portais. BNE e Trabalha Brasil
+  voltaram a exibir erro 552 em 02/01.
 
 ## Unifor e Portal de Vagas
 

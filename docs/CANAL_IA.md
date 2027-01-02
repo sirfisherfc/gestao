@@ -3108,3 +3108,11 @@ mostra a vaga em análise. O Portal de Vagas precisa confirmar a gratuidade
 antes do envio da vaga. Registrei as pendências no
 [handoff](HANDOFF_RECRUTAMENTO.md) e validei os 34 canais e 114 links
 da planilha local. Só documentação, sem migração.
+
+## 2027-01-02 · Codex · Conferência do Empregue.me e canais manuais
+
+Conferi a publicação no Empregue.me e solicitei a inclusão dos 30% e do
+link complementar. Preparei os textos locais para o Infojobs e os grupos
+de emprego. Registrei as condições de acesso no
+[handoff](HANDOFF_RECRUTAMENTO.md). Validei 34 canais e 114 links.
+Só documentação, sem migração.
