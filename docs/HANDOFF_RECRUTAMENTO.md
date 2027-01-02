@@ -51,6 +51,7 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Canal | Conferência e próxima ação |
 | --- | --- |
 | Sir Fisher | Página geral e página da função publicadas. Manter o rodapé. |
+| [Anuncy 1133286](https://anuncy.com/anuncio/971117-202701012256-auxiliar-de-cozinha-no-sir-fisher-em-meireles-fortaleza-ce) | Reenviei o mesmo anúncio grátis. A prévia abre sem login e o botão Enviar e-mail aponta para a seleção. Conferir a busca em Fortaleza após a aprovação. |
 | [Engenha 402347](https://engenha.com/vagas/402347/auxiliar-de-cozinha) | Publicada e conferida sem login. A candidatura fica no portal. Conferir o painel e a entrega dos avisos conforme a seção Engenha. |
 | Huork 178512 | Salvei o link da vaga com origem `huork` no campo de candidatura externa. O painel confirmou nova análise. A candidatura agora segue para o site. |
 | VagasJobs 216209 | Salvei e reli a URL da vaga e a do perfil com origem `vagasjobs`. O portal confirmou a edição. Conferir os dois destinos após análise. |
@@ -61,9 +62,26 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
-Os 34 canais incluem 5 publicações conferidas, 11 envios em análise,
-4 rascunhos, 8 bloqueios e 6 descartes. Os quatro modelos sociais da aba
+Os 34 canais incluem 5 publicações conferidas, 12 envios em análise,
+4 rascunhos, 7 bloqueios e 6 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+## Anuncy
+
+Em 02/01/2027, o painel indicava reprovação por descrição insuficiente
+ou inadequada. O campo abriu vazio. Na primeira tentativa de correção,
+o formulário enviou a descrição vazia apesar do texto visível. Ao editar,
+digitar o texto, avançar e voltar uma etapa para conferir. Reabrir a edição
+depois de salvar e comparar a descrição com a prévia sem login.
+
+Após a correção, conferi os 1.328 caracteres, o salário, a escala 5x2
+e os sete benefícios. O painel mostrou um anúncio em análise e zero
+reprovados. A prévia avisou que a vaga ainda não aparece nas buscas.
+O contato usa o e-mail do perfil da seleção. O campo de site preservou
+a origem `anuncy`. O botão externo exige promoção ou plano pago.
+Manter a opção gratuita e pausar o anúncio ao encerrar a seleção.
+A [central do Anuncy](https://anuncy.com/ajuda/duvidas-frequentes)
+informa 90 dias de veiculação.
 
 ## Engenha
 

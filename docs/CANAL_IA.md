@@ -3091,3 +3091,12 @@ Movi ambos para a entrada e salvei o remetente verificado nos contatos.
 A inclusão direta na lista de confiáveis aguarda o login do restaurante.
 Detalhes no [handoff da seleção](HANDOFF_RECRUTAMENTO.md). Só documentação,
 sem migração.
+
+## 2027-01-02 · Codex · Correção da vaga no Anuncy
+
+Reenviei o anúncio gratuito 1133286. O painel passou de reprovado para
+em análise. Conferi a descrição ao reabrir a edição e no link direto
+sem login, incluindo o destino do botão de e-mail. Aguardar aprovação
+para conferir a busca em Fortaleza. Atualizei o [handoff](HANDOFF_RECRUTAMENTO.md)
+e validei os 34 canais e 114 endereços da planilha local. Só documentação,
+sem migração.
