@@ -1,3 +1,56 @@
+/** Cruza Auditoria de Mesa e Vendas Realizadas no Período sem guardar o texto do cupom. */
+export function reconcileTableSale({ audit, sales, table, sale, closedAt }, { branch, store }) {
+  if (![branch, store, table].every(x => /^\d{4}$/.test(x)) || !/^\d{10}$/.test(sale)
+      || !/^\d{2}\/\d{2}\/\d{4} \d{2}:\d{2}:\d{2}$/.test(closedAt)
+      || !Array.isArray(audit) || !Array.isArray(sales)) {
+    throw new Error('Informe os dois relatórios, unidade, loja, mesa, venda e horário de fechamento.');
+  }
+  const entries = audit.filter(r => r.LABELFILIAL?.startsWith(branch + ' - ') && r.LABELLOJA?.startsWith(store + ' - ')
+    && r.NRMESA === table + ' - Venda: ' + sale && r.DTVENDA === closedAt);
+  const rows = sales.filter(r => r.CDFILIAL === branch && r.NRSEQVENDA === sale && r.DTVENDA === closedAt);
+  const box = rows[0]?.CDCAIXA, label = rows[0]?.LABELVENDARECEBIMENTO;
+  if (!entries.length || !box || !label || rows.some(r => r.CDCAIXA !== box || r.LABELVENDARECEBIMENTO !== label)
+      || entries.some(r => !['Finalizado', 'Cancelado'].includes(r.STATUS))) {
+    throw new Error('Confira a venda, o caixa e a situação dos itens nos dois relatórios.');
+  }
+  const cents = value => {
+    const n = Math.round(value * 100);
+    if (typeof value !== 'number' || !Number.isSafeInteger(n) || n < 0 || Math.abs(n - value * 100) > 1e-6) {
+      throw new Error('Confira os valores monetários da venda.');
+    }
+    return n;
+  };
+  const quantities = new Map();
+  function add(name, unit, qty, amount, sign) {
+    if (!name || !Number.isSafeInteger(qty) || qty <= 0 || cents(unit) * qty !== amount) {
+      throw new Error('Confira a quantidade e o valor do produto.');
+    }
+    const key = JSON.stringify([name, cents(unit)]);
+    quantities.set(key, (quantities.get(key) ?? 0) + sign * qty);
+  }
+  for (const r of entries) {
+    if (r.STATUS === 'Finalizado') add(r.NMPRODUTO?.replace(/^\d+ - /, ''), r.VRUNITVEND, r.QTPRODVEND, cents(r.VRTOTALITVENDA), 1);
+  }
+  const items = rows.map(r => {
+    const total = cents(r.VRTOTAL), surcharge = cents(r.VRACRITVEND), discount = cents(r.VRDESITVEND);
+    const subtotal = total - surcharge + discount;
+    add(r.NMPRODUTO, r.VRUNITVEND, r.QTDEPROD, subtotal, -1);
+    return { name: r.NMPRODUTO, quantity: r.QTDEPROD, subtotal, discount, surcharge, total };
+  });
+  if ([...quantities.values()].some(n => n !== 0)) throw new Error('Os itens dos dois relatórios divergem.');
+  const sum = field => items.reduce((n, item) => n + item[field], 0);
+  const total = sum('total');
+  // O painel repete o mesmo recebimento em cada linha da venda.
+  const payment = label.split('Modalidade: Mesa | ').at(-1);
+  const match = /^(MASTER DEBITO TEF|PIX): R\$(\d+),(\d{2})$/.exec(payment);
+  if (!label.includes('Modalidade: Mesa | ') || !match || Number(match[2] + match[3]) !== total) {
+    throw new Error('Confira os recebimentos do cupom no painel. O cálculo exige um pagamento único reconhecido.');
+  }
+  return { box, table, sale, closedAt, items, cancelledLines: entries.filter(r => r.STATUS === 'Cancelado').length,
+    moneyUnit: 'centavos', subtotal: sum('subtotal'), surcharge: sum('surcharge'), discount: sum('discount'),
+    total, paymentMethod: match[1] };
+}
+
 function percentageCents(amount, basisPoints) {
   const value = BigInt(amount) * BigInt(basisPoints), sign = value < 0n ? -1n : 1n;
   return Number(sign * (((value < 0n ? -value : value) + 5000n) / 10000n));

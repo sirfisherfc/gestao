@@ -4,7 +4,7 @@ import { randomUUID } from 'node:crypto';
 import { readResource } from './recursos.mjs';
 import { preparePlan, applyPlan, prepareUndo } from './planos.mjs';
 import { createFileJournal } from './recibos.mjs';
-import { summarizeSellerSales, summarizeReportedSellerSales, calculateReportedCommission } from './vendas.mjs';
+import { summarizeSellerSales, summarizeReportedSellerSales, calculateReportedCommission, reconcileTableSale } from './vendas.mjs';
 import { prepareDailySalesCollection, collectDailySales, readDailySalesCollection } from './coleta-vendas.mjs';
 import { parseArgs } from 'node:util';
 import { buildRoutingUpdates } from './impressao.mjs';
@@ -52,6 +52,7 @@ export const COMMANDS = Object.freeze([
   { name: 'plano.aplicar', status: 'validado', purpose: 'Aplicar o plano salvo com recibo e releitura.' },
   { name: 'plano.reverter', status: 'validado em testes', purpose: 'Preparar uma reversão a partir de recibo concluído.' },
   { name: 'recibo.consultar', status: 'validado', purpose: 'Conferir progresso e falhas sem expor os dados completos.' },
+  { name: 'vendas.mesa.conferir', status: 'conferência local', purpose: 'Conferir itens, acréscimos e pagamento único nos dois relatórios de venda.' },
   { name: 'vendas.garcons.consultar', status: 'leitura validada', purpose: 'Consultar a produtividade oficial por vendedor e período de movimento de caixa.' },
   { name: 'vendas.garcons.comissao', status: 'fonte validada; regra comercial necessária', purpose: 'Consultar o período e calcular comissão sobre a base e o percentual informados.' },
   { name: 'vendas.garcons.resumir', status: 'cálculo testado', purpose: 'Resumir dados já normalizados de outra fonte, com regra explícita.' },
@@ -243,6 +244,7 @@ export function createTeknisa({ request, target, operator, journal = createFileJ
             batches: receipt.batches.map(batch => ({ index: batch.index, status: batch.status, requested: batch.keys?.length ?? 1,
               verified: batch.verified ?? (batch.status === 'verified' ? 1 : 0) })) };
         }
+        case 'vendas.mesa.conferir': return reconcileTableSale(args, target);
         case 'vendas.garcons.resumir': return summarizeSellerSales(args);
         case 'vendas.coleta.preparar': return prepareDailySalesCollection({ target, from: args.from, to: args.to });
         case 'vendas.coleta.consultar': return collectDailySales({ request, target, journal,

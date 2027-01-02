@@ -397,6 +397,34 @@ unidade ao mesmo tempo. Um bloqueio antigo exige conferir o processo e o
 recibo antes de removê-lo. A API observada não oferece comparação de versão
 na gravação: evite edições simultâneas nos dois PCs ou pelo painel.
 
+## Conferir uma conta de mesa
+
+Em Vendas → Relatórios, use **Auditoria de Mesa** com unidade, loja,
+mesa, período e todos os status. Confira a hora de fechamento e a venda.
+No relatório **Vendas Realizadas no Período**, escolha a mesma unidade,
+vendas concluídas e o movimento do caixa. Para uma conta fechada de
+madrugada, o movimento pode ser do dia anterior.
+
+O comando local recebe os dois conjuntos completos da sessão em memória.
+Use a mesma organização nos dois relatórios e confira os filtros e a
+cobertura antes do cálculo. Exemplo fictício com os códigos do painel
+
+```js
+const result = await tool.run('vendas.mesa.conferir', {
+  audit: auditResponse.dataset.RelAuditoriaLancMesa,
+  sales: salesResponse.dataset.vnd41208Q_relVendasRealizadasPeriodo,
+  table: '0008', sale: '0000000007', closedAt: '01/03/2026 00:45:22',
+});
+```
+
+O cálculo compara as quantidades por produto e preço unitário, conta
+cancelamentos à parte e confere o pagamento uma vez por venda. Retorna
+valores em centavos. Validação real com MASTER DEBITO TEF em 02/01/2027.
+O formato PIX tem teste com dados fictícios. Para pagamentos divididos,
+outros formatos ou quantidades fracionadas, confira o cupom no painel.
+Confira créditos de reserva e transferências externas nas fontes de origem.
+Preserve os dados do cliente e do cupom fora dos logs e do Git.
+
 ## Vendas e comissão
 
 `vendas.garcons.consultar` recebe `from` e `to` em DD/MM/AAAA, com até

@@ -3135,3 +3135,12 @@ tentativas de concluir a vaga. A busca pública não mostrou o anúncio.
 O proprietário preferiu aguardar sem acionar o suporte. Conferir o painel
 antes de reenviar. Validei os 37 canais e 123 links na planilha.
 A mudança no repositório é documental, sem migração ou implantação.
+
+## 2027-01-02 · Codex · Conferência de conta no Teknisa
+
+Em `scripts/teknisa/`, acrescentei `vendas.mesa.conferir`, testes e guia
+para cruzar Auditoria de Mesa e Vendas Realizadas no Período. Conferi uma
+venda real no débito e os 124 testes passaram. O resultado privado fica
+fora do Git. A conferência de Pix externo e de crédito de evento continua
+separada. Consulta sem alterações no caixa, na reserva ou nos pagamentos.
+Sem migração ou mudança no painel.
