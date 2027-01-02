@@ -3116,3 +3116,13 @@ link complementar. Preparei os textos locais para o Infojobs e os grupos
 de emprego. Registrei as condições de acesso no
 [handoff](HANDOFF_RECRUTAMENTO.md). Validei 34 canais e 114 links.
 Só documentação, sem migração.
+
+## 2027-01-02 · Codex · Publicações no Arroba, Portal Vagas e Huork
+
+Conferi 9 canais públicos para uma vaga de Auxiliar de Cozinha. A planilha
+local agora tem 37 canais e 123 links de divulgação. Atualizei o
+[handoff](HANDOFF_RECRUTAMENTO.md) com as próximas ações. Aguardar a
+divulgação do Conekta X, a regularização do Infochance e as respostas já
+solicitadas. Na Catho, a vaga está em verificação e a troca de administrador
+continua pendente. Site publicado em `f1d7d3d`. Neste projeto, apenas
+documentação, sem migração ou mudança na aplicação.

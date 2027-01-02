@@ -56,18 +56,34 @@ Colaborador, banco de horas e adicional noturno quando aplicável.
 | [Portal de Vagas](https://portaldevagas.com/empresas/) | Consulta enviada em 01/01 às 22h40. Aguardar confirmação de custo zero para anunciar e receber candidaturas, contato direto e salário visível. |
 | [Anuncy 1133286](https://anuncy.com/anuncio/971117-202701012256-auxiliar-de-cozinha-no-sir-fisher-em-meireles-fortaleza-ce) | Reenviei o mesmo anúncio grátis. A prévia abre sem login e o botão Enviar e-mail aponta para a seleção. Conferir a busca em Fortaleza após a aprovação. |
 | [Engenha 402347](https://engenha.com/vagas/402347/auxiliar-de-cozinha) | Publicada e conferida sem login. A candidatura fica no portal. Conferir o painel e a entrega dos avisos conforme a seção Engenha. |
-| Huork 178512 | Salvei o link da vaga com origem `huork` no campo de candidatura externa. O painel confirmou nova análise. A candidatura agora segue para o site. |
-| VagasJobs 216209 | Salvei e reli a URL da vaga e a do perfil com origem `vagasjobs`. O portal confirmou a edição. Conferir os dois destinos após análise. |
+| [Huork 178512](https://www.huork.com/br/job/178512/auxiliar-de-cozinha-fortaleza-ce/) | Publicada até 02/04/2027. Confirmei a vaga na lista de Fortaleza e o botão sem login. O caminho externo manteve a origem `huork` até a página da função e o botão de e-mail. Descontar um clique de teste. |
+| [Arroba Empregos](https://www.arrobaempregos.com.br/vagas/02012027-041429/) | Uma publicação ativa. Verifiquei sem login o salário, a escala, os sete benefícios e o botão de currículo. O painel informou 60 dias no ar, acesso aos currículos e duas publicações gratuitas restantes. Só uma das duas confirmações recebidas foi usada. Não ativar a outra. |
+| [Conekta X](https://www.conektax.com.br/cadastrar-vaga) | Envio gratuito confirmado para Fortaleza/CE, por até 60 dias. Candidatura por e-mail e link na descrição. O botão de consulta levou a São José dos Campos. Conferir a publicação em Fortaleza após as 24 horas informadas. |
+| [Infochance](https://infochance.site/empresas/vagas) | E-mail confirmado. A conta abriu o painel, mas o envio da vaga informou que a conta empresarial não foi encontrada. O perfil abriu sem formulário. Minhas vagas mostrou zero envios. Em 02/01, pedi à equipe que confira o vínculo do cadastro e encaminhei a oferta para análise. Aguardar a resposta e conferir o painel antes de tentar de novo. |
+| [Portal Vagas](https://portalvagas.com/vaga/auxiliar-de-cozinha-10/) | O responsável concluiu a autenticação em duas etapas. Publiquei sem comprar créditos ou contratar plano. O painel mostrou uma vaga aberta. Conferi sem login o salário de R$ 1.800, a escala, os benefícios e os dois botões com origem `portalvagas`. Para encerrar, usar Minhas Vagas e Marcar Preenchida. Este portal é diferente do Portal de Vagas. |
+| VagasJobs 216209 | Salvei e reli a URL da vaga e a do perfil com origem `vagasjobs`. A consulta atual exige verificação humana. Conferir os dois destinos após análise. |
 | Doit 98294 | A prévia em revisão exibe a URL com origem `doit` como texto. Preservar a candidatura pelo e-mail informado. Conferir a versão pública. |
 | ContratadoAKI | O perfil salvou a URL institucional com origem `contratadoaki` na seção Sobre. A visibilidade pública do perfil ainda requer confirmação. O portal remove URLs da vaga. Preservar a candidatura interna e as atividades corrigidas. |
 | Radar de Empregos e Vagas na Região 86 | Ambos receberam pedidos de ajuste pelos formulários de contato. Até confirmação, considerar as URLs originais sem parâmetros. Verificar os botões após aprovação. Acompanhar o pedido 86 pelo cofre do Windows do PC de cadastro. |
 | Indeed e Catho | Manter a candidatura interna gratuita. O Indeed exige habilitação para o envio externo. Na Catho, acompanhar a transferência da administração conforme o registro abaixo. |
-| Visagio BEAWBNYG | O painel confirmou a publicação. Permite republicar ou remover. Pedir ao suporte a correção da cidade, os 30% e a inclusão do link no mesmo contato, se aceita. |
+| Visagio BEAWBNYG | O anúncio está público. Em 02/01 pedi a correção da cidade para Fortaleza/CE, a inclusão dos 30% e do link. Aguardar retorno e conservar a publicação original. |
+| IDT/Sine, Sine Municipal e Senac Ceará | Em 02/01 enviei o complemento dos 30% ao IDT e ao Senac. Pedi ao IDT que mantenha uma única oferta com o Sine Municipal. Aguardar os protocolos. |
+| Unifametro 4989 | O painel confirmou o estado Em Aprovação, com validade até 01/02/2027. O formulário fechado só permite duplicar ou encerrar a seleção. Enviei o complemento dos 30% à equipe em 02/01. |
 | Demais canais | Conferir as pendências na planilha. Manter um único pedido para IDT e Sine. Reaproveitar os pedidos de alteração existentes. |
 
-Os 34 canais incluem 6 publicações conferidas, 12 envios em análise,
-5 rascunhos, 7 bloqueios e 4 descartes. Os quatro modelos sociais da aba
+Os 37 canais incluem 9 publicações conferidas, 12 envios em análise,
+2 rascunhos, 10 bloqueios e 4 descartes. Os quatro modelos sociais da aba
 Links são opções para uso futuro. O número de canais não mede backlinks.
+
+O proprietário autorizou o telefone comercial também no Arroba,
+Infochance e Portal Vagas. Usar o e-mail de recrutamento para os
+currículos. Os identificadores `arroba_empregos`, `infochance`,
+`portalvagas` e `conekta_x` estão disponíveis no site. Ao medir cliques,
+separar o teste manual na Huork de candidaturas recebidas.
+
+Há rascunhos antigos de pedidos já encaminhados. Antes de enviar uma
+mensagem, consultar a pasta Enviados. Não repetir os pedidos do IDT,
+Sine Municipal, Senac, Unifametro, Empregue.me, Abrasel, Arroba ou Visagio.
 
 ## Canais que dependem da equipe
 
@@ -79,13 +95,14 @@ Links são opções para uso futuro. O número de canais não mede backlinks.
   e os [termos para empresas](https://www.infojobs.com.br/legal/aviso-legal-para-empresas__15726.aspx).
 - Grupos locais. Usar `Grupos-para-copiar.txt` onde a moderação permitir
   a divulgação gratuita. Registrar grupo e data para evitar repetições.
-- Abrasel Ceará. Confirmar a associação atual e o canal de vagas local.
-  A página de [planos](https://www.abraselvagas.com.br/planos) é da
-  seção do RJ. A cobertura do Ceará ainda precisa de confirmação.
-- Curriculum. O acesso voltou a mostrar a tela de login. Conferir a liberação
-  do cadastro da empresa. Na Unifametro, acompanhar o pedido 4989.
-  Concluir verificações pessoais nos próprios portais. BNE e Trabalha Brasil
-  voltaram a exibir erro 552 em 02/01.
+- Abrasel Ceará. Em 02/01 enviei uma consulta sobre o mural local gratuito
+  e a cobertura do Abrasel Vagas em Fortaleza. Aguardar a resposta da
+  seção antes de informar dados para associação ou publicar a vaga.
+- Curriculum. O login abriu uma verificação de segurança. Conferir a
+  liberação do cadastro da empresa. BNE e Trabalha Brasil voltaram a
+  exibir erro 552 em 02/01, inclusive nos links alternativos.
+- BetaVagas. O painel exibiu planos a partir de R$ 49 por mês com
+  renovação automática. Não foi encontrada alternativa gratuita confirmada.
 
 ## Unifor e Portal de Vagas
 
@@ -140,10 +157,9 @@ O Outlook do restaurante ficou como contato da seleção. Os dois avisos
 de cadastro chegaram ao Outlook em 11 segundos cada, no Lixo Eletrônico.
 Conferi o remetente e a autenticação de ambos e movi as mensagens para
 a Caixa de Entrada. Salvei o único remetente verificado nos contatos do
-Outlook do restaurante e conferi a inclusão. A Microsoft pediu a chave
-de acesso no navegador. Após o login, incluir apenas esse endereço na
-[lista de remetentes confiáveis](https://support.microsoft.com/pt-br/outlook/safe-senders-in-outlook-com)
-e conferir o resultado. Acompanhar a vaga no painel e conferir a primeira
+Outlook do restaurante e conferi a inclusão. O endereço também está na
+lista de remetentes confiáveis. Conferi o registro após recarregar o
+Outlook. Acompanhar a vaga no painel e conferir a primeira
 candidatura real nas duas caixas. O registro local traz os endereços.
 
 Os [termos empresariais](https://engenha.com/empresas/termos-de-uso) preveem
